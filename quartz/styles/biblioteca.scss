@@ -1118,3 +1118,23 @@ html table tbody tr:hover { background: var(--bc-wash); }
 @media (prefers-reduced-motion: reduce) {
   html .btn:hover, html .hp-nav a:hover { transform: none; }
 }
+
+// Tag / folder listings: the grouped tags of each listed work go BELOW the
+// title line, full width, instead of a narrow third column on the right.
+html .page-listing li.section-li > .section {
+  display: grid !important;
+  grid-template-columns: fit-content(8em) minmax(0, 1fr) !important;
+  align-items: start;
+  column-gap: 12px;
+}
+html .page-listing .section > .axis-tags {
+  display: flex !important;
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 100%;
+  justify-content: flex-start !important;
+  margin: 8px 0 4px !important;
+}
+html .page-listing .section > ul.tags {
+  display: none !important;
+}

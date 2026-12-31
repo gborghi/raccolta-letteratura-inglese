@@ -136,10 +136,10 @@ function tokenizeBool(raw: string): BTok[] {
       i++
       continue
     }
-    if (c === '"' || c === "\u201c" || c === "\u201d") {
+    if (c === '"' || c === "\u201c" || c === "\u201d" || c === "\u00ab" || c === "\u00bb") {
       const open = c
       const close =
-        open === "\u201c" ? "\u201d" : open === "\u201d" ? "\u201d" : open
+        open === "\u201c" ? "\u201d" : open === "\u201d" ? "\u201d" : (open === "\u00ab" || open === "\u00bb") ? "\u00bb" : open
       i++
       let j = i
       while (j < s.length && s[j] !== close && s[j] !== '"') j++

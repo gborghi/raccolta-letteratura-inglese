@@ -149,6 +149,8 @@ async function setDepth(target: number, onSwap?: () => void): Promise<void> {
       await mergeFile(stopFile(s))
       fetchedStop = s
     }
+    await ensureWords()
+    if (target >= 2) await ensureFull()
     // 2. Build the new index (+ fuzzy at Max) in the background — old index still serving.
     const nextIndex = await buildIndex(target)
     const nextFuzzy = target >= 3 ? await buildFuzzy(target) : null
@@ -238,7 +240,105 @@ function idsForTerm(term: string): string[] {
   return out
 }
 
-function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
+
+// Full-text supplement (scripts/build-fulltext-search.mjs).
+// The tier shards only hold a snippet + top TF-IDF terms of the first 2000 chars of
+// each atom, so phrases later in a chapter and the Italian translation were missing.
+// Fast/Standard (and mobile) load the per-work vocabulary; Deep/Max also load the
+// full normalised text of every atom (English + Italian).
+const workWords = new Map<string, string>()
+const fullText = new Map<string, string>()
+let aliasMap: Record<string, string> = {}
+let authorMap: Record<string, string> = {}
+let wordsLoaded = false
+let fullLoaded = false
+
+const STOP = new Set(
+  (
+    "the a an and or but if then of to in on at by for with from as is are was were be been being this that these those it its he she we they them his her their our your my me him us not no nor so too very can will would should could may might must do does did have has had " +
+    "il lo la i gli le un uno una di a da in con su per tra fra del dello della dei degli delle al allo alla ai agli alle dal dalla nel nella sul sulla e ed o che chi cui non si ci vi mi ti " +
+    "sono era essere stato come anche piu più ma se"
+  ).split(/\s+/),
+)
+
+function normText(s: string): string {
+  return String(s || "")
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/\p{M}+/gu, "")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim()
+}
+
+function contentWords(phrase: string): string[] {
+  const toks = normText(phrase).split(" ").filter(Boolean)
+  const kept = toks.filter((w) => w.length >= 3 && !STOP.has(w))
+  return kept.length ? kept : toks
+}
+
+function hasWord(hay: string, w: string): boolean {
+  // whole-word match on normalised text (spaces around)
+  return (" " + hay + " ").includes(" " + w + " ")
+}
+
+async function loadBuckets(manifest: string, into: Map<string, string>): Promise<void> {
+  const m = await fetchJson(manifest)
+  if (!m || !Array.isArray(m.buckets)) return
+  for (const b of m.buckets) {
+    const j = await fetchJson(b)
+    if (!j) continue
+    for (const k of Object.keys(j)) into.set(k, j[k])
+  }
+}
+
+async function ensureWords(): Promise<void> {
+  if (wordsLoaded) return
+  wordsLoaded = true
+  const [alias, authors] = await Promise.all([
+    fetchJson("search-alias.json"),
+    fetchJson("search-authors.json"),
+    loadBuckets("search-words.json", workWords),
+  ])
+  if (alias) aliasMap = alias
+  if (authors) authorMap = authors
+}
+
+async function ensureFull(): Promise<void> {
+  if (fullLoaded) return
+  fullLoaded = true
+  await loadBuckets("search-full.json", fullText)
+}
+
+function workKey(slug: string): string {
+  const base = slug.split("#")[0]
+  return aliasMap[base] || base
+}
+
+function authorOf(d: Doc): string {
+  const a = authorForDoc(d)
+  if (a) return a
+  const slug = d.slug
+  return authorMap[slug] || authorMap[slug.split("#")[0]] || authorMap[workKey(slug)] || ""
+}
+
+// Text used for matching a doc beyond the shard snippet: full atom text at Deep/Max,
+// otherwise the vocabulary of the whole work.
+function extraOf(d: Doc): { text: string; ordered: boolean } {
+  if (activeStop >= 2 && fullText.size) {
+    const ft = fullText.get(d.slug)
+    if (ft) return { text: ft, ordered: true }
+    if (!d.slug.includes("#")) {
+      // work-level doc at a deep tier: join its atoms' full text is expensive;
+      // the vocabulary of the work is enough for word queries, atoms carry phrases.
+      const w = workWords.get(workKey(d.slug))
+      if (w) return { text: w, ordered: false }
+    }
+  }
+  const w = workWords.get(workKey(d.slug))
+  return { text: w || "", ordered: false }
+}
+
+function searchLegacy(q: string, defaultOp: BoolOp = "or"): Doc[] {
   const parsed = parseBooleanQuery(q, defaultOp)
   if (!index || !parsed.clauses.length) return []
   const tokens = queryTerms(parsed)
@@ -250,6 +350,82 @@ function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
     .map((d) => ({ d: d as Doc, s: scoreDoc(d as Doc, tokens) }))
     .filter((x) => x.s >= 0 && docMatchesBool(x.d, parsed))
     .sort((a, b) => b.s - a.s)
+  const out: Doc[] = []
+  const usedSection = new Set<string>()
+  for (const { d } of ranked) {
+    const k = sectionKey(d.slug)
+    if (usedSection.has(k)) continue
+    usedSection.add(k)
+    out.push(d)
+  }
+  return out
+}
+
+
+function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
+  if (!workWords.size && !fullText.size) return searchLegacy(q, defaultOp)
+  const parsed = parseBooleanQuery(q, defaultOp)
+  if (!parsed.clauses.length) return []
+  const docs = docsForStop(Math.max(activeStop, 0))
+  const ranked: { d: Doc; s: number }[] = []
+  const rawTerms = parsed.clauses.flatMap((c) => c.terms)
+  const quoted = rawTerms.filter((t) => t.exact)
+
+  for (const d of docs) {
+    const extra = extraOf(d)
+    const hay = normText(`${d.title || ""} ${d.content || ""} ${(d.tags || []).join(" ")}`) + " " + extra.text
+    const padded = " " + hay + " "
+
+    const termOk = (term: { v: string; exact: boolean }): boolean => {
+      const phrase = normText(term.v)
+      if (!phrase) return true
+      if (term.exact) {
+        if (extra.ordered || phrase.split(" ").length === 1) return padded.includes(" " + phrase + " ")
+        return contentWords(phrase).every((w) => hasWord(hay, w))
+      }
+      const words = contentWords(phrase)
+      return words.some((w) => hasWord(hay, w) || hay.includes(w))
+    }
+
+    let ok = false
+    if (parsed.explicit || quoted.length) {
+      ok = parsed.clauses.some((cl) => cl.terms.every((term) => termOk(term)))
+      // quoted phrase on a vocabulary-only tier: all content words must be present
+      if (quoted.length && !extra.ordered) {
+        // Deep/Max have the full text of atoms: a work-level doc without its own
+        // full text must not pass a quoted phrase just because the words occur
+        // somewhere in the work vocabulary.
+        if (activeStop >= 2 && fullText.size) ok = quoted.every((term) => padded.includes(" " + normText(term.v) + " "))
+        else ok = quoted.every((term) => contentWords(term.v).every((w) => hasWord(hay, w)))
+      } else if (quoted.length && extra.ordered) {
+        ok = quoted.every((term) => padded.includes(" " + normText(term.v) + " "))
+      }
+    } else {
+      const words = contentWords(rawTerms.map((t) => t.v).join(" "))
+      if (!words.length) continue
+      const hits = words.filter((w) => hasWord(hay, w)).length
+      // Two or more content words are treated as a phrase-like AND, even when the
+      // OR button is the default, so "Democracy of the Dead" is not buried under
+      // thousands of hits for "the". Explicit OR (|) still matches any term.
+      ok = words.length >= 2 || defaultOp === "and" ? hits === words.length : hits > 0
+    }
+    if (!ok) continue
+
+    let score = 0
+    const phrase = normText(quoted.length ? quoted.map((t) => t.v).join(" ") : q.replace(/[«»"“”]/g, " "))
+    if (phrase && extra.ordered && padded.includes(" " + phrase + " ")) score += 100000
+    else if (phrase && padded.includes(" " + phrase + " ")) score += 50000
+    const words = contentWords(rawTerms.map((t) => t.v).join(" "))
+    const hits = words.filter((w) => hasWord(hay, w)).length
+    if (words.length && hits === words.length) score += 10000
+    score += hits * 100
+    const title = normText(d.title || "")
+    for (const w of words) if (hasWord(title, w)) score += 40
+    // prefer the chapter that actually contains the phrase over the work shell
+    if (d.slug.includes("#")) score += 5
+    ranked.push({ d, s: score })
+  }
+  ranked.sort((a, b) => b.s - a.s)
   const out: Doc[] = []
   const usedSection = new Set<string>()
   for (const { d } of ranked) {
@@ -383,7 +559,7 @@ function ensureUI(): void {
     currentHits = uniq as any
     resultsContainer.innerHTML = `<ul class="sd-results" role="listbox">${pageHits
       .map((h) => {
-        const author = authorForDoc({ id: h.id, slug: h.id, title: h.title, content: "", tags: [], links: [] })
+        const author = authorOf({ id: h.id, slug: h.id, title: h.title, content: "", tags: [], links: [] })
         const line = h.kind === 2 ? `<span class="sd-hit-line">${esc(h.speaker)}: “${esc(h.snippet)}${h.snippet.length >= 140 ? "…" : ""}”</span>` : ""
         return `<li role="option"><a class="sd-hit" href="${esc(semHref(h.id))}"><span class="sd-hit-title">${esc(
           h.title || h.id,
@@ -413,7 +589,7 @@ function ensureUI(): void {
     // Render the current page as a standard results list, each hit with its author.
     resultsContainer.innerHTML = `<ul class="sd-results" role="listbox">${pageHits
       .map((d) => {
-        const author = authorForDoc(d)
+        const author = authorOf(d)
         return `<li role="option"><a class="sd-hit" href="${esc(hitHref(d))}"><span class="sd-hit-title">${esc(
           d.title || d.slug,
         )}</span>${author ? `<span class="sd-hit-author">by ${esc(author)}</span>` : ""}</a></li>`
