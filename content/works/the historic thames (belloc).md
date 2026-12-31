@@ -35,7 +35,7 @@ tags:
 
 ## Testo / Text
 
-- [The Historic Thames](/testi/belloc/atomized/the_historic_thames#the_historic_thames)
+- [The Historic Thames](/testi/belloc/atomized/the_historic_thames#part--part_01)
 
 ## Parti / Parts
 

@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [alliterativism](/testi/chesterton/atomized/alliterativism#alliterativism)
+- [alliterativism](/testi/chesterton/atomized/alliterativism#part--part_01)
 
 ## Connections
 

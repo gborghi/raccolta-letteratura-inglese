@@ -67,7 +67,7 @@ tags:
 
 ## Capitoli / Chapters
 
-- [Introduction](/testi/chesterton/atomized/well_and_shallows#story_01_introduction)
+- [Introduction](/testi/chesterton/atomized/well_and_shallows#story_03_an_apology_for_buffoons--part_01)
 - [Introductory Note](/testi/chesterton/atomized/well_and_shallows#story_02_introductory_note)
 - [My Six Conversions](/testi/chesterton/atomized/well_and_shallows#story_04_my_six_conversions)
 - [My Six Conversions](/testi/chesterton/atomized/well_and_shallows#story_05_my_six_conversions)

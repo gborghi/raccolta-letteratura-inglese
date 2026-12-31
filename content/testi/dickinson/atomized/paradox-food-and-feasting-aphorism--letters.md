@@ -73,7 +73,7 @@ Sabato ho ricevuto una lettera da casa inviata dal signor G—S—; mio padre sc
 
 
 
-<span class="atom-split" data-atom="william_austin_dickinson_sunday_evening" data-title="To Mr. William Austin Dickinson, Sunday Evening" data-chapter="" data-kind="intro" data-tags="topos/vanitas,motif/home,motif/the_grave,motif/insects,concept/loneliness,concept/temptation,concept/vanitas,form/letter,cluster/paradox,cluster/food_and_feasting,cluster/aphorism"></span>
+<span class="atom-split" data-atom="william_austin_dickinson_sunday_evening_copy_1" data-title="To Mr. William Austin Dickinson, Sunday Evening" data-chapter="" data-kind="intro" data-tags="topos/vanitas,motif/home,motif/the_grave,motif/insects,concept/loneliness,concept/temptation,concept/vanitas,form/letter,cluster/paradox,cluster/food_and_feasting,cluster/aphorism"></span>
 
 
 . . . I'm glad you are so [[motifs/well|well]] pleased, I'm glad you are not delighted. I would not that foreign places should wear the smile of [[motifs/home|home]]. We are quite alarmed for the boys—[[concepts/hope|hope]] you won't kill or pack away any of 'em—so near Dr Webster's bones 'tis not strange you have had temptations! . . . The country's still just now, and the severities alluded to will have a salutary influence in waking the people up. Speaking of getting up, how early are metropolitans expected to wake up, especially young men—more especially school-masters? I miss my “department” mornings. I lay it quite to heart that I've no one to wake up. Your room looks lonely enough, I do not [[motifs/love|love]] to go in there; whenever I pass through I find I 'gin to whistle, as we read that little boys are wont to do in the graveyard. I am going to set out crickets as soon as I find [[motifs/time|time]], that they by their shrill singing shall help disperse the gloom; will they grow if I transplant them?
@@ -281,7 +281,7 @@ Se mai il signor Emerson dovesse ammalarsi e diventare inattivo, mia madre spera
 
 
 
-<span class="atom-split" data-atom="and_mrs_george_montague" data-title="To Mr. and Mrs. George Montague" data-chapter="" data-kind="intro" data-tags="motif/disease_contagion,motif/seasons,concept/friendship,concept/hope,concept/charity,form/letter,cluster/paradox,cluster/food_and_feasting,cluster/aphorism"></span>
+<span class="atom-split" data-atom="and_mrs_george_montague_copy_1" data-title="To Mr. and Mrs. George Montague" data-chapter="" data-kind="intro" data-tags="motif/disease_contagion,motif/seasons,concept/friendship,concept/hope,concept/charity,form/letter,cluster/paradox,cluster/food_and_feasting,cluster/aphorism"></span>
 
 
 We trust the dear friend is convalescing.

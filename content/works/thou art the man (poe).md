@@ -26,7 +26,7 @@ tags:
 
 ## Testo / Text
 
-- [Thou Art the Man](/testi/poe/atomized/thou_art_the_man#thou_art_the_man)
+- [Thou Art the Man](/testi/poe/atomized/thou_art_the_man#part--part_01)
 
 ## Parti / Parts
 

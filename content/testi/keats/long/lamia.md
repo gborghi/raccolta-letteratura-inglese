@@ -8,13 +8,7 @@ tags:
   - author/Keats
 ---
 
-<div class="atom-reader" data-work="testi/keats/long/lamia" data-author="Keats" data-workhref="works/lamia-(keats)"></div>
-
-
-<span class="atom-split" data-atom="lamia" data-title="Lamia" data-chapter="" data-kind="intro"></span>
-
-
-
+<div class="atom-reader" data-work="testi/keats/long/lamia" data-author="Keats" data-workhref="works/lamia-(keats)" data-aliases="{&quot;lamia&quot;:&quot;section_01_part_i&quot;}"></div>
 
 
 <span class="atom-split" data-atom="section_01_part_i" data-title="Lamia — Part I" data-chapter="part i" data-kind="section" data-tags="archetype/ghost,archetype/king,motif/bees,motif/blood,motif/city,motif/crown,motif/death,motif/desire,motif/dreams,motif/fire,motif/flowers,motif/home,motif/love,motif/memory,motif/moon,motif/night,motif/pain,motif/prison,motif/river,motif/rose,motif/soul,motif/spring,motif/stars,motif/summer,motif/tears,motif/time,motif/water,motif/well,motif/wind,concept/beauty,concept/body,concept/doubt,concept/fear,concept/immortality,concept/madness,concept/melancholy,concept/self,concept/truth,concept/wonder,setting/mountains,character/apollo,character/apollonius,character/lamia,character/lycius,character/oberon,character/speed,character/venus"></span>

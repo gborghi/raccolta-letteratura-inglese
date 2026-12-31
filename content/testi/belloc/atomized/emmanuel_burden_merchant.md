@@ -8,39 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/emmanuel_burden_merchant" data-author="Belloc" data-workhref="works/emmanuel-burden,-merchant-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="emmanuel_burden_merchant" data-title="Emmanuel Burden, Merchant" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-INTRODUCTION
-
-CHAPTER I
-
-CHAPTER II
-
-CHAPTER III
-
-CHAPTER IV
-
-CHAPTER V
-
-CHAPTER VI
-
-CHAPTER VII
-
-CHAPTER VIII
-
-CHAPTER IX
-
-CHAPTER X
-
-CHAPTER XI
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/emmanuel_burden_merchant" data-author="Belloc" data-workhref="works/emmanuel-burden,-merchant-(belloc)" data-aliases="{&quot;emmanuel_burden_merchant&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="Emmanuel Burden, Merchant — Chapter 12" data-chapter="Chapter 01" data-kind="chapter" data-tags="setting/england,setting/london,character/g_k_chesterton"></span>

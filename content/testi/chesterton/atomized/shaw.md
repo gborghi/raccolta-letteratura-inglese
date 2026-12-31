@@ -8,56 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/shaw" data-author="Chesterton" data-workhref="works/shaw-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="shaw" data-title="George Bernard Shaw" data-chapter="" data-kind="intro"></span>
-
-
-GEORGE BERNARD SHAW
-
-By
-
-GILBERT K. CHESTERTON
-
-* * * *
-
-This contains the first 1909 edition, and an appendix,
-"The Later Phases", from 1935.
-
-* * * *
-
-[[settings/new-york|NEW YORK]]:  JOHN LANE COMPANY, MCMX
-
-COPYRIGHT, 1909, BY JOHN LANE COMPANY
-
-THE PLIMPTON PRESS, NORWOOD, MASS.
-
-* * * *
-
-CONTENTS
-
-INTRODUCTION TO THE FIRST EDITION
-
-THE PROBLEM OF A PREFACE
-
-THE IRISHMAN
-
-THE PURITAN
-
-THE PROGRESSIVE
-
-THE CRITIC
-
-THE DRAMATIST
-
-THE PHILOSOPHER
-
-THE LATER PHASES
-
-* * * *
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/shaw" data-author="Chesterton" data-workhref="works/shaw-(chesterton)" data-aliases="{&quot;shaw&quot;:&quot;story_01_introduction_to_the_first_edition&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_introduction_to_the_first_edition" data-title="Shaw — INTRODUCTION TO THE FIRST EDITION" data-chapter="INTRODUCTION TO THE FIRST EDITION" data-kind="story" data-tags="concept/paradox,form/literary_criticism,form/essay,character/bernard_shaw"></span>

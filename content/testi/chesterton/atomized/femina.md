@@ -8,47 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/femina" data-author="Chesterton" data-workhref="works/femina-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="femina" data-title="Femina Contra Mundum" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Femina Contra Mundum  
-====================  
-
-G K Chesterton  
-
-Il sole era nero di giudizio, e la [[motifs/moon|luna]]  
-[[motifs/blood|Sangue]]: ma nel mezzo  
-vidi un uomo in piedi, che diceva: 'A me almeno  
-l'erba è verde.  
-
-'Non v'era stella che scordassi di [[concepts/fear|temere]]  
-con [[motifs/love|amore]] e [[concepts/wonder|stupore]].  
-Gli [[motifs/birds|uccelli]] mi hanno amato'; ma nessuna risposta venne --  
-solo il tuono.  
-
-.     .     .     .     .     .     .     .  
-
-Ancora una volta l'uomo si levò, dicendo: 'La porta d'un casolare,  
-per la quale sbirciai  
-in quell'istante mentre mi voltavo -- sì, sono vile;  
-eppure i miei occhi ardevano.  
-
-'Poiché avevo pesato le [[settings/mountains|montagne]] su una bilancia,  
-e i cieli su una stadera,  
-vengo a vendere le [[motifs/stars|stelle]] -- lampade vecchie per nuove --  
-vecchie [[motifs/stars|stelle]] in saldo.'  
-
-Poi una voce calma cadde attraverso tutto il tuono,  
-un tono meno aspro:  
-'Hai cominciato ad [[motifs/love|amare]] una delle mie opere  
-quasi abbastanza.'
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/femina" data-author="Chesterton" data-workhref="works/femina-(chesterton)" data-aliases="{&quot;femina&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="Femina Contra Mundum" data-chapter="part 01" data-kind="excerpt" data-tags="motif/birds,motif/blood,motif/love,motif/moon,motif/stars,concept/fear,concept/wonder,setting/mountains"></span>

@@ -40,7 +40,7 @@ tags:
 
 ## Testo / Text
 
-- [upon-this-rock](/testi/chesterton/atomized/upon-this-rock#upon-this-rock)
+- [upon-this-rock](/testi/chesterton/atomized/upon-this-rock#part--part_01)
 
 ## Parti / Parts
 

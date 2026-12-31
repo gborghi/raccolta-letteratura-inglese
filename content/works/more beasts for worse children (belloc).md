@@ -24,7 +24,7 @@ tags:
 
 ## Capitoli / Chapters
 
-- [DEDICATION.](/testi/belloc/atomized/more_beasts_for_worse_children#story_01_dedication)
+- [DEDICATION.](/testi/belloc/atomized/more_beasts_for_worse_children#story_02_introduction)
 - [INTRODUCTION](/testi/belloc/atomized/more_beasts_for_worse_children#story_02_introduction)
 - [The Python](/testi/belloc/atomized/more_beasts_for_worse_children#story_03_the_python)
 - [The Welsh Mutton](/testi/belloc/atomized/more_beasts_for_worse_children#story_04_the_welsh_mutton)

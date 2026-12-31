@@ -60,7 +60,7 @@ La [[concepts/truth|Verità]] è antica quanto [[characters/god|Dio]]; essa rapp
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="topos/love_as_religion,archetype/christ_figure,motif/flowers,concept/faith,concept/love_divine,concept/self_sacrifice,concept/humility,form/lyric,form/hymn,form/letter,histref/christianity,histref/the_bible,character/jesus,cluster/faith,cluster/providence,cluster/divine_love"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_1" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="topos/love_as_religion,archetype/christ_figure,motif/flowers,concept/faith,concept/love_divine,concept/self_sacrifice,concept/humility,form/lyric,form/hymn,form/letter,histref/christianity,histref/the_bible,character/jesus,cluster/faith,cluster/providence,cluster/divine_love"></span>
 
 
 Other verses, sent at different times, were written in the same general hand,—that of the early middle period, from about 1863 to 1870; among them:—

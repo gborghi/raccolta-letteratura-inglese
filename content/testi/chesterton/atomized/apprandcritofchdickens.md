@@ -8,44 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/apprandcritofchdickens" data-author="Chesterton" data-workhref="works/apprandcritofchdickens-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="apprandcritofchdickens" data-title="ApprAndCritOfChDickens" data-chapter="" data-kind="intro"></span>
-
-
-
-Produced by Sigal Alon, LN Yaddanapudi and the Online
-
-Distributed Proofreading Team at http://www.pgdp.net (This
-
-file was produced from images generously made available
-
-by The Internet Archive/Canadian Libraries)
-
-[Illustration: Charles Dickens, Circa 1840
-
-From an oil painting by R. J. Lane.]
-
-APPRECIATIONS AND CRITICISMS OF THE WORKS OF CHARLES DICKENS
-
-BY
-
-G. K. CHESTERTON
-
-[Illustration]
-
-1911
-
-[[settings/london|LONDON]]: J. M. DENT & SONS, LTD.
-
-[[settings/new-york|NEW YORK]]: E. P. DUTTON & CO.
-
-_All rights reserved_
-
-CONTENTS
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/apprandcritofchdickens" data-author="Chesterton" data-workhref="works/apprandcritofchdickens-(chesterton)" data-aliases="{&quot;apprandcritofchdickens&quot;:&quot;chapter_01_page--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_page--part_01" data-title="ApprAndCritOfChDickens — Chapter 1: PAGE (part 1)" data-chapter="PAGE" data-kind="excerpt" data-tags="archetype/child,motif/clock,motif/time,concept/education,concept/history,form/comedy,form/history,histref/america,setting/america,setting/italy,character/barnaby_rudge,character/david_copperfield,character/edwin_drood,character/martin_chuzzlewit,character/nicholas_nickleby,character/oliver_twist"></span>

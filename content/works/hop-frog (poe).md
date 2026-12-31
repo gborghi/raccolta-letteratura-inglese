@@ -34,7 +34,7 @@ tags:
 
 ## Testo / Text
 
-- [Hop-Frog](/testi/poe/atomized/hop_frog#hop_frog)
+- [Hop-Frog](/testi/poe/atomized/hop_frog#part--part_01)
 
 ## Parti / Parts
 

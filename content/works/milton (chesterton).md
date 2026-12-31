@@ -40,7 +40,7 @@ tags:
 
 ## Testo / Text
 
-- [Milton](/testi/chesterton/atomized/milton#milton)
+- [Milton](/testi/chesterton/atomized/milton#part--part_01)
 
 ## Parti / Parts
 

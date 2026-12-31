@@ -42,7 +42,7 @@ tags:
 
 ## Testo / Text
 
-- [The_Angry_Street](/testi/chesterton/atomized/the_angry_street#the_angry_street)
+- [The_Angry_Street](/testi/chesterton/atomized/the_angry_street#part--part_01)
 
 ## Parti / Parts
 

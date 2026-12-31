@@ -8,53 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/tribute_to_gladstone" data-author="Chesterton" data-workhref="works/tribute-to-gladstone-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="tribute_to_gladstone" data-title="Tribute_To_Gladstone" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# Omaggio a Gladstone
-
-Quanto segue fu stampato in una raccolta di omaggi a W E Gladstone  
-in seguito alla sua [[motifs/death|morte]] nel maggio 1898. Fu curato da Samuel Jacob e  
-Chas F Forshaw e pubblicato da Elliot Stock, 62 Paternoster Row, [[settings/london|Londra]].  
-
-L'omaggio di G. K. Chesterton fu stampato su The Speaker e recita così;  
-
-Levate il capo; in vita, in [[motifs/death|morte]],  
-Dio sa che alta portava la fronte;  
-Lasciamo il fiato spezzato del codardo,  
-che vide un uomo forte spirare.  
-
-Se dovete dire "Non verrà più  
-il suo pari: la [[motifs/flag|bandiera]] è ammainata,"  
-non gli state troppo accanto; ché non s'oda  
-quella calunnia sul mondo  
-
-La buona terra verde che amò e calcò  
-resta ancora, segnata da molte cicatrici,  
-iscritta nelle cronache di Dio  
-astro che porta un gigante.  
-
-Cadde: ma il vessillo di Britannia sventola  
-sopra la sua [[motifs/crown|corona]] riversa;  
-la nera [[motifs/death|Morte]] avrà la sua fatica di re  
-prima che la [[motifs/cross|croce]] tramonti.  
-
-O giovani d'un giorno più cupo,  
-vestiti dei pallidi colori dell'Arte,  
-il cui stesso [[motifs/love|amore]] e odio son grigi,  
-il cui stesso peccato è triste,  
-
-Andate oltre: un'agonia lungamente protratta  
-fu più lieta della vostra allegria;  
-quando mano nella mano vennero [[motifs/death|morte]] e [[motifs/dawn|alba]]  
-e la [[motifs/spring|primavera]] era sulla terra.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/tribute_to_gladstone" data-author="Chesterton" data-workhref="works/tribute-to-gladstone-(chesterton)" data-aliases="{&quot;tribute_to_gladstone&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="Tribute_To_Gladstone (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/cross,motif/crown,motif/dawn,motif/death,motif/flag,motif/love,motif/spring,setting/london"></span>

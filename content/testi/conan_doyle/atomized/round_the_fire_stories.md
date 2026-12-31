@@ -8,25 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/round_the_fire_stories" data-author="Conan Doyle" data-workhref="works/round-the-fire-stories-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="round_the_fire_stories" data-title="ROUND THE FIRE STORIES" data-chapter="" data-kind="intro"></span>
-
-
-ROUND THE FIRE STORIES
-This collection of short stories was published in 1908.
-
-CONTENTS
-THE MAN WITH THE WATCHES
-THE BLACK DOCTOR
-THE JEW’S BREASTPLATE
-THE LOST SPECIAL
-THE CLUB-FOOTED GROCER
-THE SEALED ROOM
-THE BRAZILIAN CAT
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/round_the_fire_stories" data-author="Conan Doyle" data-workhref="works/round-the-fire-stories-(conan-doyle)" data-aliases="{&quot;round_the_fire_stories&quot;:&quot;story_01_the_man_with_the_watches&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_the_man_with_the_watches" data-title="ROUND THE FIRE STORIES — THE MAN WITH THE WATCHES" data-chapter="THE MAN WITH THE WATCHES" data-kind="story" data-tags="archetype/detective,archetype/villain,motif/night,motif/secrets,setting/london"></span>

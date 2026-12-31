@@ -28,7 +28,7 @@ tags:
 
 ## Testo / Text
 
-- [How to Write a Blackwood Article](/testi/poe/atomized/how_to_write_a_blackwood_article#how_to_write_a_blackwood_article)
+- [How to Write a Blackwood Article](/testi/poe/atomized/how_to_write_a_blackwood_article#part--part_01)
 
 ## Parti / Parts
 

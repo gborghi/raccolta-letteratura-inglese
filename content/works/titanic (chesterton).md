@@ -41,7 +41,7 @@ tags:
 
 ## Testo / Text
 
-- [titanic](/testi/chesterton/atomized/titanic#titanic)
+- [titanic](/testi/chesterton/atomized/titanic#part--part_01)
 
 ## Parti / Parts
 

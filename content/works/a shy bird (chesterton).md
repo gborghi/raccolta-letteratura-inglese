@@ -40,7 +40,7 @@ tags:
 
 ## Testo / Text
 
-- [A_Shy_Bird](/testi/chesterton/atomized/a_shy_bird#a_shy_bird)
+- [A_Shy_Bird](/testi/chesterton/atomized/a_shy_bird#part--part_01)
 
 ## Parti / Parts
 

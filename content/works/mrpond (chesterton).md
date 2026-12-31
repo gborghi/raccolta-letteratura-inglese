@@ -60,7 +60,7 @@ tags:
 
 ## Testo / Text
 
-- [MrPond](/testi/chesterton/atomized/mrpond#mrpond)
+- [MrPond](/testi/chesterton/atomized/mrpond#story_04_a_tall_story--part_01)
 
 ## Connections
 

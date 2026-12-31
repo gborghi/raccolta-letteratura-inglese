@@ -8,24 +8,7 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/dombey_and_son" data-author="Dickens" data-workhref="works/dombey-and-son-(dickens)"></div>
-
-
-<span class="atom-split" data-atom="dombey_and_son" data-title="Dombey and Son" data-chapter="" data-kind="intro"></span>
-
-
-Dombey and Son
-
-by Charles Dickens
-
-[Illustration] 
-
-[Illustration]
-
-
-Contents
-
-
+<div class="atom-reader" data-work="testi/dickens/atomized/dombey_and_son" data-author="Dickens" data-workhref="works/dombey-and-son-(dickens)" data-aliases="{&quot;dombey_and_son&quot;:&quot;chapter_01_dombey_and_son&quot;,&quot;chapter_02_pauls_second_deprivation&quot;:&quot;chapter_33--part_01&quot;,&quot;chapter_03_in_which_the_wooden_midshipman&quot;:&quot;chapter_36--part_01&quot;,&quot;chapter_04_pauls_introduction_to_a_new_sc&quot;:&quot;chapter_38--part_01&quot;,&quot;chapter_05_shipping_intelligence_and_offi&quot;:&quot;chapter_40--part_01&quot;,&quot;chapter_06_what_the_waves_were_always_say&quot;:&quot;chapter_44--part_01&quot;,&quot;chapter_07_walter_goes_away&quot;:&quot;chapter_46--part_01&quot;,&quot;chapter_08_a_trifle_of_management_by_mr_c&quot;:&quot;chapter_48--part_01&quot;,&quot;chapter_09_the_study_of_a_loving_heart&quot;:&quot;chapter_51--part_01&quot;,&quot;chapter_10_shadows_of_the_past_and_future&quot;:&quot;chapter_53--part_01&quot;,&quot;chapter_11_alterations&quot;:&quot;chapter_55--part_01&quot;,&quot;chapter_12_the_interval_before_the_marria&quot;:&quot;chapter_57--part_01&quot;,&quot;chapter_13_the_wooden_midshipman_goes_to&quot;:&quot;chapter_59--part_01&quot;,&quot;chapter_14_another_mother_and_daughter&quot;:&quot;chapter_61--part_01&quot;,&quot;chapter_15_housewarming&quot;:&quot;chapter_63--part_01&quot;,&quot;chapter_16_miss_tox_improves_an_old_acqua&quot;:&quot;chapter_65--part_01&quot;,&quot;chapter_17_domestic_relations&quot;:&quot;chapter_67--part_01&quot;,&quot;chapter_18_confidential_and_accidental&quot;:&quot;chapter_69--part_01&quot;,&quot;chapter_19_a_separation&quot;:&quot;chapter_71--part_01&quot;,&quot;chapter_20_recognizant_and_reflective&quot;:&quot;chapter_73--part_01&quot;,&quot;chapter_21_the_flight_of_florence&quot;:&quot;chapter_75--part_01&quot;,&quot;chapter_22_mr_tootss_complaint&quot;:&quot;chapter_77--part_01&quot;,&quot;chapter_23_secret_intelligence&quot;:&quot;chapter_79--part_01&quot;,&quot;chapter_24_the_fugitives&quot;:&quot;chapter_81--part_01&quot;,&quot;chapter_25_several_people_delighted_and_t&quot;:&quot;chapter_83--part_01&quot;,&quot;chapter_26_after_a_lapse&quot;:&quot;chapter_85--part_01&quot;,&quot;chapter_27_chiefly_matrimonial&quot;:&quot;chapter_87--part_01&quot;,&quot;chapter_28_final&quot;:&quot;chapter_89--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_dombey_and_son" data-title="Dombey and Son — Chapter 1: Dombey and Son" data-chapter="Dombey and Son" data-kind="chapter" data-tags="motif/home"></span>
@@ -35,255 +18,6 @@ CHAPTER I. Dombey and Son
 CHAPTER II.  In which Timely Provision is made for an Emergency that will sometimes arise in the best-regulated Families
 CHAPTER III. In which Mr Dombey, as a Man and a Father, is seen at the Head of the [[motifs/home|Home]]-Department
 CHAPTER IV. In which some more First Appearances are made on the Stage of these Adventures
-
-
-
-
-<span class="atom-split" data-atom="chapter_02_pauls_second_deprivation" data-title="Dombey and Son — Chapter 6: Paul’s Second Deprivation" data-chapter="Pauls Second Deprivation" data-kind="chapter" data-tags="motif/childhood,form/social_novel,character/paul_dombey"></span>
-
-
-CHAPTER V. Paul’s Progress and Christening
-CHAPTER VI. Paul’s Second Deprivation
-CHAPTER VII. A Bird’s-eye Glimpse of Miss Tox’s Dwelling-place: also of the State of Miss Tox’s Affections
-
-
-
-
-<span class="atom-split" data-atom="chapter_03_in_which_the_wooden_midshipman" data-title="Dombey and Son — Chapter 9: In which the Wooden Midshipman gets into Trouble" data-chapter="In which the Wooden Midshipman" data-kind="chapter" data-tags="form/social_novel,character/paul_dombey"></span>
-
-
-CHAPTER VIII. Paul’s Further Progress, Growth and Character
-CHAPTER IX. In which the Wooden Midshipman gets into Trouble
-
-
-
-
-<span class="atom-split" data-atom="chapter_04_pauls_introduction_to_a_new_sc" data-title="Dombey and Son — Chapter 11: Paul’s Introduction to a New Scene" data-chapter="Pauls Introduction to a New Sc" data-kind="chapter" data-tags="form/social_novel,character/paul_dombey"></span>
-
-
-CHAPTER X. Containing the Sequel of the Midshipman’s Disaster
-CHAPTER XI. Paul’s Introduction to a New Scene
-
-
-
-
-<span class="atom-split" data-atom="chapter_05_shipping_intelligence_and_offi" data-title="Dombey and Son — Chapter 13: Shipping Intelligence and Office Business" data-chapter="Shipping Intelligence and Offi" data-kind="chapter" data-tags="motif/home,concept/education,character/captain_cuttle,character/walter_gay"></span>
-
-
-CHAPTER XII.  Paul’s [[concepts/education|Education]]
-CHAPTER XIII. Shipping Intelligence and Office Business
-CHAPTER XIV. Paul grows more and more Old-fashioned, and goes [[motifs/home|Home]] for the Holidays
-CHAPTER XV. Amazing Artfulness of [[characters/captain-cuttle|Captain Cuttle]], and a new Pursuit for [[characters/walter-gay|Walter Gay]]
-
-
-
-
-<span class="atom-split" data-atom="chapter_06_what_the_waves_were_always_say" data-title="Dombey and Son — Chapter 16: What the Waves were always saying" data-chapter="What the Waves were always say" data-kind="chapter" data-tags="character/captain_cuttle"></span>
-
-
-CHAPTER XVI. What the Waves were always saying
-CHAPTER XVII. [[characters/captain-cuttle|Captain Cuttle]] does a little Business for the Young People
-
-
-
-
-<span class="atom-split" data-atom="chapter_07_walter_goes_away" data-title="Dombey and Son — Chapter 19: Walter goes away" data-chapter="Walter goes away" data-kind="chapter" data-tags="form/social_novel,character/walter_gay,character/florence_dombey"></span>
-
-
-CHAPTER XVIII. Father and Daughter
-CHAPTER XIX. Walter goes away
-
-
-
-
-<span class="atom-split" data-atom="chapter_08_a_trifle_of_management_by_mr_c" data-title="Dombey and Son — Chapter 22: A Trifle of Management by Mr Carker the Manager" data-chapter="A Trifle of Management by Mr C" data-kind="chapter" data-tags="motif/journey"></span>
-
-
-CHAPTER XX. Mr Dombey goes upon a [[motifs/journey|Journey]]
-CHAPTER XXI. New Faces
-CHAPTER XXII. A Trifle of Management by Mr Carker the Manager
-
-
-
-
-<span class="atom-split" data-atom="chapter_09_the_study_of_a_loving_heart" data-title="Dombey and Son — Chapter 24: The Study of a Loving Heart" data-chapter="The Study of a Loving Heart" data-kind="chapter" data-tags="form/social_novel,character/florence_dombey"></span>
-
-
-CHAPTER XXIII. Florence solitary, and the Midshipman mysterious
-CHAPTER XXIV. The Study of a Loving Heart
-
-
-
-
-<span class="atom-split" data-atom="chapter_10_shadows_of_the_past_and_future" data-title="Dombey and Son — Chapter 26: Shadows of the Past and Future" data-chapter="Shadows of the Past and Future" data-kind="chapter" data-tags="form/social_novel,character/solomon_gills"></span>
-
-
-CHAPTER XXV. Strange News of Uncle Sol
-CHAPTER XXVI. Shadows of the Past and Future
-
-
-
-
-<span class="atom-split" data-atom="chapter_11_alterations" data-title="Dombey and Son — Chapter 28: Alterations" data-chapter="Alterations" data-kind="chapter" data-tags="form/social_novel"></span>
-
-
-CHAPTER XXVII. Deeper Shadows
-CHAPTER XXVIII. Alterations
-
-
-
-
-<span class="atom-split" data-atom="chapter_12_the_interval_before_the_marria" data-title="Dombey and Son — Chapter 30: The interval before the Marriage" data-chapter="The interval before the Marria" data-kind="chapter" data-tags="motif/marriage,form/social_novel"></span>
-
-
-CHAPTER XXIX. The Opening of the Eyes of Mrs Chick
-CHAPTER XXX. The interval before the [[motifs/marriage|Marriage]]
-
-
-
-
-<span class="atom-split" data-atom="chapter_13_the_wooden_midshipman_goes_to" data-title="Dombey and Son — Chapter 32: The Wooden Midshipman goes to Pieces" data-chapter="The Wooden Midshipman goes to" data-kind="chapter" data-tags="motif/marriage,form/social_novel"></span>
-
-
-CHAPTER XXXI. The Wedding
-CHAPTER XXXII. The Wooden Midshipman goes to Pieces
-
-
-
-
-<span class="atom-split" data-atom="chapter_14_another_mother_and_daughter" data-title="Dombey and Son — Chapter 34: Another Mother and Daughter" data-chapter="Another Mother and Daughter" data-kind="chapter" data-tags="concept/family,form/social_novel"></span>
-
-
-CHAPTER XXXIII. Contrasts
-CHAPTER XXXIV. Another Mother and Daughter
-
-
-
-
-<span class="atom-split" data-atom="chapter_15_housewarming" data-title="Dombey and Son — Chapter 36: Housewarming" data-chapter="Housewarming" data-kind="chapter" data-tags="motif/marriage,form/social_novel"></span>
-
-
-CHAPTER XXXV. The Happy Pair
-CHAPTER XXXVI. Housewarming
-
-
-
-
-<span class="atom-split" data-atom="chapter_16_miss_tox_improves_an_old_acqua" data-title="Dombey and Son — Chapter 38: Miss Tox improves an Old Acquaintance" data-chapter="Miss Tox improves an Old Acqua" data-kind="chapter"></span>
-
-
-CHAPTER XXXVII. More Warnings than One
-CHAPTER XXXVIII. Miss Tox improves an Old Acquaintance
-
-
-
-
-<span class="atom-split" data-atom="chapter_17_domestic_relations" data-title="Dombey and Son — Chapter 40: Domestic Relations" data-chapter="Domestic Relations" data-kind="chapter" data-tags="character/captain_cuttle"></span>
-
-
-CHAPTER XXXIX. Further Adventures of Captain Edward Cuttle, Mariner
-CHAPTER XL. Domestic Relations
-
-
-
-
-<span class="atom-split" data-atom="chapter_18_confidential_and_accidental" data-title="Dombey and Son — Chapter 42: Confidential and Accidental" data-chapter="Confidential and Accidental" data-kind="chapter"></span>
-
-
-CHAPTER XLI. New Voices in the Waves
-CHAPTER XLII. Confidential and Accidental
-
-
-
-
-<span class="atom-split" data-atom="chapter_19_a_separation" data-title="Dombey and Son — Chapter 44: A Separation" data-chapter="A Separation" data-kind="chapter" data-tags="motif/night"></span>
-
-
-CHAPTER XLIII. The Watches of the [[motifs/night|Night]]
-CHAPTER XLIV. A Separation
-
-
-
-
-<span class="atom-split" data-atom="chapter_20_recognizant_and_reflective" data-title="Dombey and Son — Chapter 46: Recognizant and Reflective" data-chapter="Recognizant and Reflective" data-kind="chapter"></span>
-
-
-CHAPTER XLV. The Trusty Agent
-CHAPTER XLVI. Recognizant and Reflective
-
-
-
-
-<span class="atom-split" data-atom="chapter_21_the_flight_of_florence" data-title="Dombey and Son — Chapter 48: The Flight of Florence" data-chapter="The Flight of Florence" data-kind="chapter" data-tags="character/florence_dombey"></span>
-
-
-CHAPTER XLVII. The Thunderbolt
-CHAPTER XLVIII. The Flight of Florence
-
-
-
-
-<span class="atom-split" data-atom="chapter_22_mr_tootss_complaint" data-title="Dombey and Son — Chapter 50: Mr Toots’s Complaint" data-chapter="Mr Tootss Complaint" data-kind="chapter" data-tags="character/mr_toots"></span>
-
-
-CHAPTER XLIX. The Midshipman makes a Discovery
-CHAPTER L. Mr Toots’s Complaint
-
-
-
-
-<span class="atom-split" data-atom="chapter_23_secret_intelligence" data-title="Dombey and Son — Chapter 52: Secret Intelligence" data-chapter="Secret Intelligence" data-kind="chapter"></span>
-
-
-CHAPTER LI. Mr Dombey and the World
-CHAPTER LII. Secret Intelligence
-
-
-
-
-<span class="atom-split" data-atom="chapter_24_the_fugitives" data-title="Dombey and Son — Chapter 54: The Fugitives" data-chapter="The Fugitives" data-kind="chapter"></span>
-
-
-CHAPTER LIII. More Intelligence
-CHAPTER LIV. The Fugitives
-
-
-
-
-<span class="atom-split" data-atom="chapter_25_several_people_delighted_and_t" data-title="Dombey and Son — Chapter 56: Several People delighted, and the Game Chicken disgusted" data-chapter="Several People delighted and t" data-kind="chapter"></span>
-
-
-CHAPTER LV. Rob the Grinder loses his Place
-CHAPTER LVI. Several People delighted, and the Game Chicken disgusted
-
-
-
-
-<span class="atom-split" data-atom="chapter_26_after_a_lapse" data-title="Dombey and Son — Chapter 58: After a Lapse" data-chapter="After a Lapse" data-kind="chapter" data-tags="motif/marriage"></span>
-
-
-CHAPTER LVII. Another Wedding
-CHAPTER LVIII. After a Lapse
-
-
-
-
-<span class="atom-split" data-atom="chapter_27_chiefly_matrimonial" data-title="Dombey and Son — Chapter 60: Chiefly Matrimonial" data-chapter="Chiefly Matrimonial" data-kind="chapter" data-tags="motif/marriage,concept/marriage_and_fidelity"></span>
-
-
-CHAPTER LIX. Retribution
-CHAPTER LX. Chiefly Matrimonial
-
-
-
-
-<span class="atom-split" data-atom="chapter_28_final" data-title="Dombey and Son — Chapter 62: Final" data-chapter="Final" data-kind="chapter"></span>
-
-
-CHAPTER LXI. Relenting
-CHAPTER LXII.  Final
-PREFACE OF 1848
-PREFACE OF 1867
 
 
 
@@ -2676,7 +2410,7 @@ So here’s to Dombey—and Son—and Daughter!”
 
 
 
-<span class="atom-split" data-atom="chapter_33--part_01" data-title="Dombey and Son — Chapter 5 (part 1)" data-chapter="Chapter 33" data-kind="excerpt" data-tags="archetype/child,archetype/innocent,motif/blood,motif/death,motif/well,concept/conversion,concept/doubt,concept/history,concept/honour,concept/suffering,form/history"></span>
+<span class="atom-split" data-atom="chapter_33--part_01" data-title="Dombey and Son — Chapter 5 (part 1)" data-chapter="Chapter 33" data-kind="excerpt" data-tags="archetype/child,archetype/innocent,motif/blood,motif/death,motif/well,concept/conversion,concept/doubt,concept/history,concept/honour,concept/suffering,form/history,motif/childhood,form/social_novel,character/paul_dombey"></span>
 
 
 CHAPTER V.
@@ -4865,7 +4599,7 @@ earth contained a Dombey or a Son.
 
 
 
-<span class="atom-split" data-atom="chapter_36--part_01" data-title="Dombey and Son — Chapter 8 (part 1)" data-chapter="Chapter 36" data-kind="excerpt" data-tags="archetype/child,motif/childhood,motif/desire,motif/dreams,motif/fire,motif/home,motif/journey,motif/love,motif/nature,motif/road,motif/time,concept/doubt,concept/greatness,concept/history,concept/nature,form/history,character/major_bagstock,character/nurse"></span>
+<span class="atom-split" data-atom="chapter_36--part_01" data-title="Dombey and Son — Chapter 8 (part 1)" data-chapter="Chapter 36" data-kind="excerpt" data-tags="archetype/child,motif/childhood,motif/desire,motif/dreams,motif/fire,motif/home,motif/journey,motif/love,motif/nature,motif/road,motif/time,concept/doubt,concept/greatness,concept/history,concept/nature,form/history,character/major_bagstock,character/nurse,form/social_novel,character/paul_dombey"></span>
 
 
 CHAPTER VIII.
@@ -6540,7 +6274,7 @@ on the [[motifs/road|road]], that he would stick by him to the last.
 
 
 
-<span class="atom-split" data-atom="chapter_38--part_01" data-title="Dombey and Son — Chapter 10 (part 1)" data-chapter="Chapter 38" data-kind="excerpt" data-tags="topos/double,motif/death,motif/desire,motif/storm,motif/time,concept/freedom,concept/history,concept/honour,form/history,character/duke_of_york,character/major_bagstock"></span>
+<span class="atom-split" data-atom="chapter_38--part_01" data-title="Dombey and Son — Chapter 10 (part 1)" data-chapter="Chapter 38" data-kind="excerpt" data-tags="topos/double,motif/death,motif/desire,motif/storm,motif/time,concept/freedom,concept/history,concept/honour,form/history,character/duke_of_york,character/major_bagstock,form/social_novel,character/paul_dombey"></span>
 
 
 CHAPTER X.
@@ -7878,7 +7612,7 @@ and the upholsterer were never coming.
 
 
 
-<span class="atom-split" data-atom="chapter_40--part_01" data-title="Dombey and Son — Chapter 12 (part 1)" data-chapter="Chapter 40" data-kind="excerpt" data-tags="archetype/child,archetype/monster,motif/grave,motif/time,motif/water,motif/well,motif/window,concept/despair,concept/education,character/paul_dombey"></span>
+<span class="atom-split" data-atom="chapter_40--part_01" data-title="Dombey and Son — Chapter 12 (part 1)" data-chapter="Chapter 40" data-kind="excerpt" data-tags="archetype/child,archetype/monster,motif/grave,motif/time,motif/water,motif/well,motif/window,concept/despair,concept/education,character/paul_dombey,motif/home,character/captain_cuttle,character/walter_gay"></span>
 
 
 CHAPTER XII.
@@ -11212,7 +10946,7 @@ foreboding.
 
 
 
-<span class="atom-split" data-atom="chapter_44--part_01" data-title="Dombey and Son — Chapter 16 (part 1)" data-chapter="Chapter 44" data-kind="excerpt" data-tags="archetype/child,motif/city,motif/dawn,motif/grave,motif/night,motif/pain,motif/river,motif/rose,motif/stars,motif/time,motif/water,concept/fear,concept/wonder,character/bottom"></span>
+<span class="atom-split" data-atom="chapter_44--part_01" data-title="Dombey and Son — Chapter 16 (part 1)" data-chapter="Chapter 44" data-kind="excerpt" data-tags="archetype/child,motif/city,motif/dawn,motif/grave,motif/night,motif/pain,motif/river,motif/rose,motif/stars,motif/time,motif/water,concept/fear,concept/wonder,character/bottom,character/captain_cuttle"></span>
 
 
 CHAPTER XVI.
@@ -12031,7 +11765,7 @@ his own room.
 
 
 
-<span class="atom-split" data-atom="chapter_46--part_01" data-title="Dombey and Son — Chapter 18 (part 1)" data-chapter="Chapter 46" data-kind="excerpt" data-tags="archetype/child,motif/city,motif/home,motif/night,motif/river,motif/tears,motif/time,motif/well,motif/wind,motif/window,concept/melancholy,form/inscription,character/nurse"></span>
+<span class="atom-split" data-atom="chapter_46--part_01" data-title="Dombey and Son — Chapter 18 (part 1)" data-chapter="Chapter 46" data-kind="excerpt" data-tags="archetype/child,motif/city,motif/home,motif/night,motif/river,motif/tears,motif/time,motif/well,motif/wind,motif/window,concept/melancholy,form/inscription,character/nurse,form/social_novel,character/walter_gay,character/florence_dombey"></span>
 
 
 CHAPTER XVIII.
@@ -15721,7 +15455,7 @@ Di,—cats, boy, cats!
 
 
 
-<span class="atom-split" data-atom="chapter_51--part_01" data-title="Dombey and Son — Chapter 23 (part 1)" data-chapter="Chapter 51" data-kind="excerpt" data-tags="archetype/child,archetype/king,archetype/shadow,motif/bells,motif/dust,motif/ghosts,motif/leaves,motif/memory,motif/night,motif/summer,motif/time,motif/well,motif/window,concept/beauty,concept/solitude,concept/wonder,character/phantom,character/susan_nipper"></span>
+<span class="atom-split" data-atom="chapter_51--part_01" data-title="Dombey and Son — Chapter 23 (part 1)" data-chapter="Chapter 51" data-kind="excerpt" data-tags="archetype/child,archetype/king,archetype/shadow,motif/bells,motif/dust,motif/ghosts,motif/leaves,motif/memory,motif/night,motif/summer,motif/time,motif/well,motif/window,concept/beauty,concept/solitude,concept/wonder,character/phantom,character/susan_nipper,form/social_novel,character/florence_dombey"></span>
 
 
 CHAPTER XXIII.
@@ -17331,7 +17065,7 @@ to do it.
 
 
 
-<span class="atom-split" data-atom="chapter_53--part_01" data-title="Dombey and Son — Chapter 25 (part 1)" data-chapter="Chapter 53" data-kind="excerpt" data-tags="archetype/innocent,motif/home,motif/well,motif/window,concept/honour,concept/wonder,setting/court,character/captain_cuttle,character/solomon_gills"></span>
+<span class="atom-split" data-atom="chapter_53--part_01" data-title="Dombey and Son — Chapter 25 (part 1)" data-chapter="Chapter 53" data-kind="excerpt" data-tags="archetype/innocent,motif/home,motif/well,motif/window,concept/honour,concept/wonder,setting/court,character/captain_cuttle,character/solomon_gills,form/social_novel"></span>
 
 
 CHAPTER XXV.
@@ -18578,7 +18312,7 @@ maliciously enough: but trod upon no upturned face—as yet.
 
 
 
-<span class="atom-split" data-atom="chapter_55--part_01" data-title="Dombey and Son — Chapter 27 (part 1)" data-chapter="Chapter 55" data-kind="excerpt" data-tags="archetype/monster,motif/death,motif/dust,motif/river,motif/rose,motif/silence,motif/summer,motif/tears,motif/time,concept/beauty,concept/self"></span>
+<span class="atom-split" data-atom="chapter_55--part_01" data-title="Dombey and Son — Chapter 27 (part 1)" data-chapter="Chapter 55" data-kind="excerpt" data-tags="archetype/monster,motif/death,motif/dust,motif/river,motif/rose,motif/silence,motif/summer,motif/tears,motif/time,concept/beauty,concept/self,form/social_novel"></span>
 
 
 CHAPTER XXVII.
@@ -19909,7 +19643,7 @@ beautiful Mama, how to gain her father’s [[motifs/love|love]]; and in her [[mo
 
 
 
-<span class="atom-split" data-atom="chapter_57--part_01" data-title="Dombey and Son — Chapter 29 (part 1)" data-chapter="Chapter 57" data-kind="excerpt" data-tags="motif/birds,motif/chains,motif/childhood,motif/dust,motif/flowers,motif/home,motif/leaves,motif/nature,motif/stars,motif/summer,motif/time,motif/water,motif/well,motif/wind,motif/window,concept/hope,concept/nature"></span>
+<span class="atom-split" data-atom="chapter_57--part_01" data-title="Dombey and Son — Chapter 29 (part 1)" data-chapter="Chapter 57" data-kind="excerpt" data-tags="motif/birds,motif/chains,motif/childhood,motif/dust,motif/flowers,motif/home,motif/leaves,motif/nature,motif/stars,motif/summer,motif/time,motif/water,motif/well,motif/wind,motif/window,concept/hope,concept/nature,motif/marriage,form/social_novel"></span>
 
 
 CHAPTER XXIX.
@@ -21207,7 +20941,7 @@ found her on her bridal morning.
 
 
 
-<span class="atom-split" data-atom="chapter_59--part_01" data-title="Dombey and Son — Chapter 31 (part 1)" data-chapter="Chapter 59" data-kind="excerpt" data-tags="motif/clock,motif/dawn,motif/dust,motif/fire,motif/marriage,motif/nature,motif/night,motif/prayer,motif/sleep,motif/soul,motif/tears,motif/time,motif/water,motif/window,concept/beauty,concept/nature,setting/paris,character/captain_cuttle"></span>
+<span class="atom-split" data-atom="chapter_59--part_01" data-title="Dombey and Son — Chapter 31 (part 1)" data-chapter="Chapter 59" data-kind="excerpt" data-tags="motif/clock,motif/dawn,motif/dust,motif/fire,motif/marriage,motif/nature,motif/night,motif/prayer,motif/sleep,motif/soul,motif/tears,motif/time,motif/water,motif/window,concept/beauty,concept/nature,setting/paris,character/captain_cuttle,form/social_novel"></span>
 
 
 CHAPTER XXXI.
@@ -22786,7 +22520,7 @@ committed Walter’s [[concepts/body|body]] to the deep.
 
 
 
-<span class="atom-split" data-atom="chapter_61--part_01" data-title="Dombey and Son — Chapter 33 (part 1)" data-chapter="Chapter 61" data-kind="excerpt" data-tags="archetype/shadow,motif/city,motif/flowers,motif/garden,motif/home,motif/nature,motif/night,motif/road,motif/tears,motif/time,motif/well,concept/beauty,concept/greatness,concept/heroism,concept/humility,concept/nature,concept/self,setting/london"></span>
+<span class="atom-split" data-atom="chapter_61--part_01" data-title="Dombey and Son — Chapter 33 (part 1)" data-chapter="Chapter 61" data-kind="excerpt" data-tags="archetype/shadow,motif/city,motif/flowers,motif/garden,motif/home,motif/nature,motif/night,motif/road,motif/tears,motif/time,motif/well,concept/beauty,concept/greatness,concept/heroism,concept/humility,concept/nature,concept/self,setting/london,concept/family,form/social_novel"></span>
 
 
 CHAPTER XXXIII.
@@ -24037,7 +23771,7 @@ testimony!
 
 
 
-<span class="atom-split" data-atom="chapter_63--part_01" data-title="Dombey and Son — Chapter 35 (part 1)" data-chapter="Chapter 63" data-kind="excerpt" data-tags="archetype/child,archetype/damsel,motif/flowers,motif/home,motif/marriage,motif/nature,motif/pain,motif/time,motif/well,motif/wind,concept/nature,concept/truth,concept/wonder,character/speed"></span>
+<span class="atom-split" data-atom="chapter_63--part_01" data-title="Dombey and Son — Chapter 35 (part 1)" data-chapter="Chapter 63" data-kind="excerpt" data-tags="archetype/child,archetype/damsel,motif/flowers,motif/home,motif/marriage,motif/nature,motif/pain,motif/time,motif/well,motif/wind,concept/nature,concept/truth,concept/wonder,character/speed,form/social_novel"></span>
 
 
 CHAPTER XXXV.
@@ -30859,7 +30593,7 @@ footprint did she mark upon it, but he set his own there, straight.
 
 
 
-<span class="atom-split" data-atom="chapter_75--part_01" data-title="Dombey and Son — Chapter 47 (part 1)" data-chapter="Chapter 75" data-kind="excerpt" data-tags="archetype/child,archetype/innocent,motif/death,motif/dust,motif/fire,motif/leaves,motif/marriage,motif/nature,motif/night,motif/road,motif/spring,motif/time,concept/eternity,concept/guilt,concept/honour,concept/nature,concept/pride,concept/suffering,concept/truth"></span>
+<span class="atom-split" data-atom="chapter_75--part_01" data-title="Dombey and Son — Chapter 47 (part 1)" data-chapter="Chapter 75" data-kind="excerpt" data-tags="archetype/child,archetype/innocent,motif/death,motif/dust,motif/fire,motif/leaves,motif/marriage,motif/nature,motif/night,motif/road,motif/spring,motif/time,concept/eternity,concept/guilt,concept/honour,concept/nature,concept/pride,concept/suffering,concept/truth,character/florence_dombey"></span>
 
 
 CHAPTER XLVII.
@@ -32368,7 +32102,7 @@ slept more peacefully, and the Captain’s watch was undisturbed.
 
 
 
-<span class="atom-split" data-atom="chapter_77--part_01" data-title="Dombey and Son — Chapter 49 (part 1)" data-chapter="Chapter 77" data-kind="excerpt" data-tags="archetype/child,motif/city,motif/dreams,motif/fire,motif/grave,motif/hill,motif/home,motif/mirror,motif/night,motif/pain,motif/river,motif/tears,motif/time,motif/water,motif/window,concept/beauty,concept/body,concept/education,concept/pride,concept/self,character/captain_cuttle,character/florence_dombey"></span>
+<span class="atom-split" data-atom="chapter_77--part_01" data-title="Dombey and Son — Chapter 49 (part 1)" data-chapter="Chapter 77" data-kind="excerpt" data-tags="archetype/child,motif/city,motif/dreams,motif/fire,motif/grave,motif/hill,motif/home,motif/mirror,motif/night,motif/pain,motif/river,motif/tears,motif/time,motif/water,motif/window,concept/beauty,concept/body,concept/education,concept/pride,concept/self,character/captain_cuttle,character/florence_dombey,character/mr_toots"></span>
 
 
 CHAPTER XLIX.
@@ -38203,7 +37937,7 @@ her maiden life, and who had sent him her dear [[motifs/love|love]].
 
 
 
-<span class="atom-split" data-atom="chapter_85--part_01" data-title="Dombey and Son — Chapter 57 (part 1)" data-chapter="Chapter 85" data-kind="excerpt" data-tags="archetype/innocent,motif/city,motif/garden,motif/grave,motif/home,motif/horse,motif/love,motif/memory,motif/road,motif/rose,motif/spring,motif/summer,motif/tears,motif/time,motif/well"></span>
+<span class="atom-split" data-atom="chapter_85--part_01" data-title="Dombey and Son — Chapter 57 (part 1)" data-chapter="Chapter 85" data-kind="excerpt" data-tags="archetype/innocent,motif/city,motif/garden,motif/grave,motif/home,motif/horse,motif/love,motif/memory,motif/road,motif/rose,motif/spring,motif/summer,motif/tears,motif/time,motif/well,motif/marriage"></span>
 
 
 CHAPTER LVII.
@@ -39303,7 +39037,7 @@ wintry [[motifs/wind|wind]].
 
 
 
-<span class="atom-split" data-atom="chapter_87--part_01" data-title="Dombey and Son — Chapter 59 (part 1)" data-chapter="Chapter 87" data-kind="excerpt" data-tags="topos/quest,motif/childhood,motif/garden,motif/great_house,motif/soul,motif/spring,motif/tears,motif/time,motif/wind,concept/doubt,concept/honour,concept/loneliness,concept/pride,concept/resignation,setting/oxford"></span>
+<span class="atom-split" data-atom="chapter_87--part_01" data-title="Dombey and Son — Chapter 59 (part 1)" data-chapter="Chapter 87" data-kind="excerpt" data-tags="topos/quest,motif/childhood,motif/garden,motif/great_house,motif/soul,motif/spring,motif/tears,motif/time,motif/wind,concept/doubt,concept/honour,concept/loneliness,concept/pride,concept/resignation,setting/oxford,motif/marriage,concept/marriage_and_fidelity"></span>
 
 
 CHAPTER LIX.

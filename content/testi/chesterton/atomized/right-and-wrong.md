@@ -8,56 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/right-and-wrong" data-author="Chesterton" data-workhref="works/right-and-wrong-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="right-and-wrong" data-title="The Song of Right and Wrong" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il Canto del Giusto e dell'Ingiusto  
-
--------------------------------------------------------------  
-
-Banchetta col vino o digiuna con l'[[motifs/water|acqua]]  
-e il tuo [[concepts/honour|onore]] starà sicuro,  
-figlio e figlia di Dio Onnipotente,  
-lui il valoroso, lei la pura;  
-se un angelo giù dal cielo  
-ti reca altre cose da bere,  
-ringrazialo delle gentili premure,  
-e va' a versarle nel lavandino.  
-
-Il tè è come l'Oriente in cui cresce,  
-un gran Mandarino giallo  
-con urbanità di modi  
-e inconsapevolezza del peccato;  
-tutte le donne, come un harem,  
-alla sua codina vanno in fila;  
-e, come tutto l'Oriente in cui cresce,  
-è [[motifs/poison|Veleno]] quando è forte.  
-
-Il tè, benché Orientale,  
-è almeno un gentiluomo;  
-il cacao è un mascalzone e un vile,  
-il cacao è una bestia volgare,  
-il cacao è uno sciocco, sleale,  
-bugiardo, strisciante furfante e buffone,  
-e può [[motifs/well|ben]] essere grato  
-allo [[archetypes/fool|sciocco]] che lo trangugia.  
-
-Quanto a tutte le acque ventose,  
-piovvero come tempeste  
-quando la buona bevanda fu disonorata  
-dai beoni della città;  
-quando il vino rosso portò rossa rovina  
-e la [[motifs/death|danza]]-[[motifs/dance|di morte]] dei nostri tempi,  
-il Cielo ci mandò l'[[motifs/water|Acqua]] di Soda  
-come tormento per i nostri crimini.  
-- G.K. Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/right-and-wrong" data-author="Chesterton" data-workhref="works/right-and-wrong-(chesterton)" data-aliases="{&quot;right-and-wrong&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Song of Right and Wrong" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/fool,motif/dance,motif/death,motif/poison,motif/water,motif/well,concept/honour"></span>

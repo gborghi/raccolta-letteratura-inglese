@@ -73,9 +73,8 @@ tags:
 
 ## Capitoli / Chapters
 
-- [Part 1](/testi/chesterton/atomized/charlesdickens#chapter_01)
-- [Part 2](/testi/chesterton/atomized/charlesdickens#chapter_08)
-- [Part 2](/testi/chesterton/atomized/charlesdickens#chapter_09)
+- [Part 1](/testi/chesterton/atomized/charlesdickens#chapter_03--part_01)
+- [Part 2](/testi/chesterton/atomized/charlesdickens#chapter_10--part_01)
 
 ## Connections
 

@@ -38,7 +38,7 @@ tags:
 
 ## Testo / Text
 
-- [frenchenglish](/testi/chesterton/atomized/frenchenglish#frenchenglish)
+- [frenchenglish](/testi/chesterton/atomized/frenchenglish#part--part_01)
 
 ## Parti / Parts
 

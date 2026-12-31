@@ -40,7 +40,7 @@ tags:
 
 ## Testo / Text
 
-- [cockneys](/testi/chesterton/atomized/cockneys#cockneys)
+- [cockneys](/testi/chesterton/atomized/cockneys#part--part_01)
 
 ## Parti / Parts
 

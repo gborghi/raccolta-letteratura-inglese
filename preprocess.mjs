@@ -14,6 +14,7 @@ import { fileURLToPath } from "node:url"
 import { execSync } from "node:child_process"
 import zlib from "node:zlib"
 import { classifyUnit } from "./preprocess-classify.mjs"
+import { cleanReadingContent } from "./preprocess-toc.mjs"
 import { buildLinkIndex, resolveWikilinks, stripDeadLinks } from "./preprocess-links.mjs"
 
 // ---- per-work readability (prose only) ----------------------------------------
@@ -2425,5 +2426,14 @@ Se trovi una traduzione sbagliata o un errore in una pagina, [segnalalo](/feedba
       `${linkStats.left} left as-is; ${deadTotal} unlinked over ${deadStripped.size} targets ` +
       `(${deadTotal - noisyTotal} leading nowhere, ${noisyTotal} noisy-but-live) [${topDead}]`,
   )
+  // Remove heading-only reading parts and redirect their links to readable text.
+  // This runs after all indexes are generated, on SPA content only.
+  if (SPA) {
+    const cleaned = cleanReadingContent(ROOT)
+    console.log(
+      "reading content: " + cleaned.totalAtoms + " heading-only or empty parts in " +
+      cleaned.totalWorks + " works redirected to readable parts",
+    )
+  }
 }
 main()

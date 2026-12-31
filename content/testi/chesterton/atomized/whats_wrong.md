@@ -8,158 +8,10 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/whats_wrong" data-author="Chesterton" data-workhref="works/whats-wrong-(chesterton)"></div>
+<div class="atom-reader" data-work="testi/chesterton/atomized/whats_wrong" data-author="Chesterton" data-workhref="works/whats-wrong-(chesterton)" data-aliases="{&quot;whats_wrong&quot;:&quot;chapter_04_the_home_home_of_man&quot;,&quot;chapter_01_the_homelessness_of_man&quot;:&quot;chapter_05--part_01&quot;,&quot;chapter_02_imperialism_or_the_mistake_abo&quot;:&quot;chapter_04_the_home_home_of_man&quot;,&quot;chapter_03_feminism_or_the_mistake_about&quot;:&quot;chapter_04_the_home_home_of_man&quot;}"></div>
 
 
-<span class="atom-split" data-atom="whats_wrong" data-title="whats wrong" data-chapter="" data-kind="intro"></span>
-
-
-WHAT'S WRONG WITH THE WORLD
-
-by G.K. Chesterton
-
-(1910)
-
-(Scanned by Georges Allaire <gall@globetrotter.net>)
-
-* * *
-
-CONTENTS
-
-
-
-
-<span class="atom-split" data-atom="chapter_01_the_homelessness_of_man" data-title="whats wrong — Part 1: THE HOMELESSNESS OF MAN" data-chapter="THE HOMELESSNESS OF MAN" data-kind="chapter" data-tags="concept/fear,concept/history,form/history,character/jones"></span>
-
-
-PART ONE:  THE HOMELESSNESS OF MAN
-
-I      The Medical Mistake
-II     Wanted: An Unpractical Man
-III    The New Hypocrite
-IV     The [[concepts/fear|Fear]] of the Past
-V      The Unfinished Temple
-VI     The Enemies of Property
-VII    The Free Family
-XIII   The Wildness of Domesticity
-IX     [[concepts/history|History]] of Hudge and Gudge
-X      Oppression by Optimism
-XI     The Homelessness of [[characters/jones|Jones]]
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-PARTE PRIMA:  L'UOMO SENZA CASA
-
-I      L'errore medico
-II     Cercasi: un uomo poco pratico
-III    Il nuovo ipocrita
-IV     La [[concepts/fear|Paura]] del passato
-V      Il tempio incompiuto
-VI     I nemici della proprietà
-VII    La famiglia libera
-XIII   La selvatichezza del focolare domestico
-IX     [[concepts/history|Storia]] di Hudge e Gudge
-X      L'oppressione dell'ottimismo
-XI     [[characters/jones|Jones]] senza casa
-
-
-
-<span class="atom-split" data-atom="chapter_02_imperialism_or_the_mistake_abo" data-title="whats wrong — Part 2: IMPERIALISM, OR THE MISTAKE ABOUT MAN" data-chapter="IMPERIALISM OR THE MISTAKE ABO" data-kind="chapter" data-tags="concept/empire_and_imperialism,concept/nationalism_and_patriotism,concept/common_man,form/essay"></span>
-
-
-PART TWO:  IMPERIALISM, OR THE MISTAKE ABOUT MAN
-
-I      The Charm of Jingoism
-II     Wisdom and the Weather
-III    The Common Vision
-IV     The Insane Necessity
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-PARTE SECONDA:  L'IMPERIALISMO, OVVERO L'ERRORE SULL'UOMO
-
-I      Il fascino del jingoismo
-II     La saggezza e il tempo atmosferico
-III    La visione comune
-IV     La folle necessità
-
-
-
-<span class="atom-split" data-atom="chapter_03_feminism_or_the_mistake_about" data-title="whats wrong — Part 3: FEMINISM, OR THE MISTAKE ABOUT WOMAN" data-chapter="FEMINISM OR THE MISTAKE ABOUT" data-kind="chapter" data-tags="archetype/child,concept/education,concept/humility,concept/truth,character/queen"></span>
-
-
-PART THREE:  FEMINISM, OR THE MISTAKE ABOUT WOMAN
-
-I      The Unmilitary Suffragette
-II     The Universal Stick
-III    The Emancipation of Domesticity
-IV     The [[works/romance-(poe)|Romance]] of Thrift
-V      The Coldness of Chloe
-VI     The Pedant and the Savage
-VII    The Modern Surrender of Woman
-VIII   The Brand of the Fleur-de-Lis
-IX     Sincerity and the Gallows
-X      The Higher Anarchy
-XI     The [[characters/queen|Queen]] and the Suffragettes
-XII    The Modern Slave
-
-PART FOUR:  [[concepts/education|EDUCATION]], OR THE MISTAKE ABOUT THE [[archetypes/child|CHILD]]
-
-I      The Calvinism of To-day
-II     The Tribal Terror
-III    The Tricks of Environment
-IV     The [[concepts/truth|Truth]] About [[concepts/education|Education]]
-V      An Evil Cry
-VI     Authority the Unavoidable
-VII    The [[concepts/humility|Humility]] of Mrs. Grundy
-VIII   The Broken Rainbow
-IX     The Need for Narrowness
-X      The Case for the Public Schools
-XI     The School for Hypocrites
-XII    The Staleness of the New Schools
-XIII   The Outlawed Parent
-XIV    Folly and Female [[concepts/education|Education]]
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-PARTE TERZA:  FEMMINISMO, OVVERO L'ERRORE SULLA DONNA
-
-I      La Suffragetta Non Militare
-II     Il Bastone Universale
-III    L'Emancipazione della Domesticità
-IV     Il Romanzo del Risparmio
-V      La Freddezza di Cloe
-VI     Il Pedante e il Selvaggio
-VII    La Moderna Resa della Donna
-VIII   Il Marchio del Giglio
-IX     La Sincerità e la Forca
-X      L'Anarchia Superiore
-XI     La [[characters/queen|Regina]] e le Suffragette
-XII    Lo Schiavo Moderno
-
-PARTE QUARTA:  [[concepts/education|EDUCAZIONE]], OVVERO L'ERRORE SUL [[archetypes/child|BAMBINO]]
-
-I      Il Calvinismo di Oggi
-II     Il Terrore Tribale
-III    I Trucchi dell'Ambiente
-IV     La [[concepts/truth|Verità]] sull'[[concepts/education|Educazione]]
-V      Un Grido Malvagio
-VI     L'Autorità Inevitabile
-VII    L'[[concepts/humility|Umiltà]] della Signora Grundy
-VIII   L'Arcobaleno Spezzato
-IX     Il Bisogno di Ristrettezza
-X      In Difesa delle Scuole Pubbliche
-XI     La Scuola per Ipocriti
-XII    Il Ristagno delle Nuove Scuole
-XIII   Il Genitore Messo al Bando
-XIV    La Follia e l'[[concepts/education|Educazione]] Femminile
-
-
-
-<span class="atom-split" data-atom="chapter_04_the_home_home_of_man" data-title="whats wrong — Part 5: THE HOME OF MAN" data-chapter="THE Home HOME OF MAN" data-kind="chapter" data-tags="motif/home,motif/well,concept/comradeship,concept/education,concept/friendship"></span>
+<span class="atom-split" data-atom="chapter_04_the_home_home_of_man" data-title="whats wrong — Part 5: THE HOME OF MAN" data-chapter="THE Home HOME OF MAN" data-kind="chapter" data-tags="motif/home,motif/well,concept/comradeship,concept/education,concept/friendship,concept/empire_and_imperialism,concept/nationalism_and_patriotism,concept/common_man,form/essay,archetype/child,concept/humility,concept/truth,character/queen"></span>
 
 
 PART FIVE:  THE [[motifs/home|HOME]] OF MAN
@@ -301,7 +153,7 @@ G. K. Chesterton.
 
 
 
-<span class="atom-split" data-atom="chapter_05--part_01" data-title="whats wrong — Part 1 (part 1)" data-chapter="Chapter 05" data-kind="excerpt" data-tags="motif/home,motif/lion,motif/nature,motif/soul,motif/well,concept/body,concept/doubt,concept/eugenics,concept/individualism,concept/madness,concept/nature,concept/poverty"></span>
+<span class="atom-split" data-atom="chapter_05--part_01" data-title="whats wrong — Part 1 (part 1)" data-chapter="Chapter 05" data-kind="excerpt" data-tags="motif/home,motif/lion,motif/nature,motif/soul,motif/well,concept/body,concept/doubt,concept/eugenics,concept/individualism,concept/madness,concept/nature,concept/poverty,concept/fear,concept/history,form/history,character/jones"></span>
 
 
 PART ONE

@@ -8,7 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/don_quixote" data-author="Chesterton" data-workhref="works/don-quixote-(chesterton)"></div>
+<div class="atom-reader" data-work="testi/chesterton/atomized/don_quixote" data-author="Chesterton" data-workhref="works/don-quixote-(chesterton)" data-aliases="{&quot;chapter_01&quot;:&quot;chapter_02--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="don_quixote" data-title="The Return of Don Quixote" data-chapter="" data-kind="intro"></span>
@@ -49,8 +49,7 @@ CONTENTS
 
 
 
-<span class="atom-split" data-atom="chapter_01" data-title="Don Quixote — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="archetype/king,motif/summer,character/don_quixote"></span>
-
+<span class="atom-split" data-atom="chapter_02--part_01" data-title="Don Quixote — Chapter 1 (part 1)" data-chapter="Chapter 02" data-kind="excerpt" data-tags="archetype/king,motif/garden,motif/lion,motif/silence,motif/well,motif/window,concept/doubt,concept/hope,character/don_quixote,character/richard,motif/summer"></span>
 
 CHAPTER
 I  A HOLE IN THE CASTE
@@ -77,40 +76,6 @@ XVIII THE SECRET OF SEAWOOD XIX THE RETURN OF [[characters/don-quixote|DON QUIXO
 THE RETURN OF [[characters/don-quixote|DON QUIXOTE]]
 
 -^-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO
-I  UNA FALLA NELLA CASTA
-II  UN UOMO PERICOLOSO
-III  LA SCALA NELLA BIBLIOTECA
-IV  IL PRIMO PROCESSO DI JOHN BRAINTREE
-V  IL SECONDO PROCESSO DI JOHN BRAINTREE
-VI  UN INCARICO DA COLORISTA
-VII  «BLONDEL IL TROVATORE»
-VIII  LE DISAVVENTURE DI MONKEY
-IX  IL MISTERO DI UNA CARROZZA
-X  QUANDO I DOTTORI NON CONCORDANO
-XI  LA FOLLIA DEL BIBLIOTECARIO
-XII  L'UOMO DI STATO E IL PADIGLIONE [[motifs/summer|ESTIVO]]
-XIII  IL VITTORIANO E LA FRECCIA
-XIV  IL RITORNO DEL CAVALIERE ERRANTE
-XV  LA SEPARAZIONE DELLE STRADE
-XVI  IL GIUDIZIO DEL [[archetypes/king|RE]]
-XVII  LA PARTENZA DI [[characters/don-quixote|DON QUIXOTE]]
-XVIII IL SEGRETO DI SEAWOOD XIX IL RITORNO DI [[characters/don-quixote|DON QUIXOTE]]
-
--^-
-
-IL RITORNO DI [[characters/don-quixote|DON QUIXOTE]]
-
--^-
-
-
-
-<span class="atom-split" data-atom="chapter_02--part_01" data-title="Don Quixote — Chapter 1 (part 1)" data-chapter="Chapter 02" data-kind="excerpt" data-tags="archetype/king,motif/garden,motif/lion,motif/silence,motif/well,motif/window,concept/doubt,concept/hope,character/don_quixote,character/richard"></span>
-
 
 CHAPTER I
 
@@ -233,8 +198,33 @@ a dolorous expression which was almost comic; especially in
 connection with the sporting colours of his neckties and waistcoats,
 which were almost as lively as the colours on his brush.
 
-
 <span class="qlang-split" data-lang="it"></span>
+
+CAPITOLO
+I  UNA FALLA NELLA CASTA
+II  UN UOMO PERICOLOSO
+III  LA SCALA NELLA BIBLIOTECA
+IV  IL PRIMO PROCESSO DI JOHN BRAINTREE
+V  IL SECONDO PROCESSO DI JOHN BRAINTREE
+VI  UN INCARICO DA COLORISTA
+VII  «BLONDEL IL TROVATORE»
+VIII  LE DISAVVENTURE DI MONKEY
+IX  IL MISTERO DI UNA CARROZZA
+X  QUANDO I DOTTORI NON CONCORDANO
+XI  LA FOLLIA DEL BIBLIOTECARIO
+XII  L'UOMO DI STATO E IL PADIGLIONE [[motifs/summer|ESTIVO]]
+XIII  IL VITTORIANO E LA FRECCIA
+XIV  IL RITORNO DEL CAVALIERE ERRANTE
+XV  LA SEPARAZIONE DELLE STRADE
+XVI  IL GIUDIZIO DEL [[archetypes/king|RE]]
+XVII  LA PARTENZA DI [[characters/don-quixote|DON QUIXOTE]]
+XVIII IL SEGRETO DI SEAWOOD XIX IL RITORNO DI [[characters/don-quixote|DON QUIXOTE]]
+
+-^-
+
+IL RITORNO DI [[characters/don-quixote|DON QUIXOTE]]
+
+-^-
 
 CAPITOLO I
 
@@ -265,8 +255,6 @@ Il che era abbastanza vero, senza [[concepts/doubt|dubbio]], ché ella era una r
 «Al presente non sbirci in chiesa attraverso alcuna [[motifs/window|finestra]],» osservò la signora, «né ti è mai venuto in mente di farlo neppure attraverso la porta.»
 
 «Oh, lascio tutto ciò a te,» disse egli, e riprese a spennellare in [[motifs/silence|silenzio]]. Era intento a un modesto interno raffigurante «La sala del trono di [[characters/richard|Richard]] Cuor di [[motifs/lion|Leone]]», che trattava secondo uno schema di scarlatto, cremisi e porpora che la signorina Ashley si sforzava invano d'arrestare; per quanto ella avesse davvero qualche diritto di protesta in materia, avendo sia scelto il soggetto medievale, sia perfino scritto il dramma, per quel tanto che i suoi più scapigliati collaboratori le consentivano. Trattava tutto di Blondel, il trovatore, che portava la serenata a Cuor di [[motifs/lion|Leone]] e a molte altre persone; compresa la figlia della casa; la quale, appassionata di recite, non gli dava tregua. L'onorevole Douglas Murrel, o Monkey, affrontava allegramente il suo insuccesso nella scenografia, essendo riuscito con eguale insuccesso in molte altre cose. Era uomo di vasta cultura, e aveva fallito in tutte le materie. Aveva fallito in particolare nella politica; essendo stato un tempo chiamato il futuro capo del suo partito, quale che esso fosse. Ma nel momento supremo non era riuscito ad afferrare la connessione logica tra il principio di tassare le riserve di caccia ai cervi e quello di conservare un vecchio modello di fucile per l'esercito delle Indie: e il nipote di un prestatore su pegno alsaziano, alla cui mente lucida la connessione risultava più evidente, gli era scivolato al posto. Da allora aveva mostrato quel gusto per le compagnie di basso rango che ha tenuto tanti aristocratici lontani dai guai e il loro paese lontano dai pericoli, e l'aveva mostrato in modo incongruo (come talvolta essi fanno) con qualcosa di vagamente gergale e da stalla nell'abbigliamento e nell'aspetto stesso, quasi fosse uno stalliere senza scopo. Aveva i capelli chiarissimi che cominciavano a imbiancare assai prematuramente; ché anch'egli era giovane, benché di molti anni più anziano della sua compagna. Il volto, comune ma non banale, portava abitualmente un'espressione dolorosa quasi comica; specie in unione con i colori sportivi delle sue cravatte e dei suoi panciotti, vivaci quasi quanto i colori sul suo pennello.
-
-
 
 <span class="atom-split" data-atom="chapter_02--part_02" data-title="Don Quixote — Chapter 1 (part 2)" data-chapter="Chapter 02" data-kind="excerpt" data-tags="archetype/child,archetype/fool,motif/silence,motif/tears,motif/time,motif/well,concept/hope,concept/immortality,concept/jealousy,concept/wonder,form/historical_novel,histref/renaissance,setting/oxford,character/arthur,character/don_quixote,character/oliver,character/viola"></span>
 

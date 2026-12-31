@@ -8,25 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/sussex" data-author="Belloc" data-workhref="works/sussex-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="sussex" data-title="Sussex" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-PART I. THE PHYSICAL NATURE OF THE COUNTY
-
-PART II. THE HISTORICAL DEVELOPMENT OF SUSSEX
-
-PART III. THE INDIVIDUAL CHARACTER OF SUSSEX AND THE WAY TO SEE THE COUNTY
-
-The first edition
-
-The original frontispiece: THE VILLAGE OF BATTLE
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/sussex" data-author="Belloc" data-workhref="works/sussex-(belloc)" data-aliases="{&quot;sussex&quot;:&quot;chapter_01_the_physical_nature_of_the_cou--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_the_physical_nature_of_the_cou--part_01" data-title="Sussex — Part 1: THE PHYSICAL NATURE OF THE COUNTY (part 1)" data-chapter="THE PHYSICAL NATURE OF THE COU" data-kind="excerpt" data-tags="motif/river"></span>

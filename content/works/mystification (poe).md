@@ -31,7 +31,7 @@ tags:
 
 ## Testo / Text
 
-- [Mystification](/testi/poe/atomized/mystification#mystification)
+- [Mystification](/testi/poe/atomized/mystification#part--part_01)
 
 ## Parti / Parts
 

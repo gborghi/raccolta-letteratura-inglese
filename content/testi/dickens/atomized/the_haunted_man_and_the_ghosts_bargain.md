@@ -8,22 +8,12 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/the_haunted_man_and_the_ghosts_bargain" data-author="Dickens" data-workhref="works/the-haunted-man-and-the-ghost's-bargain-(dickens)"></div>
-
-
-<span class="atom-split" data-atom="the_haunted_man_and_the_ghosts_bargain" data-title="The Haunted Man and the Ghost's Bargain" data-chapter="" data-kind="intro"></span>
-
-
-THE HAUNTED MAN AND THE [[archetypes/ghost|GHOST]]’S BARGAIN
-
-
-
-
-
+<div class="atom-reader" data-work="testi/dickens/atomized/the_haunted_man_and_the_ghosts_bargain" data-author="Dickens" data-workhref="works/the-haunted-man-and-the-ghost's-bargain-(dickens)" data-aliases="{&quot;the_haunted_man_and_the_ghosts_bargain&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="The Haunted Man and the Ghost's Bargain — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="archetype/ghost,archetype/shadow,motif/birds,motif/cave,motif/city,motif/fire,motif/grave,motif/journey,motif/night,motif/snow,motif/time,motif/well,motif/wind,motif/winter,setting/mountains"></span>
 
+THE HAUNTED MAN AND THE [[archetypes/ghost|GHOST]]’S BARGAIN
 
 CHAPTER I
 The Gift Bestowed
@@ -137,9 +127,6 @@ the Robbers’ [[motifs/cave|Cave]], or had some small misgivings that the fierc
 old woman, with the crutch, who used to start out of the box in the
 merchant Abudah’s bedroom, might, one of these nights, be found upon the
 stairs, in the long, cold, dusky [[motifs/journey|journey]] up to bed.
-
-
-
 
 <span class="atom-split" data-atom="chapter_01--part_02" data-title="The Haunted Man and the Ghost's Bargain — Chapter 1 (part 2)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="archetype/child,archetype/ghost,archetype/monster,archetype/shadow,motif/blood,motif/clock,motif/fire,motif/ghosts,motif/grave,motif/home,motif/horse,motif/leaves,motif/mirror,motif/night,motif/noon,motif/river,motif/rose,motif/sleep,motif/time,motif/water,motif/wind,motif/window,concept/mercy,concept/pride,character/nurse,character/sunday"></span>
 

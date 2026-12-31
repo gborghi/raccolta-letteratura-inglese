@@ -41,7 +41,7 @@ tags:
 
 ## Testo / Text
 
-- [Pickwick](/testi/chesterton/atomized/pickwick#pickwick)
+- [Pickwick](/testi/chesterton/atomized/pickwick#part--part_01)
 
 ## Parti / Parts
 

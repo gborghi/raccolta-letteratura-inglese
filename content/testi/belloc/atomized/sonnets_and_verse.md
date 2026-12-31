@@ -8,355 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/sonnets_and_verse" data-author="Belloc" data-workhref="works/sonnets-and-verse-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="sonnets_and_verse" data-title="Sonnets and Verse" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-
-
-
-<span class="atom-split" data-atom="story_01_sonnets" data-title="Sonnets and Verse — Sonnets" data-chapter="Sonnets" data-kind="story" data-tags="form/sonnet"></span>
-
-
-SONNETS
-SONNETS
-LYRICAL, DIDACTIC AND GROTESQUE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Sonetti  
-Lirici, didattici e grotteschi
-
-
-
-<span class="atom-split" data-atom="story_02_to_dives" data-title="Sonnets and Verse — To Dives" data-chapter="To Dives" data-kind="story" data-tags="form/poem"></span>
-
-
-TO DIVES
-
-STANZAS WRITTEN ON BATTERSEA BRIDGE DURING A SOUTH-WESTERLY GALE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Tuffare nelle profondità
-
-Stanze scritte sul ponte di Battersea durante una tempesta da sud-ovest
-
-
-
-<span class="atom-split" data-atom="story_03_the_south_country" data-title="Sonnets and Verse — The South Country" data-chapter="The South Country" data-kind="story" data-tags="form/poem"></span>
-
-
-THE SOUTH COUNTRY
-THE FANATIC
-THE EARLY MORNING
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il Sud  
-Il fanatico  
-La mattina presto
-
-
-
-<span class="atom-split" data-atom="story_04_our_lord_and_our_lady" data-title="Sonnets and Verse — Our Lord And Our Lady" data-chapter="Our Lord And Our Lady" data-kind="story" data-tags="form/poem"></span>
-
-
-OUR LORD AND OUR LADY
-COURTESY
-THE NIGHT
-THE LEADER
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il nostro Signore e la nostra Signora  
-La cortesia… La notte… Il leader
-
-
-
-<span class="atom-split" data-atom="story_05_a_bivouac" data-title="Sonnets and Verse — A Bivouac" data-chapter="A Bivouac" data-kind="story" data-tags="form/poem"></span>
-
-
-A BIVOUAC
-TO THE BALLIOL MEN STILL IN AFRICA
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Un bivacco  
-Per i soldati Balliol ancora in Africa
-
-
-
-<span class="atom-split" data-atom="story_06_the_rebel" data-title="Sonnets and Verse — The Rebel" data-chapter="The Rebel" data-kind="story" data-tags="form/poem"></span>
-
-
-THE REBEL
-THE PROPHET LOST IN THE HILLS AT EVENING
-
-THE END OF THE ROAD
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il ribelle  
-Il profeta perduto tra le colline al tramonto
-
-La fine della strada
-
-
-
-<span class="atom-split" data-atom="story_07_an_oracle" data-title="Sonnets and Verse — An Oracle" data-chapter="An Oracle" data-kind="story" data-tags="form/poem"></span>
-
-
-AN ORACLE
-THAT WARNED THE WRITER WHEN ON PILGRIMAGE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Un oracolo che avvertì lo scrittore durante il suo pellegrinaggio
-
-
-
-<span class="atom-split" data-atom="story_08_the_death_and_last_confession_of_wanderi" data-title="Sonnets and Verse — The Death And Last Confession Of Wandering Peter" data-chapter="The Death And Last Confession Of Wanderi" data-kind="story" data-tags="form/poem"></span>
-
-
-THE DEATH AND LAST CONFESSION OF WANDERING PETER
-DEDICATORY ODE
-DEDICATION ON THE GIFT OF A BOOK TO A CHILD
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La morte e l’ultima confessione di Peter il Vagabondo  
-Ode dedicata  
-Dedica al dono di un libro a un bambino
-
-
-
-<span class="atom-split" data-atom="story_09_dedication_of_a_childs_book_of_imaginary" data-title="Sonnets and Verse — Dedication Of A Child’S Book Of Imaginary Tales" data-chapter="Dedication Of A ChildS Book Of Imaginary" data-kind="story" data-tags="form/poem"></span>
-
-
-DEDICATION OF A CHILD’S BOOK OF IMAGINARY TALES
-WHEREIN WRONG-DOERS SUFFER
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Dedica di un libro per bambini di storie immaginarie  
-in cui i malviventi soffrono
-
-
-
-<span class="atom-split" data-atom="story_10_homage" data-title="Sonnets and Verse — Homage" data-chapter="Homage" data-kind="story" data-tags="form/poem"></span>
-
-
-HOMAGE
-THE MOON’S FUNERAL
-THE HAPPY JOURNALIST
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Omaggio: Il funerale della luna, il giornalista felice
-
-
-
-<span class="atom-split" data-atom="story_11_lines_to_a_don" data-title="Sonnets and Verse — Lines To A Don" data-chapter="Lines To A Don" data-kind="story" data-tags="form/poem"></span>
-
-
-LINES TO A DON
-NEWDIGATE POEM
-THE YELLOW MUSTARD
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-"Linee a un Don" – Poesia di genere "Newdigate" – "Il Senape Giallo"
-
-
-
-<span class="atom-split" data-atom="story_12_the_politician_or_the_irish_earldom" data-title="Sonnets and Verse — The Politician Or The Irish Earldom" data-chapter="The Politician Or The Irish Earldom" data-kind="story" data-tags="form/poem"></span>
-
-
-THE POLITICIAN OR THE IRISH EARLDOM
-THE LOSER
-SONGS
-
-NOËL
-THE BIRDS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il politico o il ducato irlandese  
-Il perdente  
-Canti
-
-Natale  
-Gli uccelli
-
-
-
-<span class="atom-split" data-atom="story_13_in_a_boat" data-title="Sonnets and Verse — In A Boat" data-chapter="In A Boat" data-kind="story" data-tags="form/poem"></span>
-
-
-IN A BOAT
-
-SONG
-THE RING
-CUCKOO!
-THE LITTLE SERVING MAID
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-In una barca
-
-Canto  
-L’anello  
-Cuco!  
-La piccola cameriera
-
-
-
-<span class="atom-split" data-atom="story_14_auvergnat" data-title="Sonnets and Verse — Auvergnat" data-chapter="Auvergnat" data-kind="story" data-tags="motif/wine_and_drink,form/poem"></span>
-
-
-AUVERGNAT
-DRINKING SONG
-ON THE EXCELLENCE OF BURGUNDY WINE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-AUVERGNATE  
-CANZONE DEL BEVERE  
-SULL’ECCELLENZA DEL VINO DI BURGUNDO
-
-
-
-<span class="atom-split" data-atom="story_15_drinking_dirge" data-title="Sonnets and Verse — Drinking Dirge" data-chapter="Drinking Dirge" data-kind="story" data-tags="motif/wine_and_drink,form/poem"></span>
-
-
-DRINKING DIRGE
-ENVOI
-WEST SUSSEX DRINKING SONG
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-"Canzone del bere di West Sussex"
-
-
-
-<span class="atom-split" data-atom="story_16_a_ballad_on_sociological_economics" data-title="Sonnets and Verse — A Ballad On Sociological Economics" data-chapter="A Ballad On Sociological Economics" data-kind="story" data-tags="form/ballad"></span>
-
-
-A BALLAD ON SOCIOLOGICAL ECONOMICS
-HERETICS ALL
-HA’NACKER MILL
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Una ballata sull’economia sociologica  
-Eretici tutti,  
-avete il colpevole…
-
-
-
-<span class="atom-split" data-atom="story_17_tarantella" data-title="Sonnets and Verse — Tarantella" data-chapter="Tarantella" data-kind="story" data-tags="form/poem"></span>
-
-
-TARANTELLA
-
-THE CHAUNTY OF THE “NONA”
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Tarantella
-
-La grazia della “nonna”
-
-
-
-<span class="atom-split" data-atom="story_18_the_winged_horse" data-title="Sonnets and Verse — The Winged Horse" data-chapter="The Winged Horse" data-kind="story" data-tags="form/ballad"></span>
-
-
-THE WINGED HORSE
-STREPHON’S SONG
-BALLADES
-SHORT BALLADE AND POSTSCRIPT ON CONSOLS AND BOERS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il cavallo alato  
-La canzone di Strephon  
-Ballate  
-Breve ballata e postfazione su consoli e boeri
-
-
-
-<span class="atom-split" data-atom="story_19_ballade_of_the_unanswered_question" data-title="Sonnets and Verse — Ballade Of The Unanswered Question" data-chapter="Ballade Of The Unanswered Question" data-kind="story" data-tags="form/ballad"></span>
-
-
-BALLADE OF THE UNANSWERED QUESTION
-BALLADE TO OUR LADY OF CZESTOCHOWA
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Ballata della domanda senza risposta  
-Ballata alla nostra Signora di Częstochowa
-
-
-
-<span class="atom-split" data-atom="story_20_ballade_of_hell_and_of_mrs_roebeck" data-title="Sonnets and Verse — Ballade Of Hell And Of Mrs Roebeck" data-chapter="Ballade Of Hell And Of Mrs Roebeck" data-kind="story" data-tags="form/ballad"></span>
-
-
-BALLADE OF HELL AND OF MRS ROEBECK
-BALLADE OF UNSUCCESSFUL MEN
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Ballata dell’inferno e di Mrs Roebek  
-Ballata degli uomini falliti
-
-
-
-<span class="atom-split" data-atom="story_21_ballade_of_the_heresiarchs" data-title="Sonnets and Verse — Ballade Of The Heresiarchs" data-chapter="Ballade Of The Heresiarchs" data-kind="story" data-tags="form/ballad"></span>
-
-
-BALLADE OF THE HERESIARCHS
-EPIGRAMS
-
-THE BALLAD OF VAL-ÈS-DUNES
-
-To
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Ballata degli eresiarchi  
-Epigrammi
-
-La ballata di Val-Es-Dunes
-
-To
-
+<div class="atom-reader" data-work="testi/belloc/atomized/sonnets_and_verse" data-author="Belloc" data-workhref="works/sonnets-and-verse-(belloc)" data-aliases="{&quot;sonnets_and_verse&quot;:&quot;story_22_john_swinnerton_phillimore&quot;,&quot;story_01_sonnets&quot;:&quot;story_23_sonnets--part_01&quot;,&quot;story_02_to_dives&quot;:&quot;story_24_lyrical_didactic_and_grotesque&quot;,&quot;story_03_the_south_country&quot;:&quot;story_25_the_south_country&quot;,&quot;story_04_our_lord_and_our_lady&quot;:&quot;story_28_our_lord_and_our_lady&quot;,&quot;story_05_a_bivouac&quot;:&quot;story_32_a_bivouac&quot;,&quot;story_06_the_rebel&quot;:&quot;story_34_the_rebel&quot;,&quot;story_07_an_oracle&quot;:&quot;story_36_an_oracle&quot;,&quot;story_08_the_death_and_last_confession_of_wanderi&quot;:&quot;story_37_the_death_and_last_confession_of_wanderi&quot;,&quot;story_09_dedication_of_a_childs_book_of_imaginary&quot;:&quot;story_40_dedication_of_a_childs_book_of_imaginary&quot;,&quot;story_10_homage&quot;:&quot;story_41_homage&quot;,&quot;story_11_lines_to_a_don&quot;:&quot;story_44_lines_to_a_don&quot;,&quot;story_12_the_politician_or_the_irish_earldom&quot;:&quot;story_47_the_politician_or_the_irish_earldom&quot;,&quot;story_13_in_a_boat&quot;:&quot;story_51_in_a_boat&quot;,&quot;story_14_auvergnat&quot;:&quot;story_55_auvergnat&quot;,&quot;story_15_drinking_dirge&quot;:&quot;story_57_drinking_dirge&quot;,&quot;story_16_a_ballad_on_sociological_economics&quot;:&quot;story_60_a_ballad_on_sociological_economics&quot;,&quot;story_17_tarantella&quot;:&quot;story_63_tarantella&quot;,&quot;story_18_the_winged_horse&quot;:&quot;story_64_the_winged_horse&quot;,&quot;story_19_ballade_of_the_unanswered_question&quot;:&quot;story_67_ballade_of_the_unanswered_question&quot;,&quot;story_20_ballade_of_hell_and_of_mrs_roebeck&quot;:&quot;story_69_ballade_of_hell_and_of_mrs_roebeck&quot;,&quot;story_21_ballade_of_the_heresiarchs&quot;:&quot;story_71_ballade_of_the_heresiarchs&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_22_john_swinnerton_phillimore" data-title="Sonnets and Verse — John Swinnerton Phillimore" data-chapter="John Swinnerton Phillimore" data-kind="story" data-tags="motif/childhood,concept/memory,concept/nostalgia,form/poem"></span>
@@ -407,7 +59,7 @@ Anche loro raggiungono la forma delle cose perfette.
 
 
 
-<span class="atom-split" data-atom="story_23_sonnets--part_01" data-title="Sonnets and Verse — Sonnets (part 1)" data-chapter="Sonnets" data-kind="excerpt" data-tags="motif/hill,concept/faith,concept/mortality"></span>
+<span class="atom-split" data-atom="story_23_sonnets--part_01" data-title="Sonnets and Verse — Sonnets (part 1)" data-chapter="Sonnets" data-kind="excerpt" data-tags="motif/hill,concept/faith,concept/mortality,form/sonnet"></span>
 
 
 SONNETS
@@ -2707,7 +2359,7 @@ Cosa non hai mai rifiutato?
 
 
 
-<span class="atom-split" data-atom="story_25_the_south_country" data-title="Sonnets and Verse — The South Country" data-chapter="The South Country" data-kind="story" data-tags="concept/faith"></span>
+<span class="atom-split" data-atom="story_25_the_south_country" data-title="Sonnets and Verse — The South Country" data-chapter="The South Country" data-kind="story" data-tags="concept/faith,form/poem"></span>
 
 
 THE SOUTH COUNTRY
@@ -3297,7 +2949,7 @@ Mio fratello, buongiorno; mia sorella, buonanotte.
 
 
 
-<span class="atom-split" data-atom="story_28_our_lord_and_our_lady" data-title="Sonnets and Verse — Our Lord And Our Lady" data-chapter="Our Lord And Our Lady" data-kind="story" data-tags="motif/cross,motif/moon,concept/incarnation,concept/self_sacrifice,form/ballad,setting/jerusalem,character/the_virgin_mary,character/christ"></span>
+<span class="atom-split" data-atom="story_28_our_lord_and_our_lady" data-title="Sonnets and Verse — Our Lord And Our Lady" data-chapter="Our Lord And Our Lady" data-kind="story" data-tags="motif/cross,motif/moon,concept/incarnation,concept/self_sacrifice,form/ballad,setting/jerusalem,character/the_virgin_mary,character/christ,form/poem"></span>
 
 
 OUR LORD AND OUR LADY
@@ -4529,7 +4181,7 @@ Fino a quando non ebbi placato i miei desideri a Roma.
 
 
 
-<span class="atom-split" data-atom="story_36_an_oracle" data-title="Sonnets and Verse — An Oracle" data-chapter="An Oracle" data-kind="story" data-tags="archetype/pilgrim"></span>
+<span class="atom-split" data-atom="story_36_an_oracle" data-title="Sonnets and Verse — An Oracle" data-chapter="An Oracle" data-kind="story" data-tags="archetype/pilgrim,form/poem"></span>
 
 
 AN ORACLE
@@ -4613,7 +4265,7 @@ Il grande tentativo del [[archetypes/pilgrim|>Pellegrino]] fallirà.
 
 
 
-<span class="atom-split" data-atom="story_37_the_death_and_last_confession_of_wanderi" data-title="Sonnets and Verse — The Death And Last Confession Of Wandering Peter" data-chapter="The Death And Last Confession Of Wanderi" data-kind="story" data-tags="topos/journey_of_life,motif/journey,concept/death,concept/heaven_and_the_afterlife,concept/faith,form/narrative_poem,setting/france,character/st_peter,character/satan,character/michael"></span>
+<span class="atom-split" data-atom="story_37_the_death_and_last_confession_of_wanderi" data-title="Sonnets and Verse — The Death And Last Confession Of Wandering Peter" data-chapter="The Death And Last Confession Of Wanderi" data-kind="story" data-tags="topos/journey_of_life,motif/journey,concept/death,concept/heaven_and_the_afterlife,concept/faith,form/narrative_poem,setting/france,character/st_peter,character/satan,character/michael,form/poem"></span>
 
 
 THE DEATH AND LAST CONFESSION OF WANDERING PETER
@@ -5540,7 +5192,7 @@ Stanno facendo qualcosa di piuttosto sbagliato.
 
 
 
-<span class="atom-split" data-atom="story_41_homage" data-title="Sonnets and Verse — Homage" data-chapter="Homage" data-kind="story" data-tags="motif/light_and_dark,motif/flowers,motif/stars,motif/dawn,concept/beauty,form/lyric,setting/mountains"></span>
+<span class="atom-split" data-atom="story_41_homage" data-title="Sonnets and Verse — Homage" data-chapter="Homage" data-kind="story" data-tags="motif/light_and_dark,motif/flowers,motif/stars,motif/dawn,concept/beauty,form/lyric,setting/mountains,form/poem"></span>
 
 
 HOMAGE
@@ -5858,7 +5510,7 @@ Sono felice come un re!
 
 
 
-<span class="atom-split" data-atom="story_44_lines_to_a_don" data-title="Sonnets and Verse — Lines To A Don" data-chapter="Lines To A Don" data-kind="story" data-tags="concept/satire_of_society,concept/education,concept/wit,form/satire,setting/oxford,character/g_k_chesterton"></span>
+<span class="atom-split" data-atom="story_44_lines_to_a_don" data-title="Sonnets and Verse — Lines To A Don" data-chapter="Lines To A Don" data-kind="story" data-tags="concept/satire_of_society,concept/education,concept/wit,form/satire,setting/oxford,character/g_k_chesterton,form/poem"></span>
 
 
 LINES TO A DON
@@ -6642,7 +6294,7 @@ Vedere crescere il senape giallo.
 
 
 
-<span class="atom-split" data-atom="story_47_the_politician_or_the_irish_earldom" data-title="Sonnets and Verse — The Politician Or The Irish Earldom" data-chapter="The Politician Or The Irish Earldom" data-kind="story" data-tags="archetype/corrupt_official,concept/satire_of_society,concept/power_and_corruption,concept/hypocrisy,form/satire"></span>
+<span class="atom-split" data-atom="story_47_the_politician_or_the_irish_earldom" data-title="Sonnets and Verse — The Politician Or The Irish Earldom" data-chapter="The Politician Or The Irish Earldom" data-kind="story" data-tags="archetype/corrupt_official,concept/satire_of_society,concept/power_and_corruption,concept/hypocrisy,form/satire,form/poem"></span>
 
 
 THE POLITICIAN OR THE IRISH EARLDOM
@@ -7145,7 +6797,7 @@ E porti la mia anima in Paradiso.
 
 
 
-<span class="atom-split" data-atom="story_51_in_a_boat" data-title="Sonnets and Verse — In A Boat" data-chapter="In A Boat" data-kind="story" data-tags="motif/sea,motif/prayer,motif/wind,motif/spring,motif/flowers,concept/faith,form/lyric,character/virgin_mary"></span>
+<span class="atom-split" data-atom="story_51_in_a_boat" data-title="Sonnets and Verse — In A Boat" data-chapter="In A Boat" data-kind="story" data-tags="motif/sea,motif/prayer,motif/wind,motif/spring,motif/flowers,concept/faith,form/lyric,character/virgin_mary,form/poem"></span>
 
 
 IN A BOAT
@@ -7754,7 +7406,7 @@ Della piccola serva.
 
 
 
-<span class="atom-split" data-atom="story_55_auvergnat" data-title="Sonnets and Verse — Auvergnat" data-chapter="Auvergnat" data-kind="story" data-tags="motif/bells"></span>
+<span class="atom-split" data-atom="story_55_auvergnat" data-title="Sonnets and Verse — Auvergnat" data-chapter="Auvergnat" data-kind="story" data-tags="motif/bells,motif/wine_and_drink,form/poem"></span>
 
 
 AUVERGNAT
@@ -7928,7 +7580,7 @@ Il Borgogna del Borgogna, tutto l’anno.
 
 
 
-<span class="atom-split" data-atom="story_57_drinking_dirge" data-title="Sonnets and Verse — Drinking Dirge" data-chapter="Drinking Dirge" data-kind="story" data-tags="concept/comradeship"></span>
+<span class="atom-split" data-atom="story_57_drinking_dirge" data-title="Sonnets and Verse — Drinking Dirge" data-chapter="Drinking Dirge" data-kind="story" data-tags="concept/comradeship,motif/wine_and_drink,form/poem"></span>
 
 
 DRINKING DIRGE
@@ -8439,7 +8091,7 @@ Nessun contadino. Mai uno solo.
 
 
 
-<span class="atom-split" data-atom="story_63_tarantella" data-title="Sonnets and Verse — Tarantella" data-chapter="Tarantella" data-kind="story" data-tags="motif/bells"></span>
+<span class="atom-split" data-atom="story_63_tarantella" data-title="Sonnets and Verse — Tarantella" data-chapter="Tarantella" data-kind="story" data-tags="motif/bells,form/poem"></span>
 
 
 TARANTELLA
@@ -8762,7 +8414,7 @@ Il Lungo Ponte di Bideford rappresenta la fine del Mondo.
 
 
 
-<span class="atom-split" data-atom="story_64_the_winged_horse" data-title="Sonnets and Verse — The Winged Horse" data-chapter="The Winged Horse" data-kind="story" data-tags="motif/hill"></span>
+<span class="atom-split" data-atom="story_64_the_winged_horse" data-title="Sonnets and Verse — The Winged Horse" data-chapter="The Winged Horse" data-kind="story" data-tags="motif/hill,form/ballad"></span>
 
 
 THE WINGED HORSE
@@ -9218,7 +8870,7 @@ E il 3 percento, in realtà, era pari all’82%!
 
 
 
-<span class="atom-split" data-atom="story_67_ballade_of_the_unanswered_question" data-title="Sonnets and Verse — Ballade Of The Unanswered Question" data-chapter="Ballade Of The Unanswered Question" data-kind="story" data-tags="topos/ubi_sunt,motif/death,motif/prayer,concept/mortality,form/ballad_ballade"></span>
+<span class="atom-split" data-atom="story_67_ballade_of_the_unanswered_question" data-title="Sonnets and Verse — Ballade Of The Unanswered Question" data-chapter="Ballade Of The Unanswered Question" data-kind="story" data-tags="topos/ubi_sunt,motif/death,motif/prayer,concept/mortality,form/ballad_ballade,form/ballad"></span>
 
 
 BALLADE OF THE UNANSWERED QUESTION
@@ -9499,7 +9151,7 @@ E pubblicare ciò in cui intendo morire.
 
 
 
-<span class="atom-split" data-atom="story_69_ballade_of_hell_and_of_mrs_roebeck" data-title="Sonnets and Verse — Ballade Of Hell And Of Mrs Roebeck" data-chapter="Ballade Of Hell And Of Mrs Roebeck" data-kind="story" data-tags="motif/wine_and_drink,concept/satire_of_society,concept/spiritual_emptiness,concept/heaven_and_the_afterlife,form/ballad_ballade,setting/london"></span>
+<span class="atom-split" data-atom="story_69_ballade_of_hell_and_of_mrs_roebeck" data-title="Sonnets and Verse — Ballade Of Hell And Of Mrs Roebeck" data-chapter="Ballade Of Hell And Of Mrs Roebeck" data-kind="story" data-tags="motif/wine_and_drink,concept/satire_of_society,concept/spiritual_emptiness,concept/heaven_and_the_afterlife,form/ballad_ballade,setting/london,form/ballad"></span>
 
 
 BALLADE OF HELL AND OF MRS ROEBECK
@@ -9782,7 +9434,7 @@ Il Diavolo non lo voleva bene, e lui morì.
 
 
 
-<span class="atom-split" data-atom="story_71_ballade_of_the_heresiarchs" data-title="Sonnets and Verse — Ballade Of The Heresiarchs" data-chapter="Ballade Of The Heresiarchs" data-kind="story" data-tags="motif/wind,concept/heresy_and_schism,concept/faith,concept/transience,form/ballad_ballade,histref/calvinism,character/friedrich_nietzsche,character/leo_tolstoy"></span>
+<span class="atom-split" data-atom="story_71_ballade_of_the_heresiarchs" data-title="Sonnets and Verse — Ballade Of The Heresiarchs" data-chapter="Ballade Of The Heresiarchs" data-kind="story" data-tags="motif/wind,concept/heresy_and_schism,concept/faith,concept/transience,form/ballad_ballade,histref/calvinism,character/friedrich_nietzsche,character/leo_tolstoy,form/ballad"></span>
 
 
 BALLADE OF THE HERESIARCHS

@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [But Soft: We Are Observed!](/testi/belloc/atomized/but_soft_we_are_observed#but_soft_we_are_observed)
+- [But Soft: We Are Observed!](/testi/belloc/atomized/but_soft_we_are_observed#chapter_01--part_01)
 
 ## Connections
 

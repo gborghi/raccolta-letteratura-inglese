@@ -8,43 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/mr_petre" data-author="Belloc" data-workhref="works/mr.-petre-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="mr_petre" data-title="Mr. Petre" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-Dedication
-
-CHAPTER I
-
-CHAPTER II
-
-CHAPTER III
-
-CHAPTER IV
-
-CHAPTER V
-
-CHAPTER VI
-
-CHAPTER VII
-
-CHAPTER VIII
-
-CHAPTER IX
-
-CHAPTER X
-
-The original frontispiece
-
-Dedication
-
-To All Poor Gentlemen
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/mr_petre" data-author="Belloc" data-workhref="works/mr.-petre-(belloc)" data-aliases="{&quot;mr_petre&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="Mr. Petre — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="setting/london"></span>

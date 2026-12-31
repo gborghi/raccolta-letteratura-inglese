@@ -39,7 +39,7 @@ tags:
 
 ## Testo / Text
 
-- [Sussex](/testi/belloc/atomized/sussex#sussex)
+- [Sussex](/testi/belloc/atomized/sussex#chapter_01_the_physical_nature_of_the_cou--part_01)
 
 ## Connections
 

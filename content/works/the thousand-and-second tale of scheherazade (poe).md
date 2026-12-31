@@ -24,7 +24,7 @@ tags:
 
 ## Testo / Text
 
-- [The Thousand-And-Second Tale of Scheherazade](/testi/poe/atomized/the_thousand_and_second_tale_of_scheherazade#the_thousand_and_second_tale_of_scheherazade)
+- [The Thousand-And-Second Tale of Scheherazade](/testi/poe/atomized/the_thousand_and_second_tale_of_scheherazade#part--part_01)
 
 ## Parti / Parts
 

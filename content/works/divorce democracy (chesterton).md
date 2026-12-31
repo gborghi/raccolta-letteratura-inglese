@@ -40,7 +40,7 @@ tags:
 
 ## Testo / Text
 
-- [Divorce Democracy](/testi/chesterton/atomized/divorce_democracy#divorce_democracy)
+- [Divorce Democracy](/testi/chesterton/atomized/divorce_democracy#part--part_01)
 
 ## Parti / Parts
 

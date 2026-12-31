@@ -28,7 +28,7 @@ tags:
 
 ## Testo / Text
 
-- [William Wilson](/testi/poe/atomized/william_wilson#william_wilson)
+- [William Wilson](/testi/poe/atomized/william_wilson#part--part_01)
 
 ## Parti / Parts
 

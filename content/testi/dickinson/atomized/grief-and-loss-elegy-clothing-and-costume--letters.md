@@ -28,7 +28,7 @@ Il signor Humphrey, di cui si parla nella seguente [[forms/letter|lettera]], è 
 
 
 
-<span class="atom-split" data-atom="j_g_holland_and_mrs_holland" data-title="To Dr. J. G. Holland, and Mrs. Holland" data-chapter="" data-kind="intro" data-tags="motif/death,concept/grief_and_loss,concept/friendship,concept/inexpressibility,form/letter,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
+<span class="atom-split" data-atom="j_g_holland_and_mrs_holland_copy_1" data-title="To Dr. J. G. Holland, and Mrs. Holland" data-chapter="" data-kind="intro" data-tags="motif/death,concept/grief_and_loss,concept/friendship,concept/inexpressibility,form/letter,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
 
 
 Panting to help the dear ones and yet not knowing how, lest any voice bereave them but that loved voice that will not come, if I can rest them, here is down—or rescue, here is power.
@@ -312,7 +312,7 @@ Dicci semplicemente come e dove si trovano, e se il sole di ottobre sia gentile 
 
 
 
-<span class="atom-split" data-atom="thomas_wentworth_higginson" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="topos/memento_mori,archetype/death_personified,motif/death,concept/death,concept/mortality,concept/the_uncanny,form/lyric,form/letter,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
+<span class="atom-split" data-atom="thomas_wentworth_higginson_copy_1" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="topos/memento_mori,archetype/death_personified,motif/death,concept/death,concept/mortality,concept/the_uncanny,form/lyric,form/letter,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
 
 
 The possibility to pass Without a moment's bell Into conjecture's presence, Is like a face of steel That suddenly looks into ours With a metallic grin; The cordiality of [[motifs/death|Death]] Who drills his welcome in.
@@ -388,7 +388,7 @@ Non ricordo nulla di più intenso del vederti.
 
 
 
-<span class="atom-split" data-atom="_rev_perez_d_cowan" data-title="To the Rev. Perez D. Cowan" data-chapter="" data-kind="intro" data-tags="motif/the_book,motif/the_sea,concept/friendship,concept/grief_and_loss,concept/hope,concept/immortality,form/letter,histref/christianity,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
+<span class="atom-split" data-atom="_rev_perez_d_cowan_copy_1" data-title="To the Rev. Perez D. Cowan" data-chapter="" data-kind="intro" data-tags="motif/the_book,motif/the_sea,concept/friendship,concept/grief_and_loss,concept/hope,concept/immortality,form/letter,histref/christianity,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
 
 
 It is long since I knew of you, Peter, and much may have happened to both; but that is the rarest book, which, opened at whatever page, equally enchants us.
@@ -820,7 +820,7 @@ Grazie.
 
 
 
-<span class="atom-split" data-atom="_fs_cooper" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="concept/grief_and_loss,concept/memory,concept/friendship,concept/death,form/letter,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
+<span class="atom-split" data-atom="_fs_cooper_copy_1" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="concept/grief_and_loss,concept/memory,concept/friendship,concept/death,form/letter,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
 
 
 On the anniversary of her father's [[motifs/death|death]], June 16, 1875
@@ -920,7 +920,7 @@ Maggie ha detto che hai chiesto se dovrei “mangiare più lentamente”. Per fa
 
 
 
-<span class="atom-split" data-atom="fessor_j_k_chickering" data-title="To Professor J. K. Chickering" data-chapter="" data-kind="intro" data-tags="motif/suffering,concept/grief_and_loss,concept/friendship,concept/solitude,form/letter,histref/christianity,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
+<span class="atom-split" data-atom="fessor_j_k_chickering_copy_1" data-title="To Professor J. K. Chickering" data-chapter="" data-kind="intro" data-tags="motif/suffering,concept/grief_and_loss,concept/friendship,concept/solitude,form/letter,histref/christianity,cluster/grief_and_loss,cluster/elegy,cluster/clothing_and_costume"></span>
 
 
 DEAR FRIEND,—Thank you for being willing to see me, but may I defer so rare a pleasure till you come again? Grief is a sable introduction, but a vital one, and I deem that I knew you long since through your shielding thought.

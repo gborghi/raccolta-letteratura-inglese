@@ -8,56 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/economics_for_helen" data-author="Belloc" data-workhref="works/economics-for-helen-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="economics_for_helen" data-title="Economics for Helen" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-WHAT IS WEALTH?
-
-THE THREE THINGS NECESSARY TO THE PRODUCTION OF WEALTH
-
-THE PROCESS OF PRODUCTION
-
-THE THREE PARTS OF PRODUCED WEALTH
-
-EXCHANGE
-
-FREE TRADE AND PROTECTION
-
-MONEY
-
-INTRODUCTION
-
-PROPERTY: THE CONTROL OF WEALTH
-
-THE SERVILE STATE
-
-THE CAPITALIST STATE
-
-THE DISTRIBUTIVE STATE
-
-[[concepts/socialism|SOCIALISM]]
-
-INTERNATIONAL EXCHANGE
-
-FREE TRADE AND PROTECTION AS POLITICAL ISSUES
-
-BANKING
-
-NATIONAL LOANS AND TAXATION
-
-THE SOCIAL (OR HISTORICAL) VALUE OF MONEY
-
-USURY
-
-ECONOMIC IMAGINARIES
-
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/economics_for_helen" data-author="Belloc" data-workhref="works/economics-for-helen-(belloc)" data-aliases="{&quot;economics_for_helen&quot;:&quot;story_01_what_is_wealth&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_what_is_wealth" data-title="Economics for Helen — WHAT IS WEALTH?" data-chapter="WHAT IS WEALTH" data-kind="story" data-tags="motif/desire,motif/horse,motif/water,motif/well,concept/economics,concept/mortality,concept/nonsense"></span>

@@ -45,7 +45,7 @@ tags:
 
 ## Testo / Text
 
-- [Christianity and Rationalism](/testi/chesterton/atomized/christianity_and_rationalism#christianity_and_rationalism)
+- [Christianity and Rationalism](/testi/chesterton/atomized/christianity_and_rationalism#part--part_01)
 
 ## Parti / Parts
 

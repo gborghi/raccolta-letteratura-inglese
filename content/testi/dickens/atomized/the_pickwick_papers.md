@@ -8,144 +8,7 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/the_pickwick_papers" data-author="Dickens" data-workhref="works/the-pickwick-papers-(dickens)"></div>
-
-
-<span class="atom-split" data-atom="the_pickwick_papers" data-title="The Pickwick Papers" data-chapter="" data-kind="intro"></span>
-
-
-THE PICKWICK PAPERS
-
-
-By Charles Dickens
-
-
-
-CONTENTS
-
-
-THE POSTHUMOUS PAPERS OF THE PICKWICK CLUB
-
-
-CHAPTER I.   THE PICKWICKIANS
-
-CHAPTER II.   THE FIRST DAY’S [[motifs/journey|JOURNEY]], AND THE FIRST EVENING’S
-ADVENTURES; WITH THEIR CONSEQUENCES
-
-CHAPTER III.   A NEW ACQUAINTANCE--THE STROLLER’S TALE; A DISAGREEABLE
-INTERRUPTION, AND AN UNPLEASANT ENCOUNTER
-
-CHAPTER IV.   A FIELD DAY AND BIVOUAC--MORE NEW FRIENDS
-
-CHAPTER V.   A SHORT ONE--SHOWING, AMONG OTHER MATTERS
-
-CHAPTER VI.   AN OLD-FASHIONED CARD-PARTY--THE CLERGYMAN’S VERSES
-
-CHAPTER VII.   HOW MR. WINKLE, INSTEAD OF SHOOTING AT THE PIGEON
-
-CHAPTER VIII.   STRONGLY ILLUSTRATIVE OF THE POSITION
-
-CHAPTER IX.   A DISCOVERY AND A CHASE
-
-CHAPTER X.   CLEARING UP ALL DOUBTS (IF ANY EXISTED)
-
-CHAPTER XI.   INVOLVING ANOTHER [[motifs/journey|JOURNEY]], AND AN ANTIQUARIAN DISCOVERY
-
-CHAPTER XII.   DESCRIPTIVE OF A VERY IMPORTANT PROCEEDING
-
-CHAPTER XIII.   SOME ACCOUNT OF EATANSWILL; OF THE STATE OF PARTIES
-
-CHAPTER XIV.   COMPRISING A BRIEF DESCRIPTION OF THE COMPANY
-
-CHAPTER XV.   IN WHICH IS GIVEN A FAITHFUL PORTRAITURE
-
-CHAPTER XVI.   TOO FULL OF ADVENTURE TO BE BRIEFLY DESCRIBED
-
-CHAPTER XVII.   SHOWING THAT AN ATTACK OF RHEUMATISM
-
-CHAPTER XVIII.   BRIEFLY ILLUSTRATIVE OF TWO POINTS
-
-CHAPTER XIX.   A PLEASANT DAY WITH AN UNPLEASANT TERMINATION
-
-CHAPTER XX.   SHOWING HOW DODSON AND FOGG WERE MEN OF BUSINESS
-
-CHAPTER XXI.   IN WHICH THE OLD MAN LAUNCHES FORTH
-
-CHAPTER XXII.   MR. PICKWICK JOURNEYS TO IPSWICH AND MEETS WITH A
-ROMANTIC
-
-CHAPTER XXIII.   IN WHICH MR. SAMUEL WELLER BEGINS TO DEVOTE HIS
-ENERGIES
-
-CHAPTER XXIV.   WHEREIN MR. PETER MAGNUS GROWS JEALOUS
-
-CHAPTER XXV.   SHOWING, AMONG A VARIETY OF PLEASANT MATTERS, HOW
-MAJESTIC
-
-CHAPTER XXVI.   WHICH CONTAINS A BRIEF ACCOUNT OF THE PROGRESS
-
-CHAPTER XXVII.   SAMUEL WELLER MAKES A PILGRIMAGE TO DORKING
-
-CHAPTER XXVIII.   A GOOD-HUMOURED CHRISTMAS CHAPTER
-
-CHAPTER XXIX.   THE STORY OF THE GOBLINS WHO STOLE A SEXTON
-
-CHAPTER XXX.   HOW THE PICKWICKIANS MADE AND CULTIVATED THE ACQUAINTANCE
-
-CHAPTER XXXI.   WHICH IS ALL ABOUT THE LAW, AND SUNDRY GREAT AUTHORITIES
-
-CHAPTER XXXII.   DESCRIBES, FAR MORE FULLY THAN THE [[settings/court|COURT]] NEWSMAN EVER
-
-CHAPTER XXXIII.   MR. WELLER THE ELDER DELIVERS SOME CRITICAL SENTIMENTS
-
-CHAPTER XXXIV.   IS WHOLLY DEVOTED TO A FULL AND FAITHFUL REPORT
-
-CHAPTER XXXV.   IN WHICH MR. PICKWICK THINKS HE HAD BETTER GO TO BATH
-
-CHAPTER XXXVI.   THE CHIEF FEATURES OF WHICH WILL BE FOUND
-
-CHAPTER XXXVII.   HONOURABLY ACCOUNTS FOR MR. WELLER’S ABSENCE
-
-CHAPTER XXXVIII.     HOW MR. WINKLE, WHEN HE STEPPED OUT OF THE FRYING-
-PAN
-
-CHAPTER XXXIX.   MR. SAMUEL WELLER, BEING INTRUSTED WITH A MISSION
-
-CHAPTER XL.   INTRODUCES MR. PICKWICK TO A NEW AND NOT UNINTERESTING
-SCENE
-
-CHAPTER XLI.   WHAT BEFELL MR. PICKWICK WHEN HE GOT INTO THE FLEET
-
-CHAPTER XLII.   ILLUSTRATIVE, LIKE THE PRECEDING ONE, OF THE OLD PROVERB
-
-CHAPTER XLIII.   SHOWING HOW Mr. SAMUEL WELLER GOT INTO DIFFICULTIES
-
-CHAPTER XLIV.   TREATS OF DIVERS LITTLE MATTERS WHICH OCCURRED
-
-CHAPTER XLV.   DESCRIPTIVE OF AN AFFECTING INTERVIEW
-
-CHAPTER XLVI.   RECORDS A TOUCHING ACT OF DELICATE FEELING
-
-CHAPTER XLVII.   IS CHIEFLY DEVOTED TO MATTERS OF BUSINESS
-
-CHAPTER XLVIII.   RELATES HOW MR. PICKWICK, WITH THE ASSISTANCE OF
-SAMUEL
-
-CHAPTER XLIX.   CONTAINING THE STORY OF THE BAGMAN’S UNCLE
-
-CHAPTER L.   HOW MR. PICKWICK SPED UPON HIS MISSION
-
-CHAPTER LI.   IN WHICH MR. PICKWICK ENCOUNTERS AN OLD ACQUAINTANCE
-
-CHAPTER LII.   INVOLVING A SERIOUS CHANGE IN THE WELLER FAMILY
-
-CHAPTER LIII.   COMPRISING THE FINAL EXIT OF MR. JINGLE AND JOB TROTTER
-
-CHAPTER LIV.   CONTAINING SOME PARTICULARS RELATIVE TO THE [[topoi/double|DOUBLE]] KNOCK
-
-CHAPTER LV.   MR. SOLOMON PELL, ASSISTED BY A SELECT COMMITTEE
-
-
+<div class="atom-reader" data-work="testi/dickens/atomized/the_pickwick_papers" data-author="Dickens" data-workhref="works/the-pickwick-papers-(dickens)" data-aliases="{&quot;the_pickwick_papers&quot;:&quot;chapter_01_an_important_conference_takes&quot;,&quot;chapter_13_in_which_is_given_a_faithful_p&quot;:&quot;chapter_14--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_an_important_conference_takes" data-title="The Pickwick Papers — Chapter 56: AN IMPORTANT CONFERENCE TAKES PLACE" data-chapter="AN IMPORTANT CONFERENCE TAKES" data-kind="chapter" data-tags="topos/double,motif/fire,motif/journey,motif/love,motif/marriage,motif/night,concept/history,form/history,setting/court"></span>
@@ -9353,19 +9216,12 @@ man.
 
 
 
-<span class="atom-split" data-atom="chapter_13_in_which_is_given_a_faithful_p" data-title="The Pickwick Papers — Chapter 15: IN WHICH IS GIVEN A FAITHFUL PORTRAITURE OF TWO" data-chapter="IN WHICH IS GIVEN A FAITHFUL P" data-kind="chapter" data-tags="motif/food_feasting,motif/house_mansion,character/samuel_pickwick"></span>
-
+<span class="atom-split" data-atom="chapter_14--part_01" data-title="The Pickwick Papers — Chapter 14 (part 1)" data-chapter="Chapter 14" data-kind="excerpt" data-tags="topos/quest,motif/grave,motif/soul,motif/stars,motif/time,concept/ambition,concept/conscience,concept/honour,form/inscription,form/sonnet,motif/food_feasting,motif/house_mansion,character/samuel_pickwick"></span>
 
 CHAPTER XV. IN WHICH IS GIVEN A FAITHFUL PORTRAITURE OF TWO
 DISTINGUISHED PERSONS; AND AN ACCURATE DESCRIPTION OF A PUBLIC BREAKFAST
 IN THEIR HOUSE AND GROUNDS: WHICH PUBLIC BREAKFAST LEADS TO THE
 RECOGNITION OF AN OLD ACQUAINTANCE, AND THE COMMENCEMENT OF ANOTHER
-
-
-
-
-<span class="atom-split" data-atom="chapter_14--part_01" data-title="The Pickwick Papers — Chapter 14 (part 1)" data-chapter="Chapter 14" data-kind="excerpt" data-tags="topos/quest,motif/grave,motif/soul,motif/stars,motif/time,concept/ambition,concept/conscience,concept/honour,form/inscription,form/sonnet"></span>
-
 
 CHAPTER
 
@@ -9525,9 +9381,6 @@ your distinguished friends? Good-morning, Sir, I am proud to have beheld
 so eminent a personage--not a step sir; not a word.’ And without giving
 Mr. [[works/pickwick-(chesterton)|Pickwick]] [[motifs/time|time]] to offer remonstrance or denial, Mr. Leo Hunter
 stalked gravely away.
-
-
-
 
 <span class="atom-split" data-atom="chapter_14--part_02" data-title="The Pickwick Papers — Chapter 14 (part 2)" data-chapter="Chapter 14" data-kind="excerpt" data-tags="archetype/shadow,motif/nature,motif/night,motif/time,motif/well,concept/beauty,concept/nature,character/apollo"></span>
 

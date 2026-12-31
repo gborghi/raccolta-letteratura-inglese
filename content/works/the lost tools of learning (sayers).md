@@ -44,7 +44,7 @@ tags:
 
 ## Testo / Text
 
-- [The Lost Tools of Learning](/testi/sayers/atomized/the_lost_tools_of_learning#the_lost_tools_of_learning)
+- [The Lost Tools of Learning](/testi/sayers/atomized/the_lost_tools_of_learning#part--part_01)
 
 ## Parti / Parts
 

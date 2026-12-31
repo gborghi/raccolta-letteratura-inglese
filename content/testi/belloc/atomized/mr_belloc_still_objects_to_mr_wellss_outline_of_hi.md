@@ -7,29 +7,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/mr_belloc_still_objects_to_mr_wellss_outline_of_hi" data-author="Belloc"></div>
-
-
-<span class="atom-split" data-atom="mr_belloc_still_objects_to_mr_wellss_outline_of_hi" data-title="Mr. Belloc Still Objects to Mr. Wells’s “Outline of History”" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-INTRODUCTION
-
-I. MR. WELLS’S GENERAL GRIEVANCES
-
-II. MR. WELLS AS BIOLOGIST
-
-III. MR. WELLS’S IGNORANCE OF THE [[historical-references/catholic-church|CATHOLIC CHURCH]]
-
-IV. MY ERRORS
-
-V. MR. WELLS SHIRKS
-
-VI. THE GREAT ROSY DAWN
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/mr_belloc_still_objects_to_mr_wellss_outline_of_hi" data-author="Belloc" data-aliases="{&quot;mr_belloc_still_objects_to_mr_wellss_outline_of_hi&quot;:&quot;story_01_introduction&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_introduction" data-title="Mr. Belloc Still Objects to Mr. Wells’s “Outline of History” — INTRODUCTION" data-chapter="INTRODUCTION" data-kind="story" data-tags="concept/faith,concept/truth,histref/catholic_church,histref/h_g_wells,character/h_g_wells"></span>

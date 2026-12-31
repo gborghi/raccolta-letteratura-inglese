@@ -24,7 +24,7 @@ tags:
 
 ## Testo / Text
 
-- [The Unparalleled Adventures of one Hans Pfaall](/testi/poe/atomized/the_unparalleled_adventures_of_one_hans_pfaall#the_unparalleled_adventures_of_one_hans_pfaall)
+- [The Unparalleled Adventures of one Hans Pfaall](/testi/poe/atomized/the_unparalleled_adventures_of_one_hans_pfaall#part--part_01)
 
 ## Parti / Parts
 

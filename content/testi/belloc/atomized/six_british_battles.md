@@ -8,211 +8,16 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/six_british_battles" data-author="Belloc" data-workhref="works/six-british-battles-(belloc)"></div>
+<div class="atom-reader" data-work="testi/belloc/atomized/six_british_battles" data-author="Belloc" data-workhref="works/six-british-battles-(belloc)" data-aliases="{&quot;six_british_battles&quot;:&quot;chapter_05_the_political_objective&quot;,&quot;chapter_01_the_action&quot;:&quot;chapter_09_the_action--part_01&quot;,&quot;chapter_02_the_preliminaries_of_the_actio&quot;:&quot;chapter_16_the_campaign--part_01&quot;,&quot;chapter_03_the_aspect_of_these_battles&quot;:&quot;chapter_18_the_terrain--part_01&quot;,&quot;chapter_04_the_results_of_the_battle&quot;:&quot;chapter_21_the_results_of_the_battle&quot;}"></div>
 
 
-<span class="atom-split" data-atom="six_british_battles" data-title="Six British Battles" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-BLENHEIM
-
-PART I. THE POLITICAL OBJECTIVE
-
-PART II. THE EARLY WAR
-
-PART III. THE MARCH TO THE DANUBE
-
-PART IV. THE SEVEN WEEKS — THE THREE PHASES
-
-The First Phase
-
-The Second Phase
-
-The Third Phase
-
-PART V. THE ACTION
-
-CRÉCY
-
-INTRODUCTION
-
-I. THE POLITICAL CIRCUMSTANCES
-
-II. THE CAMPAIGN OF CRÉCY
-
-III. THE PRELIMINARIES OF THE BATTLE
-
-IV. THE TERRAIN OF CRÉCY
-
-V. THE ACTION
-
-TOURCOING
-
-PART I. THE POLITICAL CIRCUMSTANCE
-
-PART II. THE GENERAL MILITARY SITUATION
-
-PART III. THE PLAN OF THE ALLIES
-
-PART IV. THE PRELIMINARIES OF THE BATTLE
-
-PART V. THE TERRAIN
-
-
-
-
-<span class="atom-split" data-atom="chapter_01_the_action" data-title="Six British Battles — Part 6: THE ACTION" data-chapter="THE ACTION" data-kind="chapter" data-tags="histref/napoleon,character/napoleon"></span>
-
-
-PART VI. THE ACTION
-
-SUMMARY OF SITUATION ON THE SOUTH BY THE EVENING OF SATURDAY, MAY 17th.
-
-CLERFAYT’S COLUMN.
-
-SUNDAY, MAY the 18th, 1794.
-
-WATERLOO
-
-I. THE POLITICAL OBJECT AND EFFECT OF THE WATERLOO CAMPAIGN
-
-II. THE PRELIMINARIES: [[historical-references/napoleon|NAPOLEON]]’S ADVANCE ACROSS THE SAMBRE
-
-The Advance
-
-III. THE DECISIVE DAY
-
-IV. THE ALLIED RETREAT AND FRENCH ADVANCE UPON WATERLOO AND WAVRE
-
-V. THE ACTION
-
-The First Part of the Action
-
-The Second Part of the Action
-
-MALPLAQUET
-
-I. THE POLITICAL MEANING OF MALPLAQUET
-
-II. THE SIEGE OF TOURNAI
-
-III. THE MANŒUVRING FOR POSITION
-
-IV. THE PRELIMINARIES OF THE BATTLE
-
-V. THE ACTION
-
-POITIERS
-
-INTRODUCTION
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Titolo:  
-Parte VI. L’azione
-
-Riassunto della situazione nel sud alla sera di sabato, 17 maggio.
-
-La Colonna di Clerfayt.
-
-Domenica, 18 maggio 1794.
-
-Waterloo
-
-L’obiettivo politico e gli effetti della campagna di Waterloo
-
-II. I PRELIMINARI: L’avanzata di [[historical-references/napoleon|Napoleone]] attraverso il Sambre
-
-L'avanzata
-
-III. IL GIORNO DECISIVO
-
-IV. La ritirata alleata e l’avanzata francese su Waterloo e Wavre
-
-V. L’azione
-
-La prima parte dell’azione
-
-La seconda parte dell’azione
-
-Malplaquet
-
-Il significato politico di Malplaquet
-
-II. L'assedio di Toursane
-
-III. L’operazione per ottenere una posizione vantaggiosa
-
-IV. Le fasi preliminari della battaglia
-
-V. L’azione
-
-Poitiers
-
-Introduzione
-
-
-
-<span class="atom-split" data-atom="chapter_02_the_preliminaries_of_the_actio" data-title="Six British Battles — Part 2: THE PRELIMINARIES OF THE ACTION" data-chapter="THE PRELIMINARIES OF THE ACTIO" data-kind="chapter" data-tags="concept/history,form/history"></span>
-
-
-PART I. THE CAMPAIGN
-PART II. THE PRELIMINARIES OF THE ACTION
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Parte I: La campagna  
-# Parte II: Le fasi preliminari dell’azione
-
-
-
-<span class="atom-split" data-atom="chapter_03_the_aspect_of_these_battles" data-title="Six British Battles — Part 5: THE ASPECT OF THESE BATTLES" data-chapter="THE ASPECT OF THESE BATTLES" data-kind="chapter" data-tags="concept/history,form/history"></span>
-
-
-PART III. THE TERRAIN
-PART IV. THE ACTION
-PART V. THE ASPECT OF THESE BATTLES
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Parte III: Il territorio  
-# Parte IV: L’azione  
-# Parte V: Aspetti di queste battaglie
-
-
-
-<span class="atom-split" data-atom="chapter_04_the_results_of_the_battle" data-title="Six British Battles — Part 6: THE RESULTS OF THE BATTLE" data-chapter="THE RESULTS OF THE BATTLE" data-kind="chapter" data-tags="concept/history,concept/war_and_its_cost,form/history"></span>
-
-
-PART VI. THE RESULTS OF THE BATTLE
+<span class="atom-split" data-atom="chapter_05_the_political_objective" data-title="Six British Battles — Part 1: THE POLITICAL OBJECTIVE" data-chapter="THE POLITICAL OBJECTIVE" data-kind="chapter" data-tags="setting/france,character/louis_xiv"></span>
 
 Title page and frontispiece of the Blenheim volume
 
 Plate I. The Battle of Blenheim.
 
 BLENHEIM
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Titolo:  
-Parte VI. I risultati della battaglia
-
-Pagina di titolo e frontespizio del volume su Blenheim
-
-Tavola I. La battaglia di Blenheim.
-
-Blenheim
-
-
-
-<span class="atom-split" data-atom="chapter_05_the_political_objective" data-title="Six British Battles — Part 1: THE POLITICAL OBJECTIVE" data-chapter="THE POLITICAL OBJECTIVE" data-kind="chapter" data-tags="setting/france,character/louis_xiv"></span>
-
 
 PART I. THE POLITICAL OBJECTIVE
 
@@ -262,8 +67,13 @@ I will approach the story of the campaign and of the battle by a conspectus of t
 
 * * *
 
-
 <span class="qlang-split" data-lang="it"></span>
+
+Pagina di titolo e frontespizio del volume su Blenheim
+
+Tavola I. La battaglia di Blenheim.
+
+Blenheim
 
 Parte I. L’obiettivo politico
 
@@ -312,8 +122,6 @@ La guerra fu condotta, come ho detto, da vari alleati. Il suo successo dipendeva
 Approcherò la storia della campagna e della battaglia attraverso una descrizione del campo di guerra in cui Marlborough dimostrò, in modo così inaspettato, il genio militare che rappresenta l’unico titolo a lui dovuto per rispetto e la sua principale ragione di fama.
 
 * * *
-
-
 
 <span class="atom-split" data-atom="chapter_06_the_early_war--part_01" data-title="Six British Battles — Part 2: THE EARLY WAR (part 1)" data-chapter="THE EARLY WAR" data-kind="excerpt" data-tags="setting/france,character/louis_xiv"></span>
 
@@ -1570,7 +1378,7 @@ Non c'era la luna e faceva un buio totale, tranne che per la fitta nebbia bianca
 
 
 
-<span class="atom-split" data-atom="chapter_09_the_action--part_01" data-title="Six British Battles — Part 5: THE ACTION (part 1)" data-chapter="THE ACTION" data-kind="excerpt" data-tags="motif/river,motif/nature,concept/history,form/history,setting/germany,setting/battlefield"></span>
+<span class="atom-split" data-atom="chapter_09_the_action--part_01" data-title="Six British Battles — Part 5: THE ACTION (part 1)" data-chapter="THE ACTION" data-kind="excerpt" data-tags="motif/river,motif/nature,concept/history,form/history,setting/germany,setting/battlefield,histref/napoleon,character/napoleon"></span>
 
 
 PART V. THE ACTION
@@ -7539,7 +7347,7 @@ Per quanto riguarda il carattere del Principe Nero, che in gran parte determinò
 
 
 
-<span class="atom-split" data-atom="chapter_16_the_campaign--part_01" data-title="Six British Battles — Part 1: THE CAMPAIGN (part 1)" data-chapter="THE CAMPAIGN" data-kind="excerpt" data-tags="setting/france,character/edward_the_black_prince"></span>
+<span class="atom-split" data-atom="chapter_16_the_campaign--part_01" data-title="Six British Battles — Part 1: THE CAMPAIGN (part 1)" data-chapter="THE CAMPAIGN" data-kind="excerpt" data-tags="setting/france,character/edward_the_black_prince,concept/history,form/history"></span>
 
 
 PART I. THE CAMPAIGN
@@ -7853,7 +7661,7 @@ Con questo piano chiaramente definito, avanzò la domenica mattina per non più 
 
 
 
-<span class="atom-split" data-atom="chapter_18_the_terrain--part_01" data-title="Six British Battles — Part 3: THE TERRAIN (part 1)" data-chapter="THE TERRAIN" data-kind="excerpt" data-tags="setting/france"></span>
+<span class="atom-split" data-atom="chapter_18_the_terrain--part_01" data-title="Six British Battles — Part 3: THE TERRAIN (part 1)" data-chapter="THE TERRAIN" data-kind="excerpt" data-tags="setting/france,concept/history,form/history"></span>
 
 
 PART III. THE TERRAIN
@@ -8456,7 +8264,7 @@ Per insegnare all’infanteria come possa resistere alla cavalleria, l’addestr
 
 
 
-<span class="atom-split" data-atom="chapter_21_the_results_of_the_battle" data-title="Six British Battles — Part 6: THE RESULTS OF THE BATTLE" data-chapter="THE RESULTS OF THE BATTLE" data-kind="chapter" data-tags="setting/france"></span>
+<span class="atom-split" data-atom="chapter_21_the_results_of_the_battle" data-title="Six British Battles — Part 6: THE RESULTS OF THE BATTLE" data-chapter="THE RESULTS OF THE BATTLE" data-kind="chapter" data-tags="setting/france,concept/history,concept/war_and_its_cost,form/history"></span>
 
 
 PART VI. THE RESULTS OF THE BATTLE

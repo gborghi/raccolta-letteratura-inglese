@@ -8,35 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_old_road_from_canterbury_to_winchester" data-author="Belloc" data-workhref="works/the-old-road--from-canterbury-to-winchester-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_old_road_from_canterbury_to_winchester" data-title="The Old Road: from Canterbury to Winchester" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-ON THE ROAD AND THE FASCINATION OF ANTIQUITY
-
-THE THEORY OF THE OLD ROAD
-
-THE EXPLORATION OF THE ROAD
-
-Part of the old road, near Westwell, Kent
-
-WINCHESTER
-
-TO
-
-PHILIP KERSHAW
-
-AND
-
-HAROLD BAKER
-
-MY COMPANIONS ON
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_old_road_from_canterbury_to_winchester" data-author="Belloc" data-workhref="works/the-old-road--from-canterbury-to-winchester-(belloc)" data-aliases="{&quot;the_old_road_from_canterbury_to_winchester&quot;:&quot;story_01_on_the_road_and_the_fascination_of_antiq&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_on_the_road_and_the_fascination_of_antiq" data-title="The Old Road: from Canterbury to Winchester — ON THE ROAD AND THE FASCINATION OF ANTIQUITY" data-chapter="ON THE ROAD AND THE FASCINATION OF ANTIQ" data-kind="story" data-tags="motif/fire,motif/journey,concept/tradition"></span>

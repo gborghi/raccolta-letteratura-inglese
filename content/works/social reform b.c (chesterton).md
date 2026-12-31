@@ -46,7 +46,7 @@ tags:
 
 ## Testo / Text
 
-- [Social_Reform_BC](/testi/chesterton/atomized/social_reform_bc#social_reform_bc)
+- [Social_Reform_BC](/testi/chesterton/atomized/social_reform_bc#part--part_01)
 
 ## Parti / Parts
 

@@ -8,17 +8,7 @@ tags:
   - author/Wilde
 ---
 
-<div class="atom-reader" data-work="testi/wilde/plays/la_sainte_courtisane" data-author="Wilde" data-workhref="works/la-sainte-courtisane-(wilde)"></div>
-
-
-<span class="atom-split" data-atom="la_sainte_courtisane" data-title="La Sainte Courtisane" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# La Santa Cortigiana
-
+<div class="atom-reader" data-work="testi/wilde/plays/la_sainte_courtisane" data-author="Wilde" data-workhref="works/la-sainte-courtisane-(wilde)" data-aliases="{&quot;la_sainte_courtisane&quot;:&quot;act_1--scene_1--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="act_1--scene_1--part_01" data-title="La Sainte Courtisane — Act 1 [1]" data-chapter="part 01" data-kind="excerpt" data-tags="motif/desert,motif/prison,concept/beauty,concept/imprisonment,setting/desert,setting/mountains,setting/paris,character/honorius,character/myrrhina"></span>

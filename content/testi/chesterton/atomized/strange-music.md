@@ -8,39 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/strange-music" data-author="Chesterton" data-workhref="works/strange-music-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="strange-music" data-title="The Strange Music" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La Strana Musica  
-
-Altri amori possono affondare e posarsi, altri amori possono sciogliersi e allentarsi,  
-ma io vago come un menestrello con un'arpa sulle spalle,  
-e benché l'arpa mi stia sul petto, benché la sfiori e mi tormenti,  
-pure la mia [[concepts/hope|speranza]] è tutta davanti a me; ché non so ancora suonarla.  
-
-Nelle tue corde si cela una musica che nessuna mano lasciò mai cadere,  
-nella tua [[motifs/soul|anima]] è sigillato un piacere che tu non hai mai conosciuto;  
-piacere sottile come il tuo spirito, strano e snello come la tua figura,  
-più fiero della [[motifs/pain|pena]] che ti avvolge, più soave del nome del tuo dolore.  
-
-Non come la mia, o consacrata della mia [[motifs/soul|anima]], non come la mia la rozza e lieve  
-facile allegria di molti volti, spavalda [[concepts/pride|superbia]] di canto e battaglia;  
-qualcosa di più strano, di più dolce, qualcosa che t'attende lontano,  
-segreto come i tuoi sensi feriti, magico come sono i tuoi dolori.  
-
-Ma su questa, l'arpa suprema di Dio, tesa solo per essere percossa una volta,  
-il canuto [[motifs/time|Tempo]] è un principiante, la Vita un pasticcione, la [[motifs/death|Morte]] un somaro.  
-Ma io non [[concepts/fear|temerò]] di misurarmi con loro - no, per Dio, non [[concepts/fear|temerò]],  
-ti imparerò, ti suonerò, e le [[motifs/stars|stelle]] si fermeranno ad ascoltare.  
-
---G.K.Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/strange-music" data-author="Chesterton" data-workhref="works/strange-music-(chesterton)" data-aliases="{&quot;strange-music&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Strange Music" data-chapter="part 01" data-kind="excerpt" data-tags="motif/death,motif/pain,motif/soul,motif/stars,motif/time,concept/fear,concept/hope,concept/pride"></span>

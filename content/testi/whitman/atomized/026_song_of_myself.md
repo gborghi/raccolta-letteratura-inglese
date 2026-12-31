@@ -8,17 +8,12 @@ tags:
   - author/Whitman
 ---
 
-<div class="atom-reader" data-work="testi/whitman/atomized/026_song_of_myself" data-author="Whitman" data-workhref="works/song-of-myself-(whitman)"></div>
-
-
-<span class="atom-split" data-atom="026_song_of_myself" data-title="Song of Myself" data-chapter="" data-kind="intro"></span>
-
-# [[works/song-(poe)|Song]] of Myself
-
+<div class="atom-reader" data-work="testi/whitman/atomized/026_song_of_myself" data-author="Whitman" data-workhref="works/song-of-myself-(whitman)" data-aliases="{&quot;026_song_of_myself&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="Song of Myself — Chapter 1" data-chapter="Chapter 01" data-kind="chapter"></span>
 
+# [[works/song-(poe)|Song]] of Myself
 
 1  
 I celebrate myself, and sing myself,  
@@ -37,10 +32,7 @@ Hoping to cease not till [[motifs/death|death]].
 Creeds and schools in abeyance,  
 Retiring back a while sufficed at what they are, but never forgotten,  
 I harbor for good or bad, I permit to speak at every hazard,  
-[[concepts/nature|Nature]] without check with original energy.  
-
-
-
+[[concepts/nature|Nature]] without check with original energy.
 
 <span class="atom-split" data-atom="chapter_02" data-title="Song of Myself — Chapter 2" data-chapter="Chapter 02" data-kind="chapter"></span>
 

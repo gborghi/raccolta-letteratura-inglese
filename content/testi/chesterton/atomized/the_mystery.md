@@ -8,41 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/the_mystery" data-author="Chesterton" data-workhref="works/the-mystery-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="the_mystery" data-title="the_mystery" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# il mistero
-
-Il Mistero  
-
-G. K. Chesterton  
-
-Se nuvole di tramonto crescessero sugli alberi  
-non farebbero che eguagliare il biancospino in fiore;  
-e cieli sotto i mari  
-non sarebbero più sottosopra d'un acquazzone.  
-
-Se i [[settings/mountains|monti]] si [[motifs/rose|levassero]] su ali a vagare  
-non sarebbero più selvaggi d'una nube;  
-eppure ogni mia lode è vile come calunnia,  
-vile come queste vili parole dette a voce alta.  
-
-E mai più di adesso io so  
-che il primo cielo dell'uomo è lontano alle spalle;  
-a meno che il colpo del serafino avvampante  
-non l'abbia lasciato cieco nel [[motifs/garden|giardino]].  
-
-Testimone, o Sole che accechi i nostri occhi,  
-impensabile e improrabile [[archetypes/king|Re]],  
-che per quanto ogni altra [[concepts/wonder|meraviglia]] muoia  
-io mi [[concepts/wonder|meraviglio]] di non meravigliarmi.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/the_mystery" data-author="Chesterton" data-workhref="works/the-mystery-(chesterton)" data-aliases="{&quot;the_mystery&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="the_mystery (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/king,motif/garden,motif/rose,concept/wonder,setting/mountains"></span>

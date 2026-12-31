@@ -67,7 +67,7 @@ Devo scrivere una lunga [[forms/letter|lettera]] a.
 
 
 
-<span class="atom-split" data-atom="william_austin_dickinson" data-title="To Mr. William Austin Dickinson" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,concept/democracy,concept/ambition,concept/nationalism_and_patriotism,form/letter,cluster/alienation,cluster/outsider,cluster/exile"></span>
+<span class="atom-split" data-atom="william_austin_dickinson_copy_1" data-title="To Mr. William Austin Dickinson" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,concept/democracy,concept/ambition,concept/nationalism_and_patriotism,form/letter,cluster/alienation,cluster/outsider,cluster/exile"></span>
 
 
 Mr. Edward Dickinson was in Baltimore when the following [[forms/letter|letter]] was written, in attendance upon the Whig Convention which sought, unsuccessfully, the nomination of Daniel Webster for the presidency.
@@ -79,7 +79,7 @@ Il signor Edward Dickinson si trovava a Baltimora quando fu scritta la seguente 
 
 
 
-<span class="atom-split" data-atom="william_austin_dickinson" data-title="To Mr. William Austin Dickinson" data-chapter="" data-kind="intro" data-tags="motif/the_journey,concept/solitude,concept/alienation,concept/critique_of_progress,form/letter,histref/the_industrial_revolution,setting/new_england,cluster/alienation,cluster/outsider,cluster/exile"></span>
+<span class="atom-split" data-atom="william_austin_dickinson_copy_2" data-title="To Mr. William Austin Dickinson" data-chapter="" data-kind="intro" data-tags="motif/the_journey,concept/solitude,concept/alienation,concept/critique_of_progress,form/letter,histref/the_industrial_revolution,setting/new_england,cluster/alienation,cluster/outsider,cluster/exile"></span>
 
 
 The new railroad was opened for the first regular trip from Palmer to Amherst, May 9, 1853. Mr. Edward Dickinson wrote on that day, “We have no railroad jubilee till we see whether all moves right, then we shall glorify becomingly.” Everything was apparently satisfactory, for the celebration occurred early in June, when more than three hundred New [[settings/london|London]] people visited Amherst. In the following [[forms/letter|letter]] from Emily are indications of her growing distaste to mingle in a social mêlée, despite genuine interest in itself and its cause.

@@ -8,55 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/marie_antoinette" data-author="Belloc" data-workhref="works/marie-antoinette-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="marie_antoinette" data-title="Marie Antoinette" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-INTRODUCTORY NOTE
-
-CHAPTER I. THE DIPLOMATIC REVOLUTION
-
-CHAPTER II. BIRTH AND CHILDHOOD
-
-CHAPTER III. THE ESPOUSALS
-
-CHAPTER IV. THE DU BARRY
-
-CHAPTER V. THE DAUPHINE
-
-CHAPTER VI. THE THREE YEARS
-
-CHAPTER VII. THE CHILDREN
-
-CHAPTER VIII. FIGARO
-
-CHAPTER IX. THE DIAMOND NECKLACE
-
-CHAPTER X. THE NOTABLES
-
-CHAPTER XI. THE BASTILLE
-
-CHAPTER XII. OCTOBER
-
-CHAPTER XIII. MIRABEAU
-
-CHAPTER XIV. VARENNES
-
-CHAPTER XV. THE WAR
-
-CHAPTER XVI. THE FALL OF THE PALACE
-
-CHAPTER XVII. THE TEMPLE
-
-CHAPTER XVIII. THE HOSTAGE
-
-CHAPTER XIX. THE HUNGER OF MAUBEUGE
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/marie_antoinette" data-author="Belloc" data-workhref="works/marie-antoinette-(belloc)" data-aliases="{&quot;marie_antoinette&quot;:&quot;chapter_01_wattignies&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_wattignies" data-title="Marie Antoinette — Chapter 20: WATTIGNIES" data-chapter="WATTIGNIES" data-kind="chapter" data-tags="concept/faith,setting/france"></span>

@@ -41,7 +41,7 @@ tags:
 
 ## Testo / Text
 
-- [HIFTS](/testi/chesterton/atomized/hifts#hifts)
+- [HIFTS](/testi/chesterton/atomized/hifts#part--part_01)
 
 ## Parti / Parts
 

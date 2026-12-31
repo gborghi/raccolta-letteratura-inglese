@@ -8,45 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/deluge" data-author="Chesterton" data-workhref="works/deluge-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="deluge" data-title="The Deluge" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il Diluvio  
-G. K. Chesterton  
-
-Benché piogge gigantesche spengano il sole,  
-qui sto io per segno.  
-Benché la terra si colmi di acque oscure,  
-la mia coppa è colma di vino.  
-Dite ai preti tremanti che qui  
-sotto la verga del diluvio,  
-un uomo senza nome, lacero, spezzato,  
-si levò, e brindò a Dio.  
-
-Il sole fu dove ora è la pioggia,  
-[[motifs/bees|api]] a ronzare nella calura,  
-forse venne una fanciulla canterina,  
-ora venga il diluvio:  
-Bruna d'aureola, verde di veste,  
-dritta come verga d'oro,  
-Brinda ora al trono del tuono!  
-Brinda all'ira di Dio.  
-
-Alto nel relitto tenni la coppa,  
-strinsi la mia spada rugginosa,  
-rizzai la mia piuma lacera  
-alla gloria del Signore.  
-Non disfatti erano cielo e terra,  
-questo vuoto mondo scagliato in alto,  
-prima che un uomo si fosse levato dritto,  
-e l'avesse vuotato come una coppa.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/deluge" data-author="Chesterton" data-workhref="works/deluge-(chesterton)" data-aliases="{&quot;deluge&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Deluge" data-chapter="part 01" data-kind="excerpt" data-tags="motif/bees"></span>

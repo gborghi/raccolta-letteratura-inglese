@@ -8,40 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_history_of_spiritualism_volume_ii" data-author="Conan Doyle" data-workhref="works/the-history-of-spiritualism,-volume-ii-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="the_history_of_spiritualism_volume_ii" data-title="The History of Spiritualism, Volume II" data-chapter="" data-kind="intro"></span>
-
-
-THE HISTORY OF [[concepts/spiritualism|SPIRITUALISM]] VOLUME
-II
-CONTENTS
-CHAPTER I
-THE CAREER OF EUSAPIA PALLADINO
-CHAPTER II
-GREAT MEDIUMS FROM 1870 TO 1900: CHARLES H. FOSTER-MADAME D’ESPERANCE-WILLIAM EGLINTON-STAINTON MOSES
-CHAPTER III
-THE SOCIETY FOR PSYCHICAL RESEARCH
-CHAPTER IV
-ECTOPLASM
-CHAPTER V
-SPIRIT PHOTOGRAPHY
-CHAPTER VI
-VOICE MEDIUMSHIP AND MOULDS
-CHAPTER VII
-FRENCH, GERMAN, AND ITALIAN [[concepts/spiritualism|SPIRITUALISM]]
-CHAPTER VIII
-SOME GREAT MODERN MEDIUMS
-CHAPTER IX
-[[concepts/spiritualism|SPIRITUALISM]] AND THE WAR
-CHAPTER X
-THE RELIGIOUS ASPECT OF SPIRITUALISM
-CHAPTER XI
-THE AFTER-LIFE AS SEEN BY SPIRITUALISTS
-APPENDIX
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_history_of_spiritualism_volume_ii" data-author="Conan Doyle" data-workhref="works/the-history-of-spiritualism,-volume-ii-(conan-doyle)" data-aliases="{&quot;the_history_of_spiritualism_volume_ii&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="THE HISTORY OF SPIRITUALISM VOLUME II — CHAPTER I — THE CAREER OF EUSAPIA PALLADINO" data-chapter="Chapter 01" data-kind="chapter" data-tags="motif/soul"></span>

@@ -8,34 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/new_fiction" data-author="Chesterton" data-workhref="works/new-fiction-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="new_fiction" data-title="New_Fiction" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# La Nuova Narrativa
-
-LA NUOVA NARRATIVA  
-
-di G.K.Chesterton  
-
-("Lasciateli in pace", par di sentir dire al signor Galsworthy dei suoi Giovani.  
----Da una recensione del signor Bettany)  
-
-Il piccolo Blu-Sbandato ha perso il senno,  
-e non sa dove ritrovarlo;  
-lasciateli in pace e torneranno a [[motifs/home|casa]],  
-lasciandosi dietro le loro storie.  
-
-Le storie notevoli, dalle notevoli vendite,  
-e Cuffie e [[motifs/bees|Api]] in scompiglio;  
-ché le Cuffie che vediamo sono oltremodo Blu,  
-e decisamente oltre il Confine.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/new_fiction" data-author="Chesterton" data-workhref="works/new-fiction-(chesterton)" data-aliases="{&quot;new_fiction&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="New_Fiction (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/bees,motif/home"></span>

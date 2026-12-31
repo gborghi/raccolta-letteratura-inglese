@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [The_Terror_of_a_Toy](/testi/chesterton/atomized/the_terror_of_a_toy#the_terror_of_a_toy)
+- [The_Terror_of_a_Toy](/testi/chesterton/atomized/the_terror_of_a_toy#part--part_01)
 
 ## Parti / Parts
 

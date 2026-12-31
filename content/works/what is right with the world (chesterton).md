@@ -48,7 +48,7 @@ tags:
 
 ## Testo / Text
 
-- [What is Right With the World](/testi/chesterton/atomized/what_is_right_with_the_world#what_is_right_with_the_world)
+- [What is Right With the World](/testi/chesterton/atomized/what_is_right_with_the_world#part--part_01)
 
 ## Parti / Parts
 

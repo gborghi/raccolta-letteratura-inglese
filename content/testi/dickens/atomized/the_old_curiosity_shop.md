@@ -8,24 +8,14 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/the_old_curiosity_shop" data-author="Dickens" data-workhref="works/the-old-curiosity-shop-(dickens)"></div>
-
-
-<span class="atom-split" data-atom="the_old_curiosity_shop" data-title="The Old Curiosity Shop" data-chapter="" data-kind="intro"></span>
-
-
-The Old Curiosity Shop
-
-By Charles Dickens
-
-
-
-
-
+<div class="atom-reader" data-work="testi/dickens/atomized/the_old_curiosity_shop" data-author="Dickens" data-workhref="works/the-old-curiosity-shop-(dickens)" data-aliases="{&quot;the_old_curiosity_shop&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="The Old Curiosity Shop — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="archetype/child,motif/city,motif/death,motif/dreams,motif/flowers,motif/garden,motif/home,motif/love,motif/night,motif/noon,motif/pain,motif/road,motif/spring,motif/summer,motif/time,motif/water,motif/window,concept/hope,concept/poverty,concept/suicide,concept/truth,concept/wonder,setting/castle,setting/court"></span>
 
+The Old Curiosity Shop
+
+By Charles Dickens
 
 CHAPTER 1
 
@@ -135,9 +125,6 @@ from what I could make out, that her very small and delicate frame
 imparted a peculiar youthfulness to her appearance. Though more
 scantily attired than she might have been she was dressed with perfect
 neatness, and betrayed no marks of [[concepts/poverty|poverty]] or neglect.
-
-
-
 
 <span class="atom-split" data-atom="chapter_01--part_02" data-title="The Old Curiosity Shop — Chapter 1 (part 2)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="archetype/child,motif/dreams,motif/fire,motif/ghosts,motif/home,motif/love,motif/nature,motif/night,motif/road,motif/time,concept/fear,concept/jealousy,concept/nature,concept/truth,form/riddle"></span>
 

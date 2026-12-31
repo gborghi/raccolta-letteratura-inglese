@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [The Mercy of Allah](/testi/belloc/atomized/the_mercy_of_allah#the_mercy_of_allah)
+- [The Mercy of Allah](/testi/belloc/atomized/the_mercy_of_allah#chapter_01_entitled_al_rafsat_or_the_kick--part_01)
 
 ## Connections
 

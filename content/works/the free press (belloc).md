@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [The Free Press](/testi/belloc/atomized/the_free_press#the_free_press)
+- [The Free Press](/testi/belloc/atomized/the_free_press#part--part_01)
 
 ## Parti / Parts
 

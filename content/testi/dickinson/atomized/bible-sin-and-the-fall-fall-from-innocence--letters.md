@@ -236,7 +236,7 @@ Mamma sta migliorando, anche se non riesce a stare in piedi e non ha la forza di
 
 
 
-<span class="atom-split" data-atom="_misses" data-title="To the Misses" data-chapter="" data-kind="intro" data-tags="motif/love,motif/childhood,concept/friendship,concept/joy,form/letter,cluster/bible,cluster/sin_and_the_fall,cluster/fall_from_innocence"></span>
+<span class="atom-split" data-atom="_misses_copy_1" data-title="To the Misses" data-chapter="" data-kind="intro" data-tags="motif/love,motif/childhood,concept/friendship,concept/joy,form/letter,cluster/bible,cluster/sin_and_the_fall,cluster/fall_from_innocence"></span>
 
 
 DEAR CHILDREN,—When I think of your little faces I feel as the band does before it makes its first shout. . . .

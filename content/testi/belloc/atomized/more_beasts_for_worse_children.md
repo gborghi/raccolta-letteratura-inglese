@@ -8,61 +8,10 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/more_beasts_for_worse_children" data-author="Belloc" data-workhref="works/more-beasts-for-worse-children-(belloc)"></div>
+<div class="atom-reader" data-work="testi/belloc/atomized/more_beasts_for_worse_children" data-author="Belloc" data-workhref="works/more-beasts-for-worse-children-(belloc)" data-aliases="{&quot;more_beasts_for_worse_children&quot;:&quot;story_02_introduction&quot;,&quot;story_01_dedication&quot;:&quot;story_02_introduction&quot;}"></div>
 
 
-<span class="atom-split" data-atom="more_beasts_for_worse_children" data-title="More Beasts for Worse Children" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-DEDICATION.
-
-INTRODUCTION
-
-The Python
-
-The Welsh Mutton
-
-The Porcupine
-
-The Scorpion
-
-The Crocodile
-
-The Vulture
-
-The Bison
-
-The Viper
-
-The Llama
-
-The Chamois
-
-The Frozen Mammoth
-
-The Microbe
-
-The original cover
-
-VERSES
-
-BY
-
-H.B.
-
-PICTURES
-
-BY
-
-B.T.B.
-
-
-
-
-<span class="atom-split" data-atom="story_01_dedication" data-title="More Beasts for Worse Children — DEDICATION." data-chapter="DEDICATION" data-kind="story" data-tags="form/inscription"></span>
-
+<span class="atom-split" data-atom="story_02_introduction" data-title="More Beasts for Worse Children — INTRODUCTION" data-chapter="INTRODUCTION" data-kind="story" data-tags="archetype/child,form/inscription"></span>
 
 DEDICATION.
 
@@ -71,22 +20,6 @@ TO
 MISS ALICE WOLCOTT BRINLEY,
 
 OF PHILADELPHIA.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Dedica.
-
-TO
-
-Miss Alice Wolcott Brinley
-
-Di Filadelfia.
-
-
-
-<span class="atom-split" data-atom="story_02_introduction" data-title="More Beasts for Worse Children — INTRODUCTION" data-chapter="INTRODUCTION" data-kind="story" data-tags="archetype/child"></span>
-
 
 INTRODUCTION
 
@@ -150,8 +83,15 @@ With shy but conscious look,
 
 But for this little book.”
 
-
 <span class="qlang-split" data-lang="it"></span>
+
+Dedica.
+
+TO
+
+Miss Alice Wolcott Brinley
+
+Di Filadelfia.
 
 Introduzione
 
@@ -215,8 +155,6 @@ Con uno sguardo timido ma consapevole,
 "Tali fatti, io non avrei mai potuto conoscerli"
 
 “Se non fosse per questo piccolo libro…”
-
-
 
 <span class="atom-split" data-atom="story_03_the_python" data-title="More Beasts for Worse Children — The Python" data-chapter="The Python" data-kind="story" data-tags="motif/animals,motif/serpent_snake,concept/nonsense,form/comic_verse_song"></span>
 

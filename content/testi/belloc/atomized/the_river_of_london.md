@@ -8,31 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_river_of_london" data-author="Belloc" data-workhref="works/the-river-of-london-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_river_of_london" data-title="The River of London" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-I. INTRODUCTION
-
-II. THE APPROACH UP [[motifs/river|RIVER]]
-
-III. [[settings/london|LONDON]] THE FIRST CROSSING OF THE THAMES
-
-ENDNOTES.
-
-IV. [[settings/london|LONDON]] THE PORT OF THE THAMES
-
-ENDNOTES.
-
-V. [[settings/london|LONDON]] AND THE LOWER THAMES IN WARFARE
-
-The original frontispiece: ST. PAUL’S FROM BLACKFRIARS
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_river_of_london" data-author="Belloc" data-workhref="works/the-river-of-london-(belloc)" data-aliases="{&quot;the_river_of_london&quot;:&quot;story_01_introduction&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_introduction" data-title="The River of London — INTRODUCTION" data-chapter="INTRODUCTION" data-kind="story" data-tags="motif/river,motif/ship,motif/water,concept/materialism,concept/tradition,setting/london,setting/ship"></span>

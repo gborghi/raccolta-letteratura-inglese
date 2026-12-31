@@ -337,7 +337,7 @@ abbiamo ricevuto la notizia della vostra gentilezza tramite lo zio J ieri sera; 
 
 
 
-<span class="atom-split" data-atom="thomas_wentworth_higginson" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/death,motif/eyes_sight,concept/friendship,concept/mortality,form/letter,cluster/death,cluster/silence,cluster/bells"></span>
+<span class="atom-split" data-atom="thomas_wentworth_higginson_copy_1" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/death,motif/eyes_sight,concept/friendship,concept/mortality,form/letter,cluster/death,cluster/silence,cluster/bells"></span>
 
 
 I trust the Procession of [[motifs/flowers|Flowers]] was not a premonition.
@@ -357,7 +357,7 @@ Nell’[[motifs/summer|estate]] del 1863 il colonnello Higginson fu ferito; nel 
 
 
 
-<span class="atom-split" data-atom="thomas_wentworth_higginson" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/flowers,motif/nature,motif/childhood,motif/the_hill,motif/summer,concept/friendship,concept/immortality,concept/faith_and_doubt,concept/grief_and_loss,form/letter,histref/the_bible,cluster/death,cluster/silence,cluster/bells"></span>
+<span class="atom-split" data-atom="thomas_wentworth_higginson_copy_2" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/flowers,motif/nature,motif/childhood,motif/the_hill,motif/summer,concept/friendship,concept/immortality,concept/faith_and_doubt,concept/grief_and_loss,form/letter,histref/the_bible,cluster/death,cluster/silence,cluster/bells"></span>
 
 
 DEAR FRIEND,—I find you with dusk, for day is tired, and lays her antediluvian cheek to the [[motifs/hill|hill]] like a [[archetypes/child|child]].

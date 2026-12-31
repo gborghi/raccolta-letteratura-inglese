@@ -8,39 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/europe_and_the_faith" data-author="Belloc" data-workhref="works/europe-and-the-faith-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="europe_and_the_faith" data-title="Europe and the Faith" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-INTRODUCTION. THE CATHOLIC CONSCIENCE OF HISTORY
-
-I. WHAT WAS THE ROMAN EMPIRE?
-
-II. WHAT WAS THE CHURCH IN THE ROMAN EMPIRE?
-
-III. WHAT WAS THE “FALL” OF THE ROMAN EMPIRE?
-
-IV. THE BEGINNING OF THE NATIONS
-
-V. WHAT HAPPENED IN BRITAIN?
-
-THE EVIDENCE
-
-VI. THE DARK AGES
-
-VII. THE MIDDLE AGES
-
-VIII. WHAT WAS THE [[historical-references/reformation|REFORMATION]]?
-
-IX. THE DEFECTION OF BRITAIN
-
-X. CONCLUSION
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/europe_and_the_faith" data-author="Belloc" data-workhref="works/europe-and-the-faith-(belloc)" data-aliases="{&quot;europe_and_the_faith&quot;:&quot;story_01_introduction_the_catholic_conscience_of--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_introduction_the_catholic_conscience_of--part_01" data-title="Europe and the Faith — INTRODUCTION. THE CATHOLIC CONSCIENCE OF HISTORY (part 1)" data-chapter="INTRODUCTION THE CATHOLIC CONSCIENCE OF" data-kind="excerpt" data-tags="concept/faith"></span>

@@ -8,43 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/more_peers" data-author="Belloc" data-workhref="works/more-peers-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="more_peers" data-title="More Peers" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-Lord Roehampton
-
-Lord Calvin
-
-Lord Henry Chase
-
-Lord Heygate
-
-Lord Epsom
-
-Lord Finchley
-
-Lord Ali-Baba
-
-Lord Hippo
-
-Lord Uncle Tom
-
-Lord Lucky
-
-Lord Canton
-
-Lord Abbott
-
-VERSES BY H. BELLOC
-
-PICTURES BY B. T. B.
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/more_peers" data-author="Belloc" data-workhref="works/more-peers-(belloc)" data-aliases="{&quot;more_peers&quot;:&quot;story_01_lord_roehampton&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_lord_roehampton" data-title="More Peers — Lord Roehampton" data-chapter="Lord Roehampton" data-kind="story" data-tags="concept/satire_of_society,concept/nonsense,form/comic_verse_song"></span>

@@ -8,51 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_green_overcoat" data-author="Belloc" data-workhref="works/the-green-overcoat-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_green_overcoat" data-title="The Green Overcoat" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-DEDICATION.
-
-CHAPTER I.
-
-CHAPTER II.
-
-CHAPTER III.
-
-CHAPTER IV.
-
-CHAPTER V.
-
-CHAPTER VI.
-
-CHAPTER VII.
-
-CHAPTER VIII.
-
-CHAPTER IX.
-
-CHAPTER X.
-
-CHAPTER XI.
-
-CHAPTER XII.
-
-CHAPTER XIII.
-
-CHAPTER XIV.
-
-CHAPTER XV.
-
-CHAPTER XVI.
-
-CHAPTER XVII.
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_green_overcoat" data-author="Belloc" data-workhref="works/the-green-overcoat-(belloc)" data-aliases="{&quot;the_green_overcoat&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="The Green Overcoat — Chapter 18" data-chapter="Chapter 01" data-kind="chapter" data-tags="motif/clothing,motif/animals,concept/wit,concept/nonsense,concept/paradox,form/essay"></span>

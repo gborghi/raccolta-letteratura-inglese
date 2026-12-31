@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [The Literary Life of Thingum Bob, Esq](/testi/poe/atomized/the_literary_life_of_thingum_bob_esq#the_literary_life_of_thingum_bob_esq)
+- [The Literary Life of Thingum Bob, Esq](/testi/poe/atomized/the_literary_life_of_thingum_bob_esq#part--part_01)
 
 ## Parti / Parts
 

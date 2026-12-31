@@ -7,25 +7,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/my_friend_the_murderer_and_other_mysteries_and_adv" data-author="Conan Doyle"></div>
-
-
-<span class="atom-split" data-atom="my_friend_the_murderer_and_other_mysteries_and_adv" data-title="MY FRIEND THE MURDERER AND OTHER MYSTERIES AND ADVENTURES" data-chapter="" data-kind="intro"></span>
-
-
-MY FRIEND THE MURDERER AND OTHER MYSTERIES AND ADVENTURES
-CONTENTS
-ELIAS B. HOPKINS, THE PARSON OF JACKMAN’S GULCH.
-MY FRIEND THE MURDERER
-THE MAN FROM ARCHANGEL
-THAT LITTLE SQUARE BOX.
-THE AMERICAN’S TALE
-BONES. THE APRIL FOOL OF HARVEY’S SLUICE
-THE MYSTERY OF SASASSA VALLEY
-OUR DERBY SWEEPSTAKES
-SELECTING A GHOST. THE GHOSTS OF GORESTHORPE GRANGE
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/my_friend_the_murderer_and_other_mysteries_and_adv" data-author="Conan Doyle" data-aliases="{&quot;my_friend_the_murderer_and_other_mysteries_and_adv&quot;:&quot;story_01_elias_b_hopkins_the_parson_of_jackmans_g&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_elias_b_hopkins_the_parson_of_jackmans_g" data-title="MY FRIEND THE MURDERER AND OTHER MYSTERIES AND ADVENTURES — ELIAS B. HOPKINS, THE PARSON OF JACKMAN’S GULCH." data-chapter="ELIAS B HOPKINS THE PARSON OF JACKMANS G" data-kind="story" data-tags="motif/money_and_gold,concept/reform,concept/temperance_and_teetotalism,form/short_story,setting/australia"></span>

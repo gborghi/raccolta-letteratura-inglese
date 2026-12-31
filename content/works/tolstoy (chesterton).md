@@ -52,7 +52,7 @@ tags:
 
 ## Testo / Text
 
-- [Leo Tolstoy](/testi/chesterton/atomized/tolstoy#tolstoy)
+- [Leo Tolstoy](/testi/chesterton/atomized/tolstoy#part--part_01)
 
 ## Parti / Parts
 

@@ -41,7 +41,7 @@ tags:
 
 ## Testo / Text
 
-- [Introduction to ‘The Romance of Madame Tussaud’s’](/testi/belloc/atomized/introduction_to_the_romance_of_madame_tussauds#introduction_to_the_romance_of_madame_tussauds)
+- [Introduction to ‘The Romance of Madame Tussaud’s’](/testi/belloc/atomized/introduction_to_the_romance_of_madame_tussauds#part--part_01)
 
 ## Parti / Parts
 

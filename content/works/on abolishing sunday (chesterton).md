@@ -39,7 +39,7 @@ tags:
 
 ## Testo / Text
 
-- [On_Abolishing_Sunday](/testi/chesterton/atomized/on_abolishing_sunday#on_abolishing_sunday)
+- [On_Abolishing_Sunday](/testi/chesterton/atomized/on_abolishing_sunday#part--part_01)
 
 ## Parti / Parts
 

@@ -8,7 +8,7 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/the_cricket_on_the_hearth" data-author="Dickens" data-workhref="works/the-cricket-on-the-hearth-(dickens)"></div>
+<div class="atom-reader" data-work="testi/dickens/atomized/the_cricket_on_the_hearth" data-author="Dickens" data-workhref="works/the-cricket-on-the-hearth-(dickens)" data-aliases="{&quot;story_03_the_cricket_on_the_hearth&quot;:&quot;story_04_chirp_the_first--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="the_cricket_on_the_hearth" data-title="The Cricket on the Hearth" data-chapter="" data-kind="intro"></span>
@@ -143,18 +143,11 @@ to chirp!_                                                        166
 
 
 
-<span class="atom-split" data-atom="story_03_the_cricket_on_the_hearth" data-title="The Cricket on the Hearth — The Cricket On The Hearth" data-chapter="The Cricket On The Hearth" data-kind="story" data-tags="motif/home"></span>
-
+<span class="atom-split" data-atom="story_04_chirp_the_first--part_01" data-title="The Cricket on the Hearth — Chirp The First (part 1)" data-chapter="Chirp The First" data-kind="excerpt" data-tags="motif/clock,motif/fire,motif/love,motif/nightingale,motif/time,motif/water,concept/body,concept/hope,concept/wonder,character/bottom,motif/home"></span>
 
 THE CRICKET ON THE HEARTH
 
 A FAIRY TALE OF [[motifs/home|HOME]]
-
-
-
-
-<span class="atom-split" data-atom="story_04_chirp_the_first--part_01" data-title="The Cricket on the Hearth — Chirp The First (part 1)" data-chapter="Chirp The First" data-kind="excerpt" data-tags="motif/clock,motif/fire,motif/love,motif/nightingale,motif/time,motif/water,concept/body,concept/hope,concept/wonder,character/bottom"></span>
-
 
 CHIRP THE FIRST
 
@@ -259,9 +252,6 @@ cheerfulness, that its iron [[concepts/body|body]] hummed and stirred upon the [
 the lid itself, the recently rebellious lid--such is the influence of a
 bright example--performed a sort of jig, and clattered like a deaf and
 dumb young cymbal that had never known the use of its twin brother.
-
-
-
 
 <span class="atom-split" data-atom="story_04_chirp_the_first--part_02" data-title="The Cricket on the Hearth — Chirp The First (part 2)" data-chapter="Chirp The First" data-kind="excerpt" data-tags="motif/clock,motif/fire,motif/frost,motif/home,motif/horse,motif/leaves,motif/night,motif/summer,motif/time,motif/water,motif/well,motif/wind,motif/window,concept/body,concept/doubt,concept/fear,concept/pride,concept/wonder,character/chorus"></span>
 

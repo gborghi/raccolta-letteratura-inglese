@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [The Modern Traveller](/testi/belloc/atomized/the_modern_traveller#the_modern_traveller)
+- [The Modern Traveller](/testi/belloc/atomized/the_modern_traveller#part--part_01)
 
 ## Parti / Parts
 

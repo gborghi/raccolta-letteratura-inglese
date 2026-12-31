@@ -8,30 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/thecrimesofengland" data-author="Chesterton" data-workhref="works/thecrimesofengland-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="thecrimesofengland" data-title="The Crimes of England" data-chapter="" data-kind="intro"></span>
-
-
-
-Produced by Robert Shimmin, Caitlin and PG Distributed Proofreaders
-
-THE CRIMES OF
-
-ENGLAND
-
-BY
-
-GILBERT K. CHESTERTON
-
-MCMXVI
-
-1916
-
-_CONTENTS_
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/thecrimesofengland" data-author="Chesterton" data-workhref="works/thecrimesofengland-(chesterton)" data-aliases="{&quot;thecrimesofengland&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="TheCrimesOfEngland — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="concept/education"></span>

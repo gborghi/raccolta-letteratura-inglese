@@ -8,11 +8,10 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/fancies_versis_fads" data-author="Chesterton" data-workhref="works/fancies-versis-fads-(chesterton)"></div>
+<div class="atom-reader" data-work="testi/chesterton/atomized/fancies_versis_fads" data-author="Chesterton" data-workhref="works/fancies-versis-fads-(chesterton)" data-aliases="{&quot;fancies_versis_fads&quot;:&quot;chapter_01_manufacturers--part_01&quot;}"></div>
 
 
-<span class="atom-split" data-atom="fancies_versis_fads" data-title="Fancies versus Fads" data-chapter="" data-kind="intro"></span>
-
+<span class="atom-split" data-atom="chapter_01_manufacturers--part_01" data-title="Fancies Versis Fads — Book 1: MANUFACTURERS (part 1)" data-chapter="MANUFACTURERS" data-kind="excerpt" data-tags="topos/double,archetype/child,motif/cave,motif/mirror,motif/time,concept/fear,concept/freedom,concept/history,concept/imagination,concept/mercy,concept/self,concept/slavery,concept/truth,concept/wonder,form/free_verse,form/history,form/satire,histref/milton,character/hamlet,character/milton"></span>
 
 FANCIES VERSUS FADS
 
@@ -28,11 +27,6 @@ By DODD, MEAD AND COMPANY, INC.
 
 PRINTED IN THE U. S. A. BY
 THE QUINN & BODEN COMPANY
-
-
-
-<span class="atom-split" data-atom="chapter_01_manufacturers--part_01" data-title="Fancies Versis Fads — Book 1: MANUFACTURERS (part 1)" data-chapter="MANUFACTURERS" data-kind="excerpt" data-tags="topos/double,archetype/child,motif/cave,motif/mirror,motif/time,concept/fear,concept/freedom,concept/history,concept/imagination,concept/mercy,concept/self,concept/slavery,concept/truth,concept/wonder,form/free_verse,form/history,form/satire,histref/milton,character/hamlet,character/milton"></span>
-
 
 BOOK MANUFACTURERS
 RAHWAY  NEW JERSEY
@@ -154,7 +148,6 @@ These idle journalistic jottings have nothing in common with such
 standards of real literature, except the principle involved;
 but the principle is the right one.
 
-
 <span class="qlang-split" data-lang="it"></span>
 
 BOOK MANUFACTURERS
@@ -203,8 +196,6 @@ HO infilato queste cose insieme su un filo abbastanza esile; ma poiché le cose 
 In breve, la nota di queste note, per così dire, è che soltanto da un punto di vista normale tutte le assurdità del mondo assumono qualcosa del selvaggio interesse del paese delle meraviglie. Voglio dire che è soltanto nello [[motifs/mirror|specchio]] di un sensato buonsenso e di una sanità assai moderati, che è tutto ciò che io abbia mai preteso di possedere, che persino le insanie possono apparire come immagini abbastanza chiare da far presa sull'[[concepts/imagination|immaginazione]]. In fondo, la persona comune e ortodossa è colei alla quale le eresie possono apparire come fantasie. In fondo, siamo noi gente comune, umana e monotona, che possiamo goderci l'eccentricità come una sorta di paese degli elfi; mentre gli eccentrici sono troppo seri persino per sapere di essere elfi. Quando un uomo ci dice che disapprova che ai bambini si raccontino fiabe, siamo noi che possiamo accorgerci che egli stesso è una fata. Egli non ne ha la minima idea. Quando dice che scoraggerebbe i bambini dal giocare coi soldatini di latta, perché è militarismo, siamo noi e non lui che possiamo goderci nella fantasia le fantastiche possibilità della sua idea. Siamo noi che d'un tratto pensiamo a bambini che giocano con piccole figurine di latta di filantropi, piuttosto tondeggianti e con cilindri di latta; i piccoli dèi di latta della nostra religione commerciale. Siamo noi che sviluppiamo per lui la sua idea immaginativa, suggerendo piccole bambole di piombo di obiettori di coscienza in fisse pose di raffinata ripugnanza; o un intero reggimento di minuscoli quaccheri con piccole giubbe grigie e bandiere bianche. Egli non avrebbe mai pensato da sé ad alcuno di questi sostituti; la sua negazione è puramente negativa. Oppure, quando un filosofo dell'educazione ci dice che il [[archetypes/child|bambino]] dovrebbe avere completa uguaglianza con l'adulto, non può in realtà portare la sua idea più oltre senza il nostro aiuto. Sarà da noi e non da lui che verrà il suggerimento naturale; che il neonato dovrebbe fare a turno e portare la madre, nel momento in cui la madre è stanca di portare il neonato. Egli non evocherà, se lasciato a se stesso, la poetica immagine del [[archetypes/child|bambino]] che spinge una carrozzina [[topoi/double|doppia]] col padre e la madre a ciascuna estremità. Non ha alcun movente per cercare vivaci sviluppi logici; per lui l'assimilazione tra genitore e [[archetypes/child|figlio]] è semplicemente un luogo comune; e una parte inevitabile della sua piuttosto banale filosofia. Siamo noi e non lui che possiamo contemplare l'intera veduta e la fuggente prospettiva delle sue stesse opinioni; ed elaborare ciò che egli davvero intende. Sono soltanto coloro che hanno vedute ordinarie ad avere visioni straordinarie.
 
 Non vi è in verità nulla di molto straordinario in queste visioni, se non le straordinarie persone che ne hanno provocate alcune. Esse sono soltanto abbozzi assai sommari di alcune delle strane cose che si possono trovare nel mondo moderno. Ma per quanto inadeguato sia l'esempio, non è meno vero che questo è il sano principio che sta dietro esempi assai migliori; e che, in quelle grandi cose come in queste piccole, la sanità era la condizione della [[forms/satire|satira]]. È perché Gulliver è un uomo di statura moderata che egli può smarrirsi nel paese dei giganti e nel paese dei pigmei. È Swift e non i professori di Laputa che vede il vero romanzesco nell'estrarre raggi di sole dai cetrioli. Sarebbe men che esatto chiamare Swift un raggio di sole nella casa; ma se egli stesso non ricavava molto sole dai cetrioli, almeno faceva entrare la luce del giorno nei professori. Non fu il pazzo Swift ma il sano Swift a rendere quella storia così selvaggia. La [[concepts/truth|verità]] è più [[concepts/self|evidente di per sé]] negli uomini che erano più sani. È il buonsenso di Rabelais che lo fa sembrare sogghignare come un doccione; ed è in un certo senso perché Dickens era un filisteo che egli vide la terra così piena di strani dèi. Questi oziosi appunti giornalistici non hanno nulla in comune con simili modelli di vera letteratura, se non il principio che vi è implicato; ma il principio è quello giusto.
-
-
 
 <span class="atom-split" data-atom="chapter_01_manufacturers--part_02" data-title="Fancies Versis Fads — Book 1: MANUFACTURERS (part 2)" data-chapter="MANUFACTURERS" data-kind="excerpt" data-tags="topos/double,archetype/child,motif/chalk,motif/childhood,motif/desire,motif/home,motif/moon,motif/soul,motif/well,concept/courage,concept/history,concept/hope,concept/truth,form/essay,form/history,form/satire,form/short_story,histref/milton,setting/london,character/diana,character/endymion,character/milton"></span>
 

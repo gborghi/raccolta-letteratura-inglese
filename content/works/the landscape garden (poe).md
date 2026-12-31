@@ -34,7 +34,7 @@ tags:
 
 ## Testo / Text
 
-- [The Landscape Garden](/testi/poe/atomized/the_landscape_garden#the_landscape_garden)
+- [The Landscape Garden](/testi/poe/atomized/the_landscape_garden#part--part_01)
 
 ## Parti / Parts
 

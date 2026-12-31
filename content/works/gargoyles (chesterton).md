@@ -46,7 +46,7 @@ tags:
 
 ## Testo / Text
 
-- [gargoyles](/testi/chesterton/atomized/gargoyles#gargoyles)
+- [gargoyles](/testi/chesterton/atomized/gargoyles#part--part_01)
 
 ## Parti / Parts
 

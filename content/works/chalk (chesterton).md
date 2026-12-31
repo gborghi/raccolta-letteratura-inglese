@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [chalk](/testi/chesterton/atomized/chalk#chalk)
+- [chalk](/testi/chesterton/atomized/chalk#part--part_01)
 
 ## Parti / Parts
 

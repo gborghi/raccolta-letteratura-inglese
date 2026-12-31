@@ -45,7 +45,7 @@ tags:
 
 ## Testo / Text
 
-- [anti_religious_thought](/testi/chesterton/atomized/anti_religious_thought#anti_religious_thought)
+- [anti_religious_thought](/testi/chesterton/atomized/anti_religious_thought#part--part_01)
 
 ## Parti / Parts
 

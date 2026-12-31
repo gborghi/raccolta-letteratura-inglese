@@ -23,7 +23,7 @@ tags:
 
 ## Testo / Text
 
-- [The Gold-Bug](/testi/poe/atomized/the_gold_bug#the_gold_bug)
+- [The Gold-Bug](/testi/poe/atomized/the_gold_bug#part--part_01)
 
 ## Parti / Parts
 

@@ -48,7 +48,7 @@ tags:
 
 ## Testo / Text
 
-- [Salome](/testi/wilde/plays/salome#salome)
+- [Salome](/testi/wilde/plays/salome#act_1--scene_1--part_01)
 
 ## Parti / Parts
 

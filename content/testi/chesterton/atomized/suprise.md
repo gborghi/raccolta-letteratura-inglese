@@ -8,37 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/suprise" data-author="Chesterton" data-workhref="works/suprise-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="suprise" data-title="The Sword of Surprise" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La Spada della Sorpresa  
-
-Dividimi dalle mie ossa, o spada di Dio,  
-finché non stiano nude e strane come gli alberi;  
-che io, il cui cuore sale con i boschi svettanti,  
-possa stupirmi altrettanto di esse.  
-
-Dividimi dal mio [[motifs/blood|sangue]], che nel buio  
-odo scorrere quel rosso [[motifs/river|fiume]] ancestrale  
-come piene sepolte e ramificate che cercano il mare  
-ma non vedono mai il sole.  
-
-Dammi occhi miracolosi per vedere i miei occhi,  
-quegli specchi roteanti resi vivi in me,  
-cristalli terribili, più incredibili  
-di tutte le cose che vedono  
-
-Dividimi dalla mia [[motifs/soul|anima]], perché io veda  
-i peccati come ferite sanguinanti, il prode battito della vita,  
-finché non salvi me stesso come salverei  
-uno straniero per strada.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/suprise" data-author="Chesterton" data-workhref="works/suprise-(chesterton)" data-aliases="{&quot;suprise&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Sword of Surprise" data-chapter="part 01" data-kind="excerpt" data-tags="motif/blood,motif/river,motif/soul"></span>

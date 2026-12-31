@@ -16,7 +16,7 @@ To Mrs. A. P. Strong · To Mrs. A. P. Strong · To Mrs. A. P. Strong, Tuesday Ev
 
 
 
-<span class="atom-split" data-atom="_a_p_strong" data-title="To Mrs. A. P. Strong" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/the_book,concept/friendship,concept/creativity_and_artistic_labor,form/letter,setting/new_england,cluster/self_knowledge,cluster/immortality,cluster/self_reliance"></span>
+<span class="atom-split" data-atom="_a_p_strong_copy_1" data-title="To Mrs. A. P. Strong" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/the_book,concept/friendship,concept/creativity_and_artistic_labor,form/letter,setting/new_england,cluster/self_knowledge,cluster/immortality,cluster/self_reliance"></span>
 
 
 Please send me a copy of that Romance you were writing at Amherst. I am in a fever to read it. I expect it will be against my Whig feelings.

@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [America](/testi/chesterton/atomized/america#america)
+- [America](/testi/chesterton/atomized/america#part--part_01)
 
 ## Parti / Parts
 

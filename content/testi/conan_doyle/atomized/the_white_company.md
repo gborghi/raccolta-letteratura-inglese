@@ -8,7 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_white_company" data-author="Conan Doyle" data-workhref="works/the-white-company-(conan-doyle)"></div>
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_white_company" data-author="Conan Doyle" data-workhref="works/the-white-company-(conan-doyle)" data-aliases="{&quot;chapter_39&quot;:&quot;chapter_01_how_the_black_sheep_came_forth&quot;,&quot;chapter_40&quot;:&quot;chapter_02_how_alleyne_edricson_came_out&quot;,&quot;chapter_41&quot;:&quot;chapter_04_how_the_bailiff_of_southampton&quot;,&quot;chapter_42&quot;:&quot;chapter_06_how_samkin_aylward_wagered_his&quot;,&quot;chapter_43&quot;:&quot;chapter_07_how_the_three_comrades_journey&quot;,&quot;chapter_44&quot;:&quot;chapter_08_the_three_friends&quot;,&quot;chapter_45&quot;:&quot;chapter_09_how_strange_things_befell_in_m&quot;,&quot;chapter_46&quot;:&quot;chapter_11_how_a_young_shepherd_had_a_per&quot;,&quot;chapter_47&quot;:&quot;chapter_12_how_alleyne_learned_more_than&quot;,&quot;chapter_48&quot;:&quot;chapter_14_how_sir_nigel_sought_for_a_way&quot;}"></div>
 
 
 <span class="atom-split" data-atom="the_white_company" data-title="THE WHITE COMPANY" data-chapter="" data-kind="intro"></span>
@@ -62,7 +62,7 @@ CHAPTER XXXVIII. OF THE HOME-COMING TO HAMPSHIRE.
 
 
 
-<span class="atom-split" data-atom="chapter_01_how_the_black_sheep_came_forth" data-title="THE WHITE COMPANY — Chapter 1: HOW THE BLACK SHEEP CAME FORTH FROM THE FOLD" data-chapter="HOW THE BLACK SHEEP CAME FORTH" data-kind="chapter" data-tags="motif/bells,concept/asceticism,form/historical_novel,histref/battle_of_bannockburn,setting/medieval_england"></span>
+<span class="atom-split" data-atom="chapter_01_how_the_black_sheep_came_forth" data-title="THE WHITE COMPANY — Chapter 1: HOW THE BLACK SHEEP CAME FORTH FROM THE FOLD" data-chapter="HOW THE BLACK SHEEP CAME FORTH" data-kind="chapter" data-tags="motif/bells,concept/asceticism,form/historical_novel,histref/battle_of_bannockburn,setting/medieval_england,motif/fire"></span>
 
 
 CHAPTER I. HOW THE BLACK SHEEP CAME FORTH FROM THE FOLD.
@@ -191,7 +191,7 @@ Ma il novizio era anche un stratega. Si lanciò in avanti e scagliò il suo ingo
 
 
 
-<span class="atom-split" data-atom="chapter_02_how_alleyne_edricson_came_out" data-title="THE WHITE COMPANY — Chapter 2: HOW ALLEYNE EDRICSON CAME OUT INTO THE WORLD" data-chapter="HOW ALLEYNE EDRICSON CAME OUT" data-kind="chapter" data-tags="motif/journey,setting/france,setting/spain"></span>
+<span class="atom-split" data-atom="chapter_02_how_alleyne_edricson_came_out" data-title="THE WHITE COMPANY — Chapter 2: HOW ALLEYNE EDRICSON CAME OUT INTO THE WORLD" data-chapter="HOW ALLEYNE EDRICSON CAME OUT" data-kind="chapter" data-tags="motif/journey,setting/france,setting/spain,motif/sea,form/historical_novel,setting/scotland"></span>
 
 
 CHAPTER II. HOW ALLEYNE EDRICSON CAME OUT INTO THE WORLD.
@@ -345,7 +345,7 @@ Alleyne si chinò e lo baciò, perché quel bacio era il saluto comune di quei t
 
 
 
-<span class="atom-split" data-atom="chapter_04_how_the_bailiff_of_southampton" data-title="THE WHITE COMPANY — Chapter 4: HOW THE BAILIFF OF SOUTHAMPTON SLEW THE TWO MASTERLESS MEN" data-chapter="HOW THE BAILIFF OF SOUTHAMPTON" data-kind="chapter" data-tags="motif/journey"></span>
+<span class="atom-split" data-atom="chapter_04_how_the_bailiff_of_southampton" data-title="THE WHITE COMPANY — Chapter 4: HOW THE BAILIFF OF SOUTHAMPTON SLEW THE TWO MASTERLESS MEN" data-chapter="HOW THE BAILIFF OF SOUTHAMPTON" data-kind="chapter" data-tags="motif/journey,motif/sea,form/historical_novel"></span>
 
 
 CHAPTER IV. HOW THE BAILIFF OF SOUTHAMPTON SLEW THE TWO MASTERLESS MEN.
@@ -647,7 +647,7 @@ Sia i boscaioli che i lavoratori si erano alzati dai loro banchi, e Dame Eliza i
 
 
 
-<span class="atom-split" data-atom="chapter_06_how_samkin_aylward_wagered_his" data-title="THE WHITE COMPANY — Chapter 6: HOW SAMKIN AYLWARD WAGERED HIS FEATHER-BED" data-chapter="HOW SAMKIN AYLWARD WAGERED HIS" data-kind="chapter" data-tags="setting/france"></span>
+<span class="atom-split" data-atom="chapter_06_how_samkin_aylward_wagered_his" data-title="THE WHITE COMPANY — Chapter 6: HOW SAMKIN AYLWARD WAGERED HIS FEATHER-BED" data-chapter="HOW SAMKIN AYLWARD WAGERED HIS" data-kind="chapter" data-tags="setting/france,form/historical_novel,histref/napoleon"></span>
 
 
 CHAPTER VI. HOW SAMKIN AYLWARD WAGERED HIS FEATHER-BED.
@@ -843,7 +843,7 @@ Il sfortunato pittore sedeva lì, strofinandosi mestamente e guardando intorno c
 
 
 
-<span class="atom-split" data-atom="chapter_07_how_the_three_comrades_journey" data-title="THE WHITE COMPANY — Chapter 7: HOW THE THREE COMRADES JOURNEYED THROUGH THE WOODLANDS" data-chapter="HOW THE THREE COMRADES JOURNEY" data-kind="chapter" data-tags="setting/castle,setting/france"></span>
+<span class="atom-split" data-atom="chapter_07_how_the_three_comrades_journey" data-title="THE WHITE COMPANY — Chapter 7: HOW THE THREE COMRADES JOURNEYED THROUGH THE WOODLANDS" data-chapter="HOW THE THREE COMRADES JOURNEY" data-kind="chapter" data-tags="setting/castle,setting/france,form/historical_novel,setting/scotland"></span>
 
 
 CHAPTER VII. HOW THE THREE COMRADES JOURNEYED THROUGH THE WOODLANDS.
@@ -993,7 +993,7 @@ Il pio Alleyne fu profondamente scioccato da questo ricordo. Involontariamente a
 
 
 
-<span class="atom-split" data-atom="chapter_08_the_three_friends" data-title="THE WHITE COMPANY — Chapter 8: THE THREE FRIENDS" data-chapter="THE THREE FRIENDS" data-kind="chapter" data-tags="motif/journey,setting/castle,setting/france,setting/spain"></span>
+<span class="atom-split" data-atom="chapter_08_the_three_friends" data-title="THE WHITE COMPANY — Chapter 8: THE THREE FRIENDS" data-chapter="THE THREE FRIENDS" data-kind="chapter" data-tags="motif/journey,setting/castle,setting/france,setting/spain,motif/sea,motif/a_ship,form/historical_novel"></span>
 
 
 CHAPTER VIII. THE THREE FRIENDS.
@@ -1110,7 +1110,7 @@ Per Alleyne fu davvero difficile separarsi da questi due nuovi ma sinceri amici;
 
 
 
-<span class="atom-split" data-atom="chapter_09_how_strange_things_befell_in_m" data-title="THE WHITE COMPANY — Chapter 9: HOW STRANGE THINGS BEFELL IN MINSTEAD WOOD" data-chapter="HOW STRANGE THINGS BEFELL IN M" data-kind="chapter" data-tags="motif/journey,setting/castle,setting/france"></span>
+<span class="atom-split" data-atom="chapter_09_how_strange_things_befell_in_m" data-title="THE WHITE COMPANY — Chapter 9: HOW STRANGE THINGS BEFELL IN MINSTEAD WOOD" data-chapter="HOW STRANGE THINGS BEFELL IN M" data-kind="chapter" data-tags="motif/journey,setting/castle,setting/france,form/historical_novel,setting/scotland"></span>
 
 
 CHAPTER IX. HOW STRANGE THINGS BEFELL IN MINSTEAD WOOD.
@@ -1507,7 +1507,7 @@ Mentre attraversavano il cancello del castello, John tirò la manica di Aylward 
 
 
 
-<span class="atom-split" data-atom="chapter_11_how_a_young_shepherd_had_a_per" data-title="THE WHITE COMPANY — Chapter 11: HOW A YOUNG SHEPHERD HAD A PERILOUS FLOCK" data-chapter="HOW A YOUNG SHEPHERD HAD A PER" data-kind="chapter" data-tags="motif/journey,setting/castle,setting/france"></span>
+<span class="atom-split" data-atom="chapter_11_how_a_young_shepherd_had_a_per" data-title="THE WHITE COMPANY — Chapter 11: HOW A YOUNG SHEPHERD HAD A PERILOUS FLOCK" data-chapter="HOW A YOUNG SHEPHERD HAD A PER" data-kind="chapter" data-tags="motif/journey,setting/castle,setting/france,form/historical_novel,histref/napoleonic_wars"></span>
 
 
 CHAPTER XI. HOW A YOUNG SHEPHERD HAD A PERILOUS FLOCK.
@@ -1714,7 +1714,7 @@ E così Alleyne si trovò non solo scelto come paggio di un cavaliere, ma anche 
 
 
 
-<span class="atom-split" data-atom="chapter_12_how_alleyne_learned_more_than" data-title="THE WHITE COMPANY — Chapter 12: HOW ALLEYNE LEARNED MORE THAN HE COULD TEACH" data-chapter="HOW ALLEYNE LEARNED MORE THAN" data-kind="chapter" data-tags="setting/castle,setting/france,setting/spain"></span>
+<span class="atom-split" data-atom="chapter_12_how_alleyne_learned_more_than" data-title="THE WHITE COMPANY — Chapter 12: HOW ALLEYNE LEARNED MORE THAN HE COULD TEACH" data-chapter="HOW ALLEYNE LEARNED MORE THAN" data-kind="chapter" data-tags="setting/castle,setting/france,setting/spain,motif/storm,form/historical_novel"></span>
 
 
 CHAPTER XII. HOW ALLEYNE LEARNED MORE THAN HE COULD TEACH.
@@ -1883,7 +1883,7 @@ La Lady Mary Loring tolse la mano dal proprio guanto di pelle gialla; lui lo pre
 
 
 
-<span class="atom-split" data-atom="chapter_14_how_sir_nigel_sought_for_a_way" data-title="THE WHITE COMPANY — Chapter 14: HOW SIR NIGEL SOUGHT FOR A WAYSIDE VENTURE" data-chapter="HOW SIR NIGEL SOUGHT FOR A WAY" data-kind="chapter" data-tags="motif/journey,setting/france,setting/spain"></span>
+<span class="atom-split" data-atom="chapter_14_how_sir_nigel_sought_for_a_way" data-title="THE WHITE COMPANY — Chapter 14: HOW SIR NIGEL SOUGHT FOR A WAYSIDE VENTURE" data-chapter="HOW SIR NIGEL SOUGHT FOR A WAY" data-kind="chapter" data-tags="motif/journey,setting/france,setting/spain,motif/death,form/historical_novel,character/brigadier_gerard"></span>
 
 
 CHAPTER XIV. HOW SIR NIGEL SOUGHT FOR A WAYSIDE VENTURE.
@@ -5367,170 +5367,3 @@ L’GRANDE OMBRA.
 
 
 
-<span class="atom-split" data-atom="chapter_39" data-title="THE WHITE COMPANY — Chapter 1" data-chapter="Chapter 39" data-kind="chapter" data-tags="motif/fire,form/historical_novel"></span>
-
-
-CHAPTER I.
-THE NIGHT OF THE BEACONS.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO I.  
-LA NOTTE DEI FARI.
-
-
-
-<span class="atom-split" data-atom="chapter_40" data-title="THE WHITE COMPANY — Chapter 3" data-chapter="Chapter 40" data-kind="chapter" data-tags="motif/sea,form/historical_novel,setting/scotland"></span>
-
-
-CHAPTER II.
-COUSIN EDIE OF EYEMOUTH.
-CHAPTER III.
-THE SHADOW ON THE WATERS.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO II.  
-La cugina Edie di Eyemouth.  
-CAPITOLO III.  
-L’ombra sulle acque.
-
-
-
-<span class="atom-split" data-atom="chapter_41" data-title="THE WHITE COMPANY — Chapter 5" data-chapter="Chapter 41" data-kind="chapter" data-tags="motif/sea,form/historical_novel"></span>
-
-
-CHAPTER IV.
-THE CHOOSING OF JIM.
-CHAPTER V.
-THE MAN FROM THE SEA.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO IV.  
-LA SELEZIONE DI JIM.  
-CAPITOLO V.  
-L’UOMO DEL MARE.
-
-
-
-<span class="atom-split" data-atom="chapter_42" data-title="THE WHITE COMPANY — Chapter 6" data-chapter="Chapter 42" data-kind="chapter" data-tags="form/historical_novel,histref/napoleon"></span>
-
-
-CHAPTER VI.
-A WANDERING EAGLE.
-A SON MAJESTE,
-LE ROI DE SUEDE,
-STOCKHOLM.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO VI.  
-UN AQUILA VAGABONDA.  
-A Sua Maestà,  
-il Re di Svezia,  
-Stoccolma.
-
-
-
-<span class="atom-split" data-atom="chapter_43" data-title="THE WHITE COMPANY — Chapter 7" data-chapter="Chapter 43" data-kind="chapter" data-tags="form/historical_novel,setting/scotland"></span>
-
-
-CHAPTER VII.
-THE CORRIEMUIR PEEL TOWER.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO VII.  
-LA TORRE DI PEEL A CORRIEMUIR.
-
-
-
-<span class="atom-split" data-atom="chapter_44" data-title="THE WHITE COMPANY — Chapter 8" data-chapter="Chapter 44" data-kind="chapter" data-tags="motif/sea,motif/a_ship,form/historical_novel"></span>
-
-
-CHAPTER VIII.
-THE COMING OF THE CUTTER.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO VIII.  
-L’arrivo della nave da taglio.
-
-
-
-<span class="atom-split" data-atom="chapter_45" data-title="THE WHITE COMPANY — Chapter 10" data-chapter="Chapter 45" data-kind="chapter" data-tags="form/historical_novel,setting/scotland"></span>
-
-
-CHAPTER IX.
-THE DOINGS AT WEST INCH.
-CHAPTER X.
-THE RETURN OF THE SHADOW.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO IX.  
-Le avventure a West Inch.  
-CAPITOLO X.  
-Il ritorno dell’ombra.
-
-
-
-<span class="atom-split" data-atom="chapter_46" data-title="THE WHITE COMPANY — Chapter 11" data-chapter="Chapter 46" data-kind="chapter" data-tags="form/historical_novel,histref/napoleonic_wars"></span>
-
-
-CHAPTER XI.
-THE GATHERING OF THE NATIONS.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO XI.  
-La riunione delle nazioni.
-
-
-
-<span class="atom-split" data-atom="chapter_47" data-title="THE WHITE COMPANY — Chapter 13" data-chapter="Chapter 47" data-kind="chapter" data-tags="motif/storm,form/historical_novel"></span>
-
-
-CHAPTER XII.
-THE SHADOW ON THE LAND.
-CHAPTER XIII.
-THE END OF THE STORM.
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO XII.  
-L’OMBRA SULLA TERRA.  
-CAPITOLO XIII.  
-LA FINISCE DELLA TEMPESTA.
-
-
-
-<span class="atom-split" data-atom="chapter_48" data-title="THE WHITE COMPANY — Chapter 15" data-chapter="Chapter 48" data-kind="chapter" data-tags="motif/death,form/historical_novel,character/brigadier_gerard"></span>
-
-
-CHAPTER XIV.
-THE TALLY OF DEATH.
-CHAPTER XV.
-THE END OF IT.
-THE CRIME OF THE BRIGADIER.
-THE “SLAPPING SAL.”
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO XIV.  
-IL CONTEGGIO DEI DECESSI.  
-CAPITOLO XV.  
-LA FINISCONDA.  
-IL CRIMINE DEL BRIGADIERE.  
-“La festa delle pacche”.

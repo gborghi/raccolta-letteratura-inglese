@@ -8,40 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/utopiausurers" data-author="Chesterton" data-workhref="works/utopiausurers-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="utopiausurers" data-title="Utopia of Usurers" data-chapter="" data-kind="intro"></span>
-
-
-
-Produced by Mike Pullen
-
-UTOPIA OF USURERS AND OTHER ESSAYS
-
-By Gilbert Keith Chesterton
-
-CONTENTS
-
-A [[works/song-(poe)|Song]] of Swords
-
-Utopia of Usurers
-
-I. Art and Advertisement
-
-II. Letters and the New Laureates
-
-III. Unbusinesslike Business
-
-IV. The War on Holidays
-
-V. The Church of the Servile State
-
-VI. Science and the Eugenists
-
-VII. The Evolution of the [[motifs/prison|Prison]]
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/utopiausurers" data-author="Chesterton" data-workhref="works/utopiausurers-(chesterton)" data-aliases="{&quot;utopiausurers&quot;:&quot;story_04_the_lash_for_labour&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_04_the_lash_for_labour" data-title="UtopiaUsurers — The Lash for Labour" data-chapter="The Lash for Labour" data-kind="story" data-tags="archetype/child,archetype/shadow,motif/blood,motif/death,motif/flag,motif/road,motif/wheel,concept/history,form/history,histref/french_revolution,histref/puritanism,setting/court"></span>

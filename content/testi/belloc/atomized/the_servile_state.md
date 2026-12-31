@@ -8,47 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_servile_state" data-author="Belloc" data-workhref="works/the-servile-state-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_servile_state" data-title="The Servile State" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-Synopsis of the Servile State
-
-Introduction. The Subject of This Book
-
-Section One. Definitions
-
-Section Two. Our Civilisation Was Originally Servile
-
-Section Three. How the Servile Institution Was for a Time Dissolved
-
-Section Four. How the Distributive State Failed
-
-Section Five. The Capitalist State in Proportion as It Grows Perfect Grows Unstable
-
-Section Six. The Stable Solutions of This Instability
-
-Section Seven. [[concepts/socialism|Socialism]] Is the Easiest Apparent Solution of the Capitalist Crux
-
-Section Eight. The Reformers and Reformed Are Alike Making for the Servile State
-
-Appendix on “Buying-Out”
-
-Section Nine. The Servile State Has Begun
-
-Conclusion
-
-ENDNOTES
-
-TO
-
-E.S.P. Haynes
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_servile_state" data-author="Belloc" data-workhref="works/the-servile-state-(belloc)" data-aliases="{&quot;the_servile_state&quot;:&quot;story_01_synopsis_of_the_servile_state&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_synopsis_of_the_servile_state" data-title="The Servile State — Synopsis of the Servile State" data-chapter="Synopsis of the Servile State" data-kind="story" data-tags="concept/capitalism,concept/slavery,concept/socialism,histref/industrial_revolution,setting/england"></span>

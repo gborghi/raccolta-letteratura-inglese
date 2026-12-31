@@ -34,7 +34,7 @@ tags:
 
 ## Testo / Text
 
-- [The Man of the Crowd](/testi/poe/atomized/the_man_of_the_crowd#the_man_of_the_crowd)
+- [The Man of the Crowd](/testi/poe/atomized/the_man_of_the_crowd#part--part_01)
 
 ## Parti / Parts
 

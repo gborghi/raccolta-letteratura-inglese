@@ -39,7 +39,7 @@ tags:
 
 ## Testo / Text
 
-- [child psychology](/testi/chesterton/atomized/child_psychology#child_psychology)
+- [child psychology](/testi/chesterton/atomized/child_psychology#part--part_01)
 
 ## Parti / Parts
 

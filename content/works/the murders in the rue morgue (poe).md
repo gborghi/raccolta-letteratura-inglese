@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [The Murders in the Rue Morgue](/testi/poe/atomized/the_murders_in_the_rue_morgue#the_murders_in_the_rue_morgue)
+- [The Murders in the Rue Morgue](/testi/poe/atomized/the_murders_in_the_rue_morgue#part--part_01)
 
 ## Parti / Parts
 

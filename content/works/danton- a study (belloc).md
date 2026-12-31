@@ -39,7 +39,7 @@ tags:
 
 ## Testo / Text
 
-- [Danton: A Study](/testi/belloc/atomized/danton_a_study#danton_a_study)
+- [Danton: A Study](/testi/belloc/atomized/danton_a_study#chapter_01_robespierre--part_01)
 
 ## Connections
 

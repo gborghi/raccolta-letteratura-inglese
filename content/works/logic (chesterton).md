@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [logic](/testi/chesterton/atomized/logic#logic)
+- [logic](/testi/chesterton/atomized/logic#part--part_01)
 
 ## Parti / Parts
 

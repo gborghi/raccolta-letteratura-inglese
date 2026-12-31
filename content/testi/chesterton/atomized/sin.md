@@ -8,42 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/sin" data-author="Chesterton" data-workhref="works/sin-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="sin" data-title="The Unpardonable Sin" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# sin
-
-Il Peccato Imperdonabile  
-====================
-
-G K Chesterton  
-
-Non piango, amata, né maledico.  
-[[motifs/silence|Silenzio]] e forza, questi due almeno sono buoni.  
-Mi diede sole e [[motifs/stars|stelle]] e quanto poté,  
-ma non l'[[motifs/love|amore]] d'una donna; ché quello è suo.  
-
-Sigillò il suo cuore al saggio e all'indagatore --  
-sì, con sette sigilli, come ha sigillato la [[motifs/grave|tomba]].  
-E se lo desse a uno schiavo ubriaco,  
-il Giorno del Giudizio non la accuserà.  
-
-Solo questo: se uno, che [[motifs/well|ben]] merita,  
-toccando le tue esili giovani mani e corteggiando,  
-non si senta una cosa strisciante, un bruto,  
-sepolto e murato in un inferno dimenticato;  
-
-[[archetypes/prophet|Profeta]] e poeta pur sia sopra la zolla,  
-principe fra gli angeli nel più alto seggio,  
-Dio m'aiuti, lo colpirò sul volto,  
-dinanzi alla gloria del volto di Dio.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/sin" data-author="Chesterton" data-workhref="works/sin-(chesterton)" data-aliases="{&quot;sin&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Unpardonable Sin" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/prophet,motif/grave,motif/love,motif/silence,motif/stars,motif/well"></span>

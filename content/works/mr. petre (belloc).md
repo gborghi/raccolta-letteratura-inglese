@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [Mr. Petre](/testi/belloc/atomized/mr_petre#mr_petre)
+- [Mr. Petre](/testi/belloc/atomized/mr_petre#chapter_01--part_01)
 
 ## Connections
 

@@ -8,7 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/tremendous_trifles" data-author="Chesterton" data-workhref="works/tremendous-trifles-(chesterton)"></div>
+<div class="atom-reader" data-work="testi/chesterton/atomized/tremendous_trifles" data-author="Chesterton" data-workhref="works/tremendous-trifles-(chesterton)" data-aliases="{&quot;chapter_01&quot;:&quot;chapter_02&quot;}"></div>
 
 
 <span class="atom-split" data-atom="tremendous_trifles" data-title="Tremendous Trifles" data-chapter="" data-kind="intro"></span>
@@ -61,8 +61,7 @@ Contents
 
 
 
-<span class="atom-split" data-atom="chapter_01" data-title="Tremendous Trifles — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="motif/birds,motif/chalk,motif/ghosts,motif/lion,motif/wind,form/riddle,form/tragedy"></span>
-
+<span class="atom-split" data-atom="chapter_02" data-title="Tremendous Trifles — Chapter 1" data-chapter="Chapter 02" data-kind="chapter" data-tags="archetype/child,motif/fire,motif/garden,motif/home,motif/insects,motif/rose,motif/time,concept/history,concept/pride,concept/wonder,form/history,setting/mountains,character/satan,motif/birds,motif/chalk,motif/ghosts,motif/lion,motif/wind,form/riddle,form/tragedy"></span>
 
 Chapter
 I	Tremendous Trifles
@@ -103,54 +102,6 @@ XXXV	A Glimpse of My Country
 XXXVI	A Somewhat Improbable Story
 XXXVII	The Shop of [[motifs/ghosts|Ghosts]]
 XXXVIII The Ballade of a Strange Town XXXIX The Mystery of a Pageant
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Capitolo
-I	Bazzecole tremende
-II	Un pezzo di [[motifs/chalk|gesso]]
-III	Il segreto di un treno
-IV	La partita perfetta
-V	Lo straordinario vetturino
-VI	Un incidente
-VII	I vantaggi dell'avere una gamba sola
-VIII	La fine del mondo
-IX	In Place de la Bastille
-X	Dello star coricati a letto
-XI	I dodici uomini
-XII	Il [[motifs/wind|vento]] e gli alberi
-XIII	Il dickensiano
-XIV	Nel paese alla rovescia
-XV	Ciò che trovai in tasca
-XVI	La nonna del drago
-XVII	L'angelo rosso
-XVIII	La torre
-XIX	Come incontrai il Presidente
-XX	Il gigante
-XXI	Il grand'uomo
-XXII	Il barbiere ortodosso
-XXIII	Il teatrino dei giocattoli
-XXIV	Una [[forms/tragedy|tragedia]] da due soldi
-XXV	Una corsa in carrozza per la campagna
-XXVI	I due rumori
-XXVII	Alcuni poliziotti e una morale
-XXVIII	Il [[motifs/lion|leone]]
-XXIX	Umanità: un interludio
-XXX	Gli [[motifs/birds|uccellini]] che non vogliono cantare
-XXXI	L'[[forms/riddle|enigma]] dell'edera
-XXXII	I viaggiatori in pompa magna
-XXXIII	La stazione ferroviaria preistorica
-XXXIV	Il diabolista
-XXXV	Uno scorcio del mio paese
-XXXVI	Una storia alquanto improbabile
-XXXVII	La bottega dei [[motifs/ghosts|fantasmi]]
-XXXVIII La ballata di una strana città XXXIX Il mistero di un corteo
-
-
-
-<span class="atom-split" data-atom="chapter_02" data-title="Tremendous Trifles — Chapter 1" data-chapter="Chapter 02" data-kind="chapter" data-tags="archetype/child,motif/fire,motif/garden,motif/home,motif/insects,motif/rose,motif/time,concept/history,concept/pride,concept/wonder,form/history,setting/mountains,character/satan"></span>
-
 
 I
 
@@ -271,8 +222,47 @@ on me like flies.  There are plenty of them, I assure you.
 The world will never starve for want of wonders; but only
 for want of [[concepts/wonder|wonder]].
 
-
 <span class="qlang-split" data-lang="it"></span>
+
+Capitolo
+I	Bazzecole tremende
+II	Un pezzo di [[motifs/chalk|gesso]]
+III	Il segreto di un treno
+IV	La partita perfetta
+V	Lo straordinario vetturino
+VI	Un incidente
+VII	I vantaggi dell'avere una gamba sola
+VIII	La fine del mondo
+IX	In Place de la Bastille
+X	Dello star coricati a letto
+XI	I dodici uomini
+XII	Il [[motifs/wind|vento]] e gli alberi
+XIII	Il dickensiano
+XIV	Nel paese alla rovescia
+XV	Ciò che trovai in tasca
+XVI	La nonna del drago
+XVII	L'angelo rosso
+XVIII	La torre
+XIX	Come incontrai il Presidente
+XX	Il gigante
+XXI	Il grand'uomo
+XXII	Il barbiere ortodosso
+XXIII	Il teatrino dei giocattoli
+XXIV	Una [[forms/tragedy|tragedia]] da due soldi
+XXV	Una corsa in carrozza per la campagna
+XXVI	I due rumori
+XXVII	Alcuni poliziotti e una morale
+XXVIII	Il [[motifs/lion|leone]]
+XXIX	Umanità: un interludio
+XXX	Gli [[motifs/birds|uccellini]] che non vogliono cantare
+XXXI	L'[[forms/riddle|enigma]] dell'edera
+XXXII	I viaggiatori in pompa magna
+XXXIII	La stazione ferroviaria preistorica
+XXXIV	Il diabolista
+XXXV	Uno scorcio del mio paese
+XXXVI	Una storia alquanto improbabile
+XXXVII	La bottega dei [[motifs/ghosts|fantasmi]]
+XXXVIII La ballata di una strana città XXXIX Il mistero di un corteo
 
 I
 
@@ -287,8 +277,6 @@ Tale è la storia di Peter e Paul, che contiene tutte le più alte qualità di u
 Non ho quasi bisogno di dire che il pigmeo sono io. L'unica scusa per i frammenti che seguono è che mostrano ciò che si può ottenere con un'esistenza banale e i sacri occhiali dell'esagerazione. L'altra grande teoria letteraria, quella che in Inghilterra è grosso modo rappresentata dal signor Rudyard Kipling, è che noi moderni dobbiamo riconquistare lo slancio primordiale sparpagliandoci per tutto il mondo, abituandoci al viaggio e alla varietà geografica, essendo a [[motifs/home|casa]] ovunque, ossia non essendo a [[motifs/home|casa]] in nessun luogo. Si conceda pure che un uomo in redingote sia uno spettacolo straziante; e i due metodi alternativi rimangono comunque. La scuola del signor Kipling ci consiglia di andare in Africa centrale per trovare un uomo senza redingote. La scuola cui appartengo suggerisce che dovremmo fissare fermamente lo sguardo sull'uomo finché non vediamo l'uomo dentro la redingote. Se lo fissiamo abbastanza a lungo, potrà persino essere indotto a togliersi la giacca davanti a noi; e questo è un complimento assai più grande del togliersi il cappello. In altre parole, possiamo, fissando la nostra attenzione quasi ferocemente sui fatti che ci stanno realmente davanti, costringerli a trasformarsi in avventure; costringerli a cedere il loro significato e ad adempiere il loro misterioso scopo. Lo scopo della letteratura di Kipling è mostrare quante cose straordinarie un uomo possa vedere se è attivo e cammina a grandi passi da un continente all'altro come il gigante della mia storia. Ma l'obiettivo della mia scuola è mostrare quante cose straordinarie perfino un uomo pigro e ordinario possa vedere se riesce a spronarsi alla sola attività del vedere. A questo scopo ho preso la persona più pigra di mia conoscenza, cioè me stesso; e ho tenuto un ozioso diario di quelle strane cose in cui mi sono imbattuto per caso, camminando in un'area assai limitata a un'andatura assai indolente. Se qualcuno dice che si tratta di faccende piccolissime discusse in un linguaggio assai grande, non posso che complimentarmi garbatamente con lui per aver colto la battuta. Se qualcuno dice che sto facendo [[settings/mountains|montagne]] dai monticelli di talpa, confesso con [[concepts/pride|orgoglio]] che è così. Non riesco a immaginare forma di manifattura più riuscita e produttiva di quella di fare [[settings/mountains|montagne]] dai monticelli di talpa. Ma aggiungerei questo fatto non trascurabile, che i monticelli di talpa sono [[settings/mountains|montagne]]; basta diventare un pigmeo come Peter per scoprirlo.
 
 Ho i miei dubbi su tutto questo reale valore dell'alpinismo, del raggiungere la cima di ogni cosa e del dominare con lo sguardo ogni cosa. [[characters/satan|Satana]] fu la più celebre delle guide alpine, quando condusse Gesù sulla cima di un monte altissimo e gli mostrò tutti i regni della terra. Ma la gioia di [[characters/satan|Satana]] nello stare su una vetta non è una gioia della grandezza, bensì una gioia nel contemplare la piccolezza, nel fatto che tutti gli uomini sembrino [[motifs/insects|insetti]] ai suoi piedi. È dalla valle che le cose sembrano grandi; è dal piano che le cose sembrano alte; io sono un [[archetypes/child|figlio]] del piano e non ho bisogno di quella celebre guida alpina. Leverò i miei occhi ai monti, donde viene il mio aiuto; ma non leverò la mia carcassa ai monti, a meno che non sia assolutamente necessario. Tutto sta in un atteggiamento della mente; e in questo momento io sono in un atteggiamento comodo. Me ne starò seduto immobile e lascerò che le meraviglie e le avventure si posino su di me come mosche. Ce ne sono in abbondanza, ve l'assicuro. Il mondo non morirà mai di fame per mancanza di prodigi; ma soltanto per mancanza di [[concepts/wonder|meraviglia]].
-
-
 
 <span class="atom-split" data-atom="chapter_03" data-title="Tremendous Trifles — Chapter 2" data-chapter="Chapter 03" data-kind="chapter" data-tags="archetype/artist,motif/blood,motif/chalk,motif/city,motif/dawn,motif/fire,motif/hill,motif/leaves,motif/nature,motif/pain,motif/snow,motif/soul,motif/stars,motif/summer,motif/time,motif/water,motif/well,concept/despair,concept/endurance,concept/mercy,concept/nature,concept/revenge,form/sketch,histref/christianity,character/apollo,character/robin_hood"></span>
 

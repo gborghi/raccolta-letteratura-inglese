@@ -55,7 +55,7 @@ tags:
 
 ## Testo / Text
 
-- [God_in_the_Cave](/testi/chesterton/atomized/god_in_the_cave#god_in_the_cave)
+- [God_in_the_Cave](/testi/chesterton/atomized/god_in_the_cave#part--part_01)
 
 ## Parti / Parts
 

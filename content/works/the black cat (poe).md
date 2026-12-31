@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [The Black Cat](/testi/poe/atomized/the_black_cat#the_black_cat)
+- [The Black Cat](/testi/poe/atomized/the_black_cat#part--part_01)
 
 ## Parti / Parts
 

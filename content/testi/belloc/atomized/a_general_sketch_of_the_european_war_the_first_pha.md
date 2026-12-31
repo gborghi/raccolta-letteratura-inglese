@@ -7,25 +7,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/a_general_sketch_of_the_european_war_the_first_pha" data-author="Belloc"></div>
-
-
-<span class="atom-split" data-atom="a_general_sketch_of_the_european_war_the_first_pha" data-title="A General Sketch of the European War, the First Phase" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-INTRODUCTION.
-
-PLAN OF THIS BOOK.
-
-A GENERAL SKETCH OF THE EUROPEAN WAR.
-
-PART I. THE GENERAL CAUSES OF THE WAR.
-
-PART II. THE FORCES OPPOSED.
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/a_general_sketch_of_the_european_war_the_first_pha" data-author="Belloc" data-aliases="{&quot;a_general_sketch_of_the_european_war_the_first_pha&quot;:&quot;chapter_01_the_first_operations&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_the_first_operations" data-title="A General Sketch of the European War, the First Phase — Part 3: THE FIRST OPERATIONS" data-chapter="THE FIRST OPERATIONS" data-kind="chapter" data-tags="setting/germany"></span>

@@ -8,7 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_coming_of_the_fairies" data-author="Conan Doyle" data-workhref="works/the-coming-of-the-fairies-(conan-doyle)"></div>
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_coming_of_the_fairies" data-author="Conan Doyle" data-workhref="works/the-coming-of-the-fairies-(conan-doyle)" data-aliases="{&quot;chapter_09&quot;:&quot;chapter_01--part_01&quot;,&quot;chapter_10&quot;:&quot;chapter_03&quot;,&quot;chapter_11&quot;:&quot;chapter_04&quot;,&quot;chapter_12&quot;:&quot;chapter_06--part_01&quot;,&quot;chapter_13&quot;:&quot;chapter_07&quot;,&quot;chapter_14&quot;:&quot;chapter_08&quot;,&quot;chapter_15&quot;:&quot;chapter_08&quot;,&quot;chapter_16&quot;:&quot;chapter_08&quot;,&quot;chapter_17&quot;:&quot;chapter_08&quot;,&quot;chapter_18&quot;:&quot;chapter_08&quot;}"></div>
 
 
 <span class="atom-split" data-atom="the_coming_of_the_fairies" data-title="THE COMING OF THE FAIRIES" data-chapter="" data-kind="intro"></span>
@@ -40,7 +40,7 @@ THE THEOSOPHIC VIEW OF FAIRIES
 
 
 
-<span class="atom-split" data-atom="chapter_01--part_01" data-title="THE COMING OF THE FAIRIES — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="motif/nature,concept/nature"></span>
+<span class="atom-split" data-atom="chapter_01--part_01" data-title="THE COMING OF THE FAIRIES — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="motif/nature,concept/nature,concept/spiritualism,character/emanuel_swedenborg"></span>
 
 
 CHAPTER I
@@ -287,7 +287,7 @@ Devo confessare che, dopo mesi di riflessione, non riesco ancora a comprendere a
 
 
 
-<span class="atom-split" data-atom="chapter_03" data-title="THE COMING OF THE FAIRIES — Chapter 3" data-chapter="Chapter 03" data-kind="chapter" data-tags="motif/nature,motif/supernatural,concept/nature,concept/wonder,character/sir_arthur_conan_doyle"></span>
+<span class="atom-split" data-atom="chapter_03" data-title="THE COMING OF THE FAIRIES — Chapter 3" data-chapter="Chapter 03" data-kind="chapter" data-tags="motif/nature,motif/supernatural,concept/nature,concept/wonder,character/sir_arthur_conan_doyle,concept/spiritualism"></span>
 
 
 CHAPTER III
@@ -436,7 +436,7 @@ Va aggiunto che, durante le mostre di queste fotografie (a beneficio delle organ
 
 
 
-<span class="atom-split" data-atom="chapter_04" data-title="THE COMING OF THE FAIRIES — Chapter 4" data-chapter="Chapter 04" data-kind="chapter" data-tags="motif/nature,concept/nature"></span>
+<span class="atom-split" data-atom="chapter_04" data-title="THE COMING OF THE FAIRIES — Chapter 4" data-chapter="Chapter 04" data-kind="chapter" data-tags="motif/nature,concept/nature,concept/spiritualism"></span>
 
 
 CHAPTER IV
@@ -558,7 +558,7 @@ Una creatura simile a un elfo corre su quel ramo inclinato del salice, partendo 
 
 
 
-<span class="atom-split" data-atom="chapter_06--part_01" data-title="THE COMING OF THE FAIRIES — Chapter 6 (part 1)" data-chapter="Chapter 06" data-kind="excerpt" data-tags="motif/nature,concept/nature"></span>
+<span class="atom-split" data-atom="chapter_06--part_01" data-title="THE COMING OF THE FAIRIES — Chapter 6 (part 1)" data-chapter="Chapter 06" data-kind="excerpt" data-tags="motif/nature,concept/nature,concept/spiritualism"></span>
 
 
 CHAPTER VI
@@ -646,7 +646,7 @@ Si potrebbe ben chiedere quale sia il legame tra questa mitologia fiabesca e l�
 
 
 
-<span class="atom-split" data-atom="chapter_07" data-title="THE COMING OF THE FAIRIES — Chapter 7" data-chapter="Chapter 07" data-kind="chapter" data-tags="motif/nature,concept/nature"></span>
+<span class="atom-split" data-atom="chapter_07" data-title="THE COMING OF THE FAIRIES — Chapter 7" data-chapter="Chapter 07" data-kind="chapter" data-tags="motif/nature,concept/nature,concept/spiritualism"></span>
 
 
 CHAPTER VII
@@ -817,156 +817,3 @@ Prefazione
 
 
 
-<span class="atom-split" data-atom="chapter_09" data-title="THE COMING OF THE FAIRIES — Chapter 2" data-chapter="Chapter 09" data-kind="chapter" data-tags="concept/spiritualism,character/emanuel_swedenborg"></span>
-
-
-CHAPTER I
-THE STORY OF SWEDENBORG
-CHAPTER II
-EDWARD IRVING: THE SHAKERS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO I  
-LA STORIA DI SWEDENBORG
-
-
-
-<span class="atom-split" data-atom="chapter_10" data-title="THE COMING OF THE FAIRIES — Chapter 3" data-chapter="Chapter 10" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER III
-THE PROPHET OF THE NEW REVELATION
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO III  
-IL PROFETA DELLA NUOVA RIVELAZIONE
-
-
-
-<span class="atom-split" data-atom="chapter_11" data-title="THE COMING OF THE FAIRIES — Chapter 5" data-chapter="Chapter 11" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER IV
-THE HYDESVILLE EPISODE
-CHAPTER V
-THE CAREER OF THE FOX SISTERS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO IV  
-L’episodio di Hydeville  
-# CAPITOLO V  
-La carriera delle sorelle Fox
-
-
-
-<span class="atom-split" data-atom="chapter_12" data-title="THE COMING OF THE FAIRIES — Chapter 6" data-chapter="Chapter 12" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER VI
-FIRST DEVELOPMENTS IN AMERICA
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO VI  
-PRIME EVOLUZIONI IN AMERICA
-
-
-
-<span class="atom-split" data-atom="chapter_13" data-title="THE COMING OF THE FAIRIES — Chapter 8" data-chapter="Chapter 13" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER VII
-THE DAWN IN ENGLAND
-CHAPTER VIII
-CONTINUED PROGRESS IN ENGLAND
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO VII  
-L’ALBA IN INGHLESIA  
-# CAPITOLO VIII  
-PROGRESSO CONTINUO IN INGHLESIA
-
-
-
-<span class="atom-split" data-atom="chapter_14" data-title="THE COMING OF THE FAIRIES — Chapter 10" data-chapter="Chapter 14" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER IX
-THE CAREER OF D. D. HOME
-CHAPTER X
-THE DAVENPORT BROTHERS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO IX  
-LA CARRIERA DI D. D. HOME  
-# CAPITOLO X  
-I FRATELLI DAVENPORT
-
-
-
-<span class="atom-split" data-atom="chapter_15" data-title="THE COMING OF THE FAIRIES — Chapter 11" data-chapter="Chapter 15" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER XI
-THE RESEARCHES OF SIR WILLIAM CROOKES (1870-1874)
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Capitolo XI  
-Le ricerche di Sir William Crookes (1870-1874)
-
-
-
-<span class="atom-split" data-atom="chapter_16" data-title="THE COMING OF THE FAIRIES — Chapter 12" data-chapter="Chapter 16" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER XII
-THE EDDY BROTHERS AND THE HOLMESES
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Capitolo XII  
-I fratelli Eddy e i Holmes
-
-
-
-<span class="atom-split" data-atom="chapter_17" data-title="THE COMING OF THE FAIRIES — Chapter 13" data-chapter="Chapter 17" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER XIII
-HENRY SLADE AND DR. MONCK
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Capitolo XIII  
-Henry Slade e il dottor Monk
-
-
-
-<span class="atom-split" data-atom="chapter_18" data-title="THE COMING OF THE FAIRIES — Chapter 14" data-chapter="Chapter 18" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER XIV
-COLLECTIVE INVESTIGATIONS OF [[concepts/spiritualism|SPIRITUALISM]]
-APPENDIX
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO XIV  
-INDAGINI COLlettive sullo [[concepts/spiritualism|spiritualismo]]  
-Appendice

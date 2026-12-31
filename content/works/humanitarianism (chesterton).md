@@ -31,7 +31,7 @@ tags:
 
 ## Testo / Text
 
-- [Humanitarianism](/testi/chesterton/atomized/humanitarianism#humanitarianism)
+- [Humanitarianism](/testi/chesterton/atomized/humanitarianism#part--part_01)
 
 ## Parti / Parts
 

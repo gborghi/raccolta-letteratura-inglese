@@ -8,7 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_great_inquiry" data-author="Belloc" data-workhref="works/the-great-inquiry-(belloc)"></div>
+<div class="atom-reader" data-work="testi/belloc/atomized/the_great_inquiry" data-author="Belloc" data-workhref="works/the-great-inquiry-(belloc)" data-aliases="{&quot;story_01_ballycannon&quot;:&quot;story_05_3_henrietta_street_covent_garden_w_c&quot;,&quot;story_02_and_on_this&quot;:&quot;story_05_3_henrietta_street_covent_garden_w_c&quot;,&quot;story_03_faithfully_reported&quot;:&quot;story_05_3_henrietta_street_covent_garden_w_c&quot;,&quot;story_04_and_ornamented_with_sharp_cuts_drawn_on&quot;:&quot;story_05_3_henrietta_street_covent_garden_w_c&quot;,&quot;story_10_report_of_the_committee&quot;:&quot;story_11_the_fiscal_conditions&quot;}"></div>
 
 
 <span class="atom-split" data-atom="the_great_inquiry" data-title="The Great Inquiry" data-chapter="" data-kind="intro"></span>
@@ -35,87 +35,7 @@ Your obedient and humble Servant,
 
 
 
-<span class="atom-split" data-atom="story_01_ballycannon" data-title="The Great Inquiry — Ballycannon." data-chapter="Ballycannon" data-kind="story" data-tags="form/satire"></span>
-
-
-BALLYCANNON.
-BRITONS!
-LOOK ON THIS PICTURE
-
-“I AM LEAN AND LIVELY.”
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Ballycannon. Britanni! Guardate questa immagine.
-
-"#Sono snello e vivace."
-
-
-
-<span class="atom-split" data-atom="story_02_and_on_this" data-title="The Great Inquiry — And On This." data-chapter="And On This" data-kind="story" data-tags="form/satire,histref/marconi_scandal"></span>
-
-
-AND ON THIS.
-
-“I AM TOO FAT.”
-THE GREAT INQUIRY
-
-(ONLY AUTHORISED VERSION)
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-E su questo.
-
-“Sono troppo grasso.”  
-La grande domanda
-
-Solo versione autorizzata
-
-
-
-<span class="atom-split" data-atom="story_03_faithfully_reported" data-title="The Great Inquiry — Faithfully Reported" data-chapter="Faithfully Reported" data-kind="story" data-tags="form/satire"></span>
-
-
-FAITHFULLY REPORTED
-
-By H. B.
-
-REPORTER TO THE COMMITTEE,
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Rapportato fedelmente
-
-By H. B.
-
-Rappresentante del comitato
-
-
-
-<span class="atom-split" data-atom="story_04_and_ornamented_with_sharp_cuts_drawn_on" data-title="The Great Inquiry — And Ornamented With Sharp Cuts Drawn On The Spot" data-chapter="And Ornamented With Sharp Cuts Drawn On" data-kind="story" data-tags="form/satire"></span>
-
-
-AND ORNAMENTED WITH SHARP CUTS DRAWN ON THE SPOT
-
-By G. K. C.
-
-DUCKWORTH & CO.,
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Decorato con tagli netti eseguiti sul posto
-
-By G. K. C.
-
-Duckworth & Co.
-
-
-
-<span class="atom-split" data-atom="story_05_3_henrietta_street_covent_garden_w_c" data-title="The Great Inquiry — 3 Henrietta Street, Covent Garden, W.C." data-chapter="3 Henrietta Street Covent Garden W C" data-kind="story" data-tags="concept/economics,concept/empire_and_imperialism,concept/satire_of_society,concept/hypocrisy,concept/democracy,form/satire,form/parody,histref/arthur_balfour,histref/british_empire,setting/london,setting/england"></span>
+<span class="atom-split" data-atom="story_05_3_henrietta_street_covent_garden_w_c" data-title="The Great Inquiry — 3 Henrietta Street, Covent Garden, W.C." data-chapter="3 Henrietta Street Covent Garden W C" data-kind="story" data-tags="concept/economics,concept/empire_and_imperialism,concept/satire_of_society,concept/hypocrisy,concept/democracy,form/satire,form/parody,histref/arthur_balfour,histref/british_empire,setting/london,setting/england,histref/marconi_scandal"></span>
 
 
 3 HENRIETTA STREET, COVENT GARDEN, W.C.
@@ -1255,22 +1175,11 @@ Il Segretario Coloniale, non occorre nemmeno dirlo, non rimase ad ascoltare ques
 
 
 
-<span class="atom-split" data-atom="story_10_report_of_the_committee" data-title="The Great Inquiry — Report Of The Committee" data-chapter="Report Of The Committee" data-kind="story" data-tags="form/satire,form/parody"></span>
-
+<span class="atom-split" data-atom="story_11_the_fiscal_conditions" data-title="The Great Inquiry — The Fiscal Conditions" data-chapter="The Fiscal Conditions" data-kind="story" data-tags="concept/economics,concept/empire_and_imperialism,concept/satire_of_society,concept/hypocrisy,form/satire,form/parody,histref/british_empire,setting/england"></span>
 
 REPORT OF THE COMMITTEE
 APPOINTED TO
 SIT HARD UPON
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Rapporto del comitato incaricato di indagare a fondo
-
-
-
-<span class="atom-split" data-atom="story_11_the_fiscal_conditions" data-title="The Great Inquiry — The Fiscal Conditions" data-chapter="The Fiscal Conditions" data-kind="story" data-tags="concept/economics,concept/empire_and_imperialism,concept/satire_of_society,concept/hypocrisy,form/satire,form/parody,histref/british_empire,setting/england"></span>
-
 
 THE FISCAL CONDITIONS
 OF THE
@@ -1308,8 +1217,9 @@ The Empire cannot go on like this. It is amply proved that not only Great Britai
 
 SECTION II. There is, however, another side of the picture. Not only Great Britain and Ireland, but the Colonies also, are on the verge of bankruptcy; their population is for the most part starving; in many districts, notably in Lancashire, the Isle of Thanet, Manitoba, and the Wagga-Muri country, N.S.W., the wretched populace subsist on grass like beasts of the field, and have lost all semblance of human form. Even the wealthy classes have felt the pinch. Three furnished houses in South Audley Street are untenanted, and it has been necessary to provide out-door relief for the clergy.
 
-
 <span class="qlang-split" data-lang="it"></span>
+
+Rapporto del comitato incaricato di indagare a fondo
 
 Le condizioni fiscali della madrepatria.
 
@@ -1344,8 +1254,6 @@ SEZIONE I. Dopo aver ascoltato tutte le prove presentate loro, il vostro Comitat
 L’Impero non può continuare così. È ampiamente dimostrato che non solo la Gran Bretagna e l’Irlanda, ma anche le colonie, da molti anni stanno aumentando in ricchezza, popolazione e potere, con grave danno alle virtù cristiane della umiltà e del timore di Dio. È altresì indiscutibile che la bassa costosità di tutti i generi di merci abbia permesso alla maggior parte della popolazione di vivere in modo dissoluto, distruggendo l’onestà e il risparmio, danneggiando l’industria e addirittura minacciando quella sobrietà che fino ad ora era stata il principale tratto distintivo della nostra nazione.
 
 SEZIONE II. Tuttavia, c’è anche un altro aspetto della situazione. Non solo la Gran Bretagna e l’Irlanda, ma anche le colonie sono sull’orlo del fallimento; la loro popolazione soffre in gran parte della fame; in molte zone, soprattutto nel Lancashire, sull’Isola di Thanet, in Manitoba e nella regione di Wagga-Muri, nel Nuovo Galles del Sud, la gente miserabile si nutre solo di erba, come gli animali selvatici, e ha perso ogni traccia dell’aspetto umano. Anche le classi ricche hanno risentito delle difficoltà economiche: tre case arredate in South Audley Street sono rimaste disabitate, ed è stato necessario fornire aiuto alimentare al clero.
-
-
 
 <span class="atom-split" data-atom="story_12_made_in_poor_old_kent" data-title="The Great Inquiry — Made In Poor Old Kent." data-chapter="Made In Poor Old Kent" data-kind="story" data-tags="motif/money_and_gold,concept/economics,concept/empire_and_imperialism,concept/satire_of_society,concept/hypocrisy,form/satire,form/parody,histref/british_empire,setting/england"></span>
 

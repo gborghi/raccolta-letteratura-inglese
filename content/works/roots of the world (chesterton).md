@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [Roots_of_the_World](/testi/chesterton/atomized/roots_of_the_world#roots_of_the_world)
+- [Roots_of_the_World](/testi/chesterton/atomized/roots_of_the_world#part--part_01)
 
 ## Parti / Parts
 

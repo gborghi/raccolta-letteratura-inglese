@@ -8,44 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/alliterativism" data-author="Chesterton" data-workhref="works/alliterativism-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="alliterativism" data-title="Alliterativism (1914)" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-ALLITTERATIVISMO (1914)  
-
-(L'ULTIMA SCUOLA)  
-
-(AVIATORI FRANCESI HANNO SORVOLATO BADEN E
-BAVIERA, VIOLANDO LA NEUTRALITÀ BELGA
---Secondo fonte tedesca, sulla "Westminster Gazette")  
-
-GUARDA i francesi in volo partire  
-come le [[motifs/bees|api]] di Bonaparte,  
-sciamando in alto con velenosissima vitalità.  
-Su Baden e Baviera,  
-e Brighton e Bulgaria,  
-violando così la neutralità belga.  
-
-E il prussiano offeso può  
-non irragionevolmente dire  
-"Ma via, non può essere così piccola nazionalità  
-se Brixton e Batavia,  
-Bolivia e Belgravia,  
-traboccano di neutralità belga."  
-
-Per pura Allitterazione  
-puoi rintracciare questa curiosa nazione,  
-e rispettare questo alquanto sparso Principato;  
-quando vedi una B in Both  
-puoi giurare sulla [[historical-references/bible|Bibbia]]  
-che stai violando la neutralità belga.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/alliterativism" data-author="Chesterton" data-workhref="works/alliterativism-(chesterton)" data-aliases="{&quot;alliterativism&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="Alliterativism (1914)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/bees,histref/bible"></span>

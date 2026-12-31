@@ -84,7 +84,7 @@ tags:
 
 ## Testo / Text
 
-- [dickens Britannica](/testi/chesterton/atomized/dickens_britannica#dickens_britannica)
+- [dickens Britannica](/testi/chesterton/atomized/dickens_britannica#part--part_01)
 
 ## Parti / Parts
 

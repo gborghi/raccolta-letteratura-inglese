@@ -8,36 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/mrpond" data-author="Chesterton" data-workhref="works/mrpond-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="mrpond" data-title="The Paradoxes of Mr. Pond" data-chapter="" data-kind="intro"></span>
-
-
-
-To contact Project Gutenberg of Australia go to http://gutenberg.net.au
-
-Title:      The Paradoxes of Mr Pond (1937)
-
-Author:     G. K. Chesterton
-
-CONTENTS
-
-I.  The Three Horsemen of [[concepts/apocalypse|Apocalypse]]
-
-II.  The Crime of Captain Gahagan
-
-III.  When Doctors Agree
-
-IV.  Pond the Pantaloon
-
-V.  The Unmentionable Man
-
-VI.  Ring of Lovers
-
-VII.  The Terrible Troubadour
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/mrpond" data-author="Chesterton" data-workhref="works/mrpond-(chesterton)" data-aliases="{&quot;mrpond&quot;:&quot;story_04_a_tall_story--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_04_a_tall_story--part_01" data-title="MrPond — A Tall Story (part 1)" data-chapter="A Tall Story" data-kind="excerpt" data-tags="archetype/shadow,motif/childhood,motif/garden,motif/road,motif/rose,motif/time,motif/well,concept/apocalypse,concept/grotesque,concept/history,concept/imagination,concept/paradox,form/history,form/riddle,setting/russia,character/hubert"></span>

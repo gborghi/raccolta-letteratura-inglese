@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [On_Lying_In_Bed](/testi/chesterton/atomized/on_lying_in_bed#on_lying_in_bed)
+- [On_Lying_In_Bed](/testi/chesterton/atomized/on_lying_in_bed#part--part_01)
 
 ## Parti / Parts
 

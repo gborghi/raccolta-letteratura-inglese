@@ -8,37 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/elegy" data-author="Chesterton" data-workhref="works/elegy-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="elegy" data-title="Elegy in a Country Churchyard" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-[[forms/elegy|Elegia]] in un Cimitero di Campagna  
-
--------------------------------------------------------------  
-
-Gli uomini che lavorarono per l'Inghilterra  
-hanno le loro tombe a [[motifs/home|casa]]:  
-e [[motifs/bees|api]] e [[motifs/birds|uccelli]] d'Inghilterra  
-intorno alla [[motifs/cross|croce]] possono vagare.  
-
-Ma quelli che combatterono per l'Inghilterra,  
-seguendo una stella cadente,  
-ahimè, ahimè per l'Inghilterra  
-hanno le loro tombe lontano.  
-
-E quelli che governano l'Inghilterra,  
-riuniti in solenne conclave,  
-ahimè, ahimè per l'Inghilterra,  
-non hanno ancora tombe.  
-- G.K. Chesterton
-
--------------------------------------------------------------
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/elegy" data-author="Chesterton" data-workhref="works/elegy-(chesterton)" data-aliases="{&quot;elegy&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="Elegy in a Country Churchyard" data-chapter="part 01" data-kind="excerpt" data-tags="motif/bees,motif/birds,motif/cross,motif/home,form/elegy"></span>

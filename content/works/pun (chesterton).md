@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [pun](/testi/chesterton/atomized/pun#pun)
+- [pun](/testi/chesterton/atomized/pun#part--part_01)
 
 ## Parti / Parts
 

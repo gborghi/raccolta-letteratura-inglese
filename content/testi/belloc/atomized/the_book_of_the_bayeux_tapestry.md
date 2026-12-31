@@ -8,15 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_book_of_the_bayeux_tapestry" data-author="Belloc" data-workhref="works/the-book-of-the-bayeux-tapestry-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_book_of_the_bayeux_tapestry" data-title="The Book of the Bayeux Tapestry" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_book_of_the_bayeux_tapestry" data-author="Belloc" data-workhref="works/the-book-of-the-bayeux-tapestry-(belloc)" data-aliases="{&quot;the_book_of_the_bayeux_tapestry&quot;:&quot;story_01_introduction--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_introduction--part_01" data-title="The Book of the Bayeux Tapestry — Introduction (part 1)" data-chapter="Introduction" data-kind="excerpt" data-tags="concept/history,concept/memory,concept/tradition,form/essay,histref/crusades,histref/the_renaissance,setting/medieval_england"></span>

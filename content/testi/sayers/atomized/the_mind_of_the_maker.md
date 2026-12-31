@@ -8,19 +8,7 @@ tags:
   - author/Sayers
 ---
 
-<div class="atom-reader" data-work="testi/sayers/atomized/the_mind_of_the_maker" data-author="Sayers" data-workhref="works/the-mind-of-the-maker-(sayers)"></div>
-
-
-<span class="atom-split" data-atom="chapter_12_problem_picture--part_09(rus-)" data-title="The Mind of the Maker — Chapter 12: Problem Picture (part 9)" data-chapter="Problem Picture" data-kind="intro"></span>
-
-
-
-
-
-<span class="atom-split" data-atom="the_mind_of_the_maker" data-title="The Mind of the Maker" data-chapter="" data-kind="intro"></span>
-
-
-
+<div class="atom-reader" data-work="testi/sayers/atomized/the_mind_of_the_maker" data-author="Sayers" data-workhref="works/the-mind-of-the-maker-(sayers)" data-aliases="{&quot;chapter_12_problem_picture--part_09(rus-)&quot;:&quot;chapter_01_preface&quot;,&quot;the_mind_of_the_maker&quot;:&quot;chapter_01_preface&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_preface" data-title="The Mind of the Maker — Chapter 1: Preface" data-chapter="Preface" data-kind="chapter" data-tags="archetype/child,motif/time,motif/well,concept/faith,concept/hope,histref/christianity"></span>

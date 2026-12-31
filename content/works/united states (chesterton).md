@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [United_States](/testi/chesterton/atomized/united_states#united_states)
+- [United_States](/testi/chesterton/atomized/united_states#part--part_01)
 
 ## Parti / Parts
 

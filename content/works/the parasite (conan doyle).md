@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [THE PARASITE](/testi/conan_doyle/atomized/the_parasite#the_parasite)
+- [THE PARASITE](/testi/conan_doyle/atomized/the_parasite#part--part_01)
 
 ## Parti / Parts
 

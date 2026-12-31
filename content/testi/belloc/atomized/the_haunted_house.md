@@ -8,47 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_haunted_house" data-author="Belloc" data-workhref="works/the-haunted-house-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_haunted_house" data-title="The Haunted House" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-CHAPTER I
-
-CHAPTER II
-
-CHAPTER III
-
-CHAPTER IV
-
-CHAPTER V
-
-CHAPTER VI
-
-CHAPTER VII
-
-CHAPTER VIII
-
-CHAPTER IX
-
-CHAPTER X
-
-CHAPTER XI
-
-CHAPTER XII
-
-CHAPTER XIII
-
-CHAPTER XIV
-
-CHAPTER XV
-
-CHAPTER XVI
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_haunted_house" data-author="Belloc" data-workhref="works/the-haunted-house-(belloc)" data-aliases="{&quot;the_haunted_house&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="The Haunted House — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="motif/great_house,motif/home,concept/tradition,concept/family_and_lineage,concept/nostalgia,form/novel,setting/rural_england"></span>

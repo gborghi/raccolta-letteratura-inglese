@@ -8,46 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/the-englishman" data-author="Chesterton" data-workhref="works/the-englishman-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="the-englishman" data-title="the-englishman" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-L'Inglese  
-
-San Giorgio era per l'Inghilterra,  
-e prima di uccidere il drago  
-bevve una pinta di birra inglese  
-da un boccale inglese.  
-Poiché, per quanto digiuni di buon grado  
-in cilicio o in cotta di maglia,  
-non è prudente dargli dolci  
-se non gli dài anche la birra.  
-
-San Giorgio era per l'Inghilterra,  
-e con gran galanteria liberò  
-la dama lasciata in pasto al drago  
-e legata a un albero;  
-ma poiché rappresentava l'Inghilterra  
-e sapeva cosa significa l'Inghilterra,  
-se non gli dài la pancetta  
-non devi dargli i fagioli.  
-
-San Giorgio è per l'Inghilterra,  
-e porterà lo scudo che portava  
-quando usciremo in armatura  
-con la [[motifs/cross|croce]] di battaglia davanti.  
-Ma per quanto sia lieta compagnia  
-e ben contento di cenare,  
-non è prudente dargli le noci  
-se non gli dài il vino.  
-
--- G.K.Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/the-englishman" data-author="Chesterton" data-workhref="works/the-englishman-(chesterton)" data-aliases="{&quot;the-englishman&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="the-englishman (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/cross"></span>

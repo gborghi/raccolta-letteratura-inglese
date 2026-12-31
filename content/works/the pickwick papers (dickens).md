@@ -54,7 +54,7 @@ tags:
 ## Capitoli / Chapters
 
 - [Chapter 56: AN IMPORTANT CONFERENCE TAKES PLACE](/testi/dickens/atomized/the_pickwick_papers#chapter_01_an_important_conference_takes)
-- [Chapter 15: IN WHICH IS GIVEN A FAITHFUL PORTRAITURE OF TWO](/testi/dickens/atomized/the_pickwick_papers#chapter_13_in_which_is_given_a_faithful_p)
+- [Chapter 15: IN WHICH IS GIVEN A FAITHFUL PORTRAITURE OF TWO](/testi/dickens/atomized/the_pickwick_papers#chapter_14--part_01)
 
 ## Connections
 

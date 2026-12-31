@@ -35,7 +35,7 @@ Questo semestre, nella nostra scuola ci sono davvero alcune giovani donne molto 
 
 
 
-<span class="atom-split" data-atom="_a_p_strong" data-title="To Mrs. A. P. Strong" data-chapter="" data-kind="intro" data-tags="topos/tempus_fugit,motif/flowers,motif/music_and_song,motif/letters_writing,motif/time,concept/friendship,concept/transience,concept/fear,concept/memory,form/letter,histref/the_bible,setting/new_england,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
+<span class="atom-split" data-atom="_a_p_strong_copy_1" data-title="To Mrs. A. P. Strong" data-chapter="" data-kind="intro" data-tags="topos/tempus_fugit,motif/flowers,motif/music_and_song,motif/letters_writing,motif/time,concept/friendship,concept/transience,concept/fear,concept/memory,form/letter,histref/the_bible,setting/new_england,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
 
 
 Written in 1845; postmarked AMHERST, August 4 Sabbath Eve
@@ -54,7 +54,7 @@ Ho riletto la mia [[forms/letter|lettera]] e ho scoperto di non aver scritto nul
 
 
 
-<span class="atom-split" data-atom="_a_p_strong" data-title="To Mrs. A. P. Strong" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/music_and_song,motif/letters_writing,concept/friendship,concept/faith,concept/memory,form/letter,histref/christianity,setting/new_england,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
+<span class="atom-split" data-atom="_a_p_strong_copy_2" data-title="To Mrs. A. P. Strong" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/music_and_song,motif/letters_writing,concept/friendship,concept/faith,concept/memory,form/letter,histref/christianity,setting/new_england,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
 
 
 I send you a memento in the form of a pressed flower, which you must keep.
@@ -123,7 +123,7 @@ Lo spirito sarcastico, delicato e pieno di luce di questa nota può essere appre
 
 
 
-<span class="atom-split" data-atom="william_austin_dickinson_sunday_evening" data-title="To Mr. William Austin Dickinson, Sunday Evening" data-chapter="" data-kind="intro" data-tags="motif/home,motif/storm,motif/music_and_song,motif/wind,concept/loneliness,concept/melancholy,concept/grief_and_loss,concept/disillusionment,form/letter,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
+<span class="atom-split" data-atom="william_austin_dickinson_sunday_evening_copy_1" data-title="To Mr. William Austin Dickinson, Sunday Evening" data-chapter="" data-kind="intro" data-tags="motif/home,motif/storm,motif/music_and_song,motif/wind,concept/loneliness,concept/melancholy,concept/grief_and_loss,concept/disillusionment,form/letter,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
 
 
 It might not come amiss; dear Austin, to have a tiding or two concerning our state and feelings, particularly when we remember that “Jamie has gone awa'.”
@@ -179,7 +179,7 @@ Avevamo del nuovo pane marrone per il tè; quando arrivò fumante e ci sedemmo i
 
 
 
-<span class="atom-split" data-atom="william_austin_dickinson_sunday_afternoon" data-title="To Mr. William Austin Dickinson, Sunday Afternoon" data-chapter="" data-kind="intro" data-tags="motif/home,motif/snow,motif/dreams,concept/desire_and_longing,concept/loneliness,concept/hope,form/letter,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
+<span class="atom-split" data-atom="william_austin_dickinson_sunday_afternoon_copy_1" data-title="To Mr. William Austin Dickinson, Sunday Afternoon" data-chapter="" data-kind="intro" data-tags="motif/home,motif/snow,motif/dreams,concept/desire_and_longing,concept/loneliness,concept/hope,form/letter,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
 
 
 DEAR AUSTIN,—We have just got [[motifs/home|home]] from meeting —it is very windy and cold—the hills from our kitchen [[motifs/window|window]] are just crusted with [[motifs/snow|snow]], which with their blue mantillas makes them seem so beautiful. You sat just here last [[characters/sunday|Sunday]], where I am sitting now; and our voices were nimbler than our pens can be, if they try never so hardly. I should be quite sad to-day, thinking about last [[characters/sunday|Sunday]], didn't another Sabbath smile at me so pleasantly, promising me on its word to present you here again when “six days' work is done.”
@@ -324,7 +324,7 @@ Un singhiozzo in gola, un battito accelerato del cuore, “Il mio compito è can
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/childhood,motif/music_and_song,motif/letters_writing,concept/friendship,concept/the_power_of_language,concept/memory,form/lyric,form/letter,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_1" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/childhood,motif/music_and_song,motif/letters_writing,concept/friendship,concept/the_power_of_language,concept/memory,form/lyric,form/letter,cluster/birds,cluster/music_and_song,cluster/nightingale"></span>
 
 
 One of the very few of Emily Dickinson's verses named by herself was sent Mrs. Bowles soon after the preceding [[forms/letter|letter]].

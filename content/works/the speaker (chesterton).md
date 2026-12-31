@@ -51,7 +51,7 @@ tags:
 
 ## Testo / Text
 
-- [The Speaker](/testi/chesterton/atomized/the_speaker#the_speaker)
+- [The Speaker](/testi/chesterton/atomized/the_speaker#part--part_01)
 
 ## Parti / Parts
 

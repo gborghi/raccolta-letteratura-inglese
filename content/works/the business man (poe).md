@@ -28,7 +28,7 @@ tags:
 
 ## Testo / Text
 
-- [The Business Man](/testi/poe/atomized/the_business_man#the_business_man)
+- [The Business Man](/testi/poe/atomized/the_business_man#part--part_01)
 
 ## Parti / Parts
 

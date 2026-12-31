@@ -8,23 +8,16 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/ortho14" data-author="Chesterton" data-workhref="works/ortho14-(chesterton)"></div>
+<div class="atom-reader" data-work="testi/chesterton/atomized/ortho14" data-author="Chesterton" data-workhref="works/ortho14-(chesterton)" data-aliases="{&quot;ortho14&quot;:&quot;story_02_preface&quot;}"></div>
 
 
-<span class="atom-split" data-atom="ortho14" data-title="Orthodoxy" data-chapter="" data-kind="intro"></span>
-
+<span class="atom-split" data-atom="story_02_preface" data-title="Orthodoxy — Preface" data-chapter="Preface" data-kind="story" data-tags="motif/flag,concept/faith,concept/suicide,form/riddle,histref/christianity"></span>
 
 ORTHODOXY
 
 BY
 
 GILBERT K. CHESTERTON
-
-
-
-
-<span class="atom-split" data-atom="story_02_preface" data-title="Orthodoxy — Preface" data-chapter="Preface" data-kind="story" data-tags="motif/flag,concept/faith,concept/suicide,form/riddle,histref/christianity"></span>
-
 
 PREFACE
 
@@ -70,7 +63,6 @@ VIII. The [[works/romance-(poe)|Romance]] of Orthodoxy
 
 IX.   Authority and the Adventurer
 
-
 <span class="qlang-split" data-lang="it"></span>
 
 PREFAZIONE
@@ -98,8 +90,6 @@ VII.  L'eterna rivoluzione
 VIII. Il romanzo dell'ortodossia
 
 IX.   L'autorità e l'avventuriero
-
-
 
 <span class="atom-split" data-atom="story_03_orthodoxy" data-title="Orthodoxy — Orthodoxy" data-chapter="Orthodoxy" data-kind="story" data-tags="topos/double,archetype/fool,archetype/hero,archetype/rebel,motif/flag,motif/flowers,motif/home,motif/nature,motif/tears,motif/time,motif/well,concept/faith,concept/honour,concept/nature,concept/paradox,concept/self,concept/truth,concept/wonder"></span>
 

@@ -34,7 +34,7 @@ tags:
 
 ## Testo / Text
 
-- [Metzengerstein](/testi/poe/atomized/metzengerstein#metzengerstein)
+- [Metzengerstein](/testi/poe/atomized/metzengerstein#part--part_01)
 
 ## Parti / Parts
 

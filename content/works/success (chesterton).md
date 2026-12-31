@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [success](/testi/chesterton/atomized/success#success)
+- [success](/testi/chesterton/atomized/success#part--part_01)
 
 ## Parti / Parts
 

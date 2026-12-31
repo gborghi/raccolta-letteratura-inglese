@@ -27,7 +27,7 @@ tags:
 
 ## Testo / Text
 
-- [The Balloon-Hoax](/testi/poe/atomized/the_balloon_hoax#the_balloon_hoax)
+- [The Balloon-Hoax](/testi/poe/atomized/the_balloon_hoax#part--part_01)
 
 ## Parti / Parts
 

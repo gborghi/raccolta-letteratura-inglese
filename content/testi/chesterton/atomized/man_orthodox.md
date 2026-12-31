@@ -8,11 +8,10 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/man_orthodox" data-author="Chesterton" data-workhref="works/man-orthodox-(chesterton)"></div>
+<div class="atom-reader" data-work="testi/chesterton/atomized/man_orthodox" data-author="Chesterton" data-workhref="works/man-orthodox-(chesterton)" data-aliases="{&quot;man_orthodox&quot;:&quot;story_32_the_divine_comedy&quot;}"></div>
 
 
-<span class="atom-split" data-atom="man_orthodox" data-title="The Man Who Was Orthodox" data-chapter="" data-kind="intro"></span>
-
+<span class="atom-split" data-atom="story_32_the_divine_comedy" data-title="Man Orthodox — The Divine Comedy" data-chapter="The Divine Comedy" data-kind="story" data-tags="concept/being_and_existence,form/aphorism"></span>
 
 Selections from G.K.Chesterton
 
@@ -204,12 +203,6 @@ THE SPRING IN THE SOUL
 
 THE PERSON OF JESUS CHRIST
 
-
-
-
-<span class="atom-split" data-atom="story_32_the_divine_comedy" data-title="Man Orthodox — The Divine Comedy" data-chapter="The Divine Comedy" data-kind="story" data-tags="concept/being_and_existence,form/aphorism"></span>
-
-
 THE DIVINE COMEDY
 THE DRAGON
 THE DEBATER
@@ -218,7 +211,6 @@ I have always engaged, and always shall engage, in any sort
 of discussion on the first principles of human existence.
 
 Daily News, July 7th, 1906
-
 
 <span class="qlang-split" data-lang="it"></span>
 
@@ -230,8 +222,6 @@ Mi sono sempre impegnato, e sempre mi impegnerò, in ogni sorta
 di discussione sui primi princìpi dell'esistenza umana.
 
 Daily News, 7 luglio 1906
-
-
 
 <span class="atom-split" data-atom="story_33_humour_and_gravity" data-title="Man Orthodox — Humour And Gravity" data-chapter="Humour And Gravity" data-kind="story" data-tags="archetype/hero,archetype/prophet,motif/fire,motif/night,motif/time,concept/truth"></span>
 

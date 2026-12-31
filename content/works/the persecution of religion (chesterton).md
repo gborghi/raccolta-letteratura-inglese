@@ -38,7 +38,7 @@ tags:
 
 ## Testo / Text
 
-- [The_Persecution_of_Religion](/testi/chesterton/atomized/the_persecution_of_religion#the_persecution_of_religion)
+- [The_Persecution_of_Religion](/testi/chesterton/atomized/the_persecution_of_religion#part--part_01)
 
 ## Parti / Parts
 

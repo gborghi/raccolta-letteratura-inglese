@@ -16,7 +16,7 @@ To Mrs. A. P. Strong · To Mrs. A. P. Strong, MT. HOLYOKE SEMINARY, Nov. 6, 1847
 
 
 
-<span class="atom-split" data-atom="_a_p_strong" data-title="To Mrs. A. P. Strong" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/flowers,motif/marriage,concept/friendship,concept/marriage_and_fidelity,concept/beauty,concept/memory,form/letter,setting/new_england,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_a_p_strong_copy_1" data-title="To Mrs. A. P. Strong" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/flowers,motif/marriage,concept/friendship,concept/marriage_and_fidelity,concept/beauty,concept/memory,form/letter,setting/new_england,cluster/friendship,cluster/tears"></span>
 
 
 March 15, 1847 Sabbath Eve
@@ -233,7 +233,7 @@ A-N vive qui da sabato, e ora ci sono altre due persone nuove: un uomo e sua mog
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/wine_and_drink,motif/birds,motif/money_gold,concept/friendship,concept/faith,concept/value_and_scarcity,concept/resurrection,form/letter,histref/the_bible,character/abraham,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_1" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/wine_and_drink,motif/birds,motif/money_gold,concept/friendship,concept/faith,concept/value_and_scarcity,concept/resurrection,form/letter,histref/the_bible,character/abraham,cluster/friendship,cluster/tears"></span>
 
 
 DEAR MR. BOWLES,—I got the little pamphlet. I think you sent it to me, though unfamiliar with your hand—I may mistake.
@@ -326,7 +326,7 @@ Credimi, caro amico: è proprio per la mancanza di qualcosa che si possiedono in
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="topos/inexpressibility,motif/rose,motif/dew,motif/tears,motif/flowers,concept/friendship,concept/the_power_of_language,concept/inexpressibility,form/lyric,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_2" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="topos/inexpressibility,motif/rose,motif/dew,motif/tears,motif/flowers,concept/friendship,concept/the_power_of_language,concept/inexpressibility,form/lyric,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 If she had been the mistletoe, And I had been the [[motifs/rose|rose]], How gay upon your table My velvet life to close! Since I am of the Druid, And she is of the [[motifs/dew|dew]], I'll deck [[concepts/tradition|tradition]]'s buttonhole, And send the [[motifs/rose|rose]] to you.
@@ -354,7 +354,7 @@ Il discorso è una beffa del Parlamento; le [[motifs/tears|lacrime]] sono un tru
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/the_book,concept/friendship,concept/communication_and_isolation,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_3" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/the_book,concept/friendship,concept/communication_and_isolation,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 Besides the verses given here, many others were sent to Mr. and Mrs. Bowles, as to the Hollands, which, having already been published in one or the other volume of the Poems, will not be reprinted.
@@ -547,7 +547,7 @@ Ho visto tua moglie, la signora H. Sembra un po’ acida, ma Vinnie dice che le 
 
 
 
-<span class="atom-split" data-atom="_misses" data-title="To the Misses" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,concept/the_power_of_language,concept/friendship,concept/immortality,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_misses_copy_1" data-title="To the Misses" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,concept/the_power_of_language,concept/friendship,concept/immortality,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 . . . Thank you for the passage. How long to live the [[concepts/truth|truth]] is! A word is dead when it is said, some say. I say it just begins to live that day.
@@ -559,7 +559,7 @@ Ho visto tua moglie, la signora H. Sembra un po’ acida, ma Vinnie dice che le 
 
 
 
-<span class="atom-split" data-atom="_misses" data-title="To the Misses" data-chapter="" data-kind="intro" data-tags="motif/home,motif/clothing,motif/the_supernatural,concept/friendship,form/letter,histref/the_bible,character/satan,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_misses_copy_2" data-title="To the Misses" data-chapter="" data-kind="intro" data-tags="motif/home,motif/clothing,motif/the_supernatural,concept/friendship,form/letter,histref/the_bible,character/satan,cluster/friendship,cluster/tears"></span>
 
 
 . . . J——is coming to put away her black hair on the children's pillow. I hoped she'd come while you were here, to help me with the starch, but [[characters/satan|Satan]]'s ways are not as our ways. I'm straightening all the property, and making things erect and smart, and to-morrow, at twilight, her little heel boots will thump into Amherst. It being [[motifs/summer|summer]] season she will omit the sleigh-bell gown, and that's a palliative. Vinnie is all disgust, and I shall have to smirk for two to make the manners even.
@@ -643,7 +643,7 @@ Un sincero [[motifs/love|amore]] per F. Questo è solo un [[forms/fragment|framm
 
 
 
-<span class="atom-split" data-atom="thomas_wentworth_higginson" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="motif/the_battlefield_image,motif/drums_and_bugles,concept/war_and_its_cost,concept/comradeship,form/letter,histref/american_civil_war,setting/the_military_camp,setting/the_american_south,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="thomas_wentworth_higginson_copy_1" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="motif/the_battlefield_image,motif/drums_and_bugles,concept/war_and_its_cost,concept/comradeship,form/letter,histref/american_civil_war,setting/the_military_camp,setting/the_american_south,cluster/friendship,cluster/tears"></span>
 
 
 After entering the volunteer army of the Civil War, Colonel Higginson received the following [[forms/letter|letter]] while in camp in South Carolina, early in 1863:—
@@ -691,7 +691,7 @@ Di alcune delle nostre azioni più grandi, non sappiamo nulla. Non eri a conosce
 
 
 
-<span class="atom-split" data-atom="thomas_wentworth_higginson_august_1870" data-title="To Mr. Thomas Wentworth Higginson, August, 1870" data-chapter="" data-kind="intro" data-tags="motif/home,concept/friendship,concept/paradox,concept/wonder,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="thomas_wentworth_higginson_august_1870_copy_1" data-title="To Mr. Thomas Wentworth Higginson, August, 1870" data-chapter="" data-kind="intro" data-tags="motif/home,concept/friendship,concept/paradox,concept/wonder,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 DEAR FRlEND,—I will be at [[motifs/home|home]] and glad.
@@ -771,7 +771,7 @@ Non cercare di essere salvato; lascia che la redenzione ti trovi, perché sicura
 
 
 
-<span class="atom-split" data-atom="thomas_wentworth_higginson_1880" data-title="To Mr. Thomas Wentworth Higginson, 1880" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/music_and_song,concept/friendship,concept/charity,form/hymn,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="thomas_wentworth_higginson_1880_copy_1" data-title="To Mr. Thomas Wentworth Higginson, 1880" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/music_and_song,concept/friendship,concept/charity,form/hymn,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 DEAR FRIEND,—You were once so kind as to say. you would advise me. Could I ask it now?
@@ -827,7 +827,7 @@ Il signor Cowan si laureò al Amherst College nel 1866; “Peter” era il nome 
 
 
 
-<span class="atom-split" data-atom="s_maria_whitney" data-title="To Miss Maria Whitney" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/memory,concept/friendship,concept/memory,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="s_maria_whitney_copy_1" data-title="To Miss Maria Whitney" data-chapter="" data-kind="intro" data-tags="motif/letters_writing,motif/memory,concept/friendship,concept/memory,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 The handwriting of this first little stanza sent to Miss Whitney is that of the early middle period, and is too definite to be safely dated; but before the next [[forms/letter|letter]], a long interval seems to have elapsed.
@@ -875,7 +875,7 @@ Una tua parola sarebbe sacra per me.
 
 
 
-<span class="atom-split" data-atom="s_maria_whitney_probably_1884" data-title="To Miss Maria Whitney, Probably 1884" data-chapter="" data-kind="intro" data-tags="topos/temptation,motif/bees,motif/food_feasting,motif/spring,concept/temptation,concept/wonder_and_gratitude,concept/friendship,form/letter,histref/the_bible,character/caliban,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="s_maria_whitney_probably_1884_copy_1" data-title="To Miss Maria Whitney, Probably 1884" data-chapter="" data-kind="intro" data-tags="topos/temptation,motif/bees,motif/food_feasting,motif/spring,concept/temptation,concept/wonder_and_gratitude,concept/friendship,form/letter,histref/the_bible,character/caliban,cluster/friendship,cluster/tears"></span>
 
 
 DEAR FRIEND,—The little package of Ceylon arrived in fragrant safety, and [[characters/caliban|Caliban]]'s “clust'ring filberds” were not so luscious nor so brown.
@@ -1227,7 +1227,7 @@ Per favore, accettate la sua felicità, e anche la nostra per averla contribuita
 
 
 
-<span class="atom-split" data-atom="_fs_cooper" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/seasons,motif/spring,concept/transience,concept/friendship,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_fs_cooper_copy_1" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/seasons,motif/spring,concept/transience,concept/friendship,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 Trusting an April flower may not curtail your February, that month of fleetest sweetness.
@@ -1239,7 +1239,7 @@ Fidarsi di un fiore d’aprile potrebbe non limitare la dolcezza di febbraio, qu
 
 
 
-<span class="atom-split" data-atom="_fs_cooper" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/decay,concept/transience,concept/friendship,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_fs_cooper_copy_2" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/decay,concept/transience,concept/friendship,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 DEAR FRIEND,—Maggie was taking you a flower as you were going out.
@@ -1255,7 +1255,7 @@ Per favore accettate questo disegno e piangete per quel fiore che ieri sera è a
 
 
 
-<span class="atom-split" data-atom="_fs_cooper" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="concept/friendship,concept/wonder_and_gratitude,concept/memory,concept/joy,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_fs_cooper_copy_3" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="concept/friendship,concept/wonder_and_gratitude,concept/memory,concept/joy,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 DEAR FRIEND,—I shall deem the little tumblers forever consecrated by the “unseemliness.”
@@ -1267,7 +1267,7 @@ Caro amico, considererò quei piccoli vasi rovesciabili per sempre “sacri” a
 
 
 
-<span class="atom-split" data-atom="_fs_cooper" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/winter,motif/garden,concept/friendship,concept/wonder_and_gratitude,form/letter,histref/the_bible,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_fs_cooper_copy_4" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/winter,motif/garden,concept/friendship,concept/wonder_and_gratitude,form/letter,histref/the_bible,cluster/friendship,cluster/tears"></span>
 
 
 Please accept the progeny of the pinks you so kindly brought mother in [[motifs/winter|winter]], with the [[concepts/hope|hope]] that “wisdom is justified of her children.”
@@ -1279,7 +1279,7 @@ Per favore, accettate i discendenti di quelle rose rosa che con tanta gentilezza
 
 
 
-<span class="atom-split" data-atom="_fs_cooper" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="topos/inexpressibility,motif/stars,concept/inexpressibility,concept/wonder_and_gratitude,concept/friendship,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_fs_cooper_copy_5" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="topos/inexpressibility,motif/stars,concept/inexpressibility,concept/wonder_and_gratitude,concept/friendship,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 DEAR FRIEND,—Nothing inclusive of a human heart could be “trivial.” That appalling boon makes all things paltry but itself.
@@ -1299,7 +1299,7 @@ Vai, percorri la tua grande strada! Le [[motifs/stars|stelle]] che incontri sono
 
 
 
-<span class="atom-split" data-atom="_fs_cooper" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="concept/beauty,concept/wonder,concept/the_sublime,concept/friendship,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_fs_cooper_copy_6" data-title="To Mrs. F.S. Cooper" data-chapter="" data-kind="intro" data-tags="concept/beauty,concept/wonder,concept/the_sublime,concept/friendship,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 DEAR FRIEND,—In a world too full of [[concepts/beauty|beauty]] for peace, I have met nothing more beautiful.
@@ -1335,7 +1335,7 @@ Con la dolce [[motifs/christmas|Natale]] per i “piccoli fratelli e sorelle del
 
 
 
-<span class="atom-split" data-atom="_henry_hills" data-title="To Mrs. Henry Hills" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/memory,concept/friendship,concept/wonder_and_gratitude,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_henry_hills_copy_1" data-title="To Mrs. Henry Hills" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/memory,concept/friendship,concept/wonder_and_gratitude,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 Without the [[concepts/hope|hope]] of requiting the Sabbath morning blossoms, still sweetly remembered, please allow me to try.
@@ -1347,7 +1347,7 @@ Senza la [[concepts/hope|speranza]] di poter ricambiare quei fiori del mattino d
 
 
 
-<span class="atom-split" data-atom="_henry_hills" data-title="To Mrs. Henry Hills" data-chapter="" data-kind="intro" data-tags="motif/food_feasting,concept/friendship,concept/wonder_and_gratitude,concept/charity,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_henry_hills_copy_2" data-title="To Mrs. Henry Hills" data-chapter="" data-kind="intro" data-tags="motif/food_feasting,concept/friendship,concept/wonder_and_gratitude,concept/charity,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 With untold thanks, and the little dish, founded while she was here, too late to overtake her, too small for her to sip, but her large heart will excuse.
@@ -1423,7 +1423,7 @@ Cosa dovrei mandare alla mia stancata Maggie? Cuscini o freschi ruscelli?
 
 
 
-<span class="atom-split" data-atom="_rev_f_f_emerson" data-title="To the Rev. F. F. Emerson" data-chapter="" data-kind="intro" data-tags="motif/memory,concept/friendship,concept/charity,concept/wonder_and_gratitude,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="_rev_f_f_emerson_copy_1" data-title="To the Rev. F. F. Emerson" data-chapter="" data-kind="intro" data-tags="motif/memory,concept/friendship,concept/charity,concept/wonder_and_gratitude,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 Mother was much touched by dear Mrs. Emerson's thoughtfulness, and thanks her exceedingly sweetly. She also asks a remembrance to Mr. Emerson, whom she trusts is [[motifs/well|well]].
@@ -1447,7 +1447,7 @@ Caro amico, — Questo piccolo libro verrà custodito con grande affetto. Tutto 
 
 
 
-<span class="atom-split" data-atom="and_mrs_george_montague" data-title="To Mr. and Mrs. George Montague" data-chapter="" data-kind="intro" data-tags="motif/food_feasting,motif/flowers,concept/friendship,concept/wonder_and_gratitude,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="and_mrs_george_montague_copy_1" data-title="To Mr. and Mrs. George Montague" data-chapter="" data-kind="intro" data-tags="motif/food_feasting,motif/flowers,concept/friendship,concept/wonder_and_gratitude,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 Delicate as bread of [[motifs/flowers|flowers]]. How sweetly we thank you!
@@ -1591,7 +1591,7 @@ Ricorderò a lungo la loro dolce intercessione presso Babbo Natale a mio favore.
 
 
 
-<span class="atom-split" data-atom="and_mrs_field_1885" data-title="To Dr. and Mrs. Field, 1885" data-chapter="" data-kind="intro" data-tags="motif/flowers,concept/friendship,concept/transience,concept/wonder_and_gratitude,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="and_mrs_field_1885_copy_1" data-title="To Dr. and Mrs. Field, 1885" data-chapter="" data-kind="intro" data-tags="motif/flowers,concept/friendship,concept/transience,concept/wonder_and_gratitude,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 I was much chagrined by the delayed flower—please accept its apology.
@@ -1676,7 +1676,7 @@ Lasciate che ringrazi i piccoli cugini tra i fiori, che, senza labbra, possiedon
 
 
 
-<span class="atom-split" data-atom="s_eugenia_hall" data-title="To Miss Eugenia Hall" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/flowers,motif/birds,concept/friendship,concept/wonder_and_gratitude,concept/childhood_and_growth,form/letter,cluster/friendship,cluster/tears"></span>
+<span class="atom-split" data-atom="s_eugenia_hall_copy_1" data-title="To Miss Eugenia Hall" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/flowers,motif/birds,concept/friendship,concept/wonder_and_gratitude,concept/childhood_and_growth,form/letter,cluster/friendship,cluster/tears"></span>
 
 
 DEAR “GENIE,”—The lovely flower you sent me is like a little vase of spice, and fills the hall with cinnamon.

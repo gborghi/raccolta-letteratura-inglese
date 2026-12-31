@@ -8,40 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/little_door" data-author="Chesterton" data-workhref="works/little-door-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="little_door" data-title="Little_Door" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# La piccola porta
-
-Ecco la piccola porta  
-
-Ecco la piccola porta, solleva il chiavistello, oh solleva!  
-Non dobbiamo più errare, ma entrare col nostro dono;  
-il nostro dono d'oro finissimo,  
-oro che mai fu comprato né venduto;  
-mirra da spargere intorno al suo giaciglio;  
-incenso a nuvole intorno al suo capo;  
-tutto per il [[archetypes/child|Bambino]] che non si desta nel suo [[motifs/sleep|sonno]],  
-ma un sacro sopore lo tiene con l'asino e la pecora.  
-
-Chinàti intorno al suo giaciglio, ché per ciascuno ha un dono;  
-guarda come i suoi occhi si destano, levate le mani, oh levate!  
-Per l'oro, egli dona una spada affilata  
-(difendi con essa il tuo piccolo Signore!),  
-per l'incenso, il fumo rosso della battaglia.  
-Mirra per gli onorati, felici morti;  
-doni per i suoi figli, terribili e dolci,  
-toccati da mani così minute e  
-oh da così minuti piedi.  
-
-Frances Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/little_door" data-author="Chesterton" data-workhref="works/little-door-(chesterton)" data-aliases="{&quot;little_door&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="Little_Door (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/child,motif/sleep"></span>

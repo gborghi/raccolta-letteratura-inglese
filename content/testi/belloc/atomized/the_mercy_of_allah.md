@@ -8,53 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_mercy_of_allah" data-author="Belloc" data-workhref="works/the-mercy-of-allah-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_mercy_of_allah" data-title="The Mercy of Allah" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-CHAPTER I. ENTITLED AL-RAFSAT, OR THE KICK
-
-CHAPTER II. ENTITLED AL-DURAR, OR THE PEARLS
-
-CHAPTER III. ENTITLED AL-TAWAJIN, OR THE PIPKINS
-
-CHAPTER IV. ENTITLED AL-KANTARA, OR THE BRIDGE
-
-CHAPTER V. ENTITLED MILH, OR SALT
-
-CHAPTER VI. ENTITLED AL-WUKALÁ, OR THE LAWYERS
-
-CHAPTER VII. ENTITLED AL-GHANAMAT, OR THE SHEEP
-
-CHAPTER VIII. ENTITLED AL-BUSTÁN, OR THE ORCHARD
-
-CHAPTER IX. ENTITLED AL-JAMAL WA’L-NAKHL, OR CAMELS AND DATES
-
-CHAPTER X. ENTITLED AL-HISĀN, OR THE HORSE
-
-CHAPTER XI. ENTITLED AL-WALI, OR THE HOLY ONE
-
-CHAPTER XII. ENTITLED AL-MAHALLAT AL-JADIDA, OR THE NEW QUARTER OF THE CITY
-
-CHAPTER XIII. ENTITLED AL-FULÚS AL-MASNÚ MIN AL-QIRTÁS, OR THE MONEY MADE OF PAPER
-
-CHAPTER XIV. ENTITLED ITMI’NÁN AL-NAFS, OR THE PEACE OF THE SOUL
-
-TO
-
-ORIANA HUXLEY HAYNES
-
-AL-RAFSAT
-
-That is:
-
-The Kick
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_mercy_of_allah" data-author="Belloc" data-workhref="works/the-mercy-of-allah-(belloc)" data-aliases="{&quot;the_mercy_of_allah&quot;:&quot;chapter_01_entitled_al_rafsat_or_the_kick--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_entitled_al_rafsat_or_the_kick--part_01" data-title="The Mercy of Allah — Chapter 1: ENTITLED AL-RAFSAT, OR THE KICK (part 1)" data-chapter="ENTITLED AL RAFSAT OR THE KICK" data-kind="excerpt" data-tags="setting/orient"></span>

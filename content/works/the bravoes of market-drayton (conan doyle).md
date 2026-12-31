@@ -30,7 +30,7 @@ tags:
 
 ## Testo / Text
 
-- [THE BRAVOES OF MARKET-DRAYTON](/testi/conan_doyle/atomized/the_bravoes_of_market_drayton#the_bravoes_of_market_drayton)
+- [THE BRAVOES OF MARKET-DRAYTON](/testi/conan_doyle/atomized/the_bravoes_of_market_drayton#part--part_01)
 
 ## Parti / Parts
 

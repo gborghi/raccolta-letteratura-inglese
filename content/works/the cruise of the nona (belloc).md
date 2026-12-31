@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [The Cruise of the Nona](/testi/belloc/atomized/the_cruise_of_the_nona#the_cruise_of_the_nona)
+- [The Cruise of the Nona](/testi/belloc/atomized/the_cruise_of_the_nona#part--part_01)
 
 ## Parti / Parts
 

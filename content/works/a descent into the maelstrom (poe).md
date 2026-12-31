@@ -34,7 +34,7 @@ tags:
 
 ## Testo / Text
 
-- [A Descent Into the Maelstrom](/testi/poe/atomized/a_descent_into_the_maelstrom#a_descent_into_the_maelstrom)
+- [A Descent Into the Maelstrom](/testi/poe/atomized/a_descent_into_the_maelstrom#part--part_01)
 
 ## Parti / Parts
 

@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [Doubts_About_Darwinism](/testi/chesterton/atomized/doubts_about_darwinism#doubts_about_darwinism)
+- [Doubts_About_Darwinism](/testi/chesterton/atomized/doubts_about_darwinism#part--part_01)
 
 ## Parti / Parts
 

@@ -8,40 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/ball_and_cross" data-author="Chesterton" data-workhref="works/ball-and-cross-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="ball_and_cross" data-title="ball and cross" data-chapter="" data-kind="intro"></span>
-
-
-THE BALL AND THE [[motifs/cross|CROSS]]
-
-G.K. Chesterton
-
-CONTENTS
-
-I. A Discussion Somewhat in the Air
-II. The Religion of the Stipendiary Magistrate
-III. Some Old Curiosities
-IV. A Discussion at [[motifs/dawn|Dawn]]
-V. The Peacemaker
-VI. The Other Philosopher
-VII. The Village of Grassley-in-the-Hole
-VIII. An Interlude of Argument
-IX. The Strange Lady
-X. The Swords Rejoined
-XI. A Scandal in the Village
-XII. The [[motifs/desert|Desert]] Island
-XIII. The [[motifs/garden|Garden]] of Peace
-XIV. A Museum of Souls
-XV. The Dream of MacIan
-XVI. The Dream of Turnbull
-XVII. The Idiot
-XVIII.  A [[forms/riddle|Riddle]] of Faces
-XIX. The Last Parley
-XX. Dies Irae
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/ball_and_cross" data-author="Chesterton" data-workhref="works/ball-and-cross-(chesterton)" data-aliases="{&quot;ball_and_cross&quot;:&quot;story_01_a_discussion_somewhat_in_the_air--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_a_discussion_somewhat_in_the_air--part_01" data-title="ball and cross — A Discussion Somewhat in the Air (part 1)" data-chapter="A Discussion Somewhat in the Air" data-kind="excerpt" data-tags="motif/animals,motif/cross,motif/garden,motif/machine,motif/ship,motif/stars,motif/time,motif/well,concept/fear,concept/history,concept/hope,concept/truth,form/history,setting/mountains,setting/ship,character/bottom,character/lucifer,character/michael"></span>

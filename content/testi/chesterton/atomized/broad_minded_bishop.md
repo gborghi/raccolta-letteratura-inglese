@@ -8,24 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/broad_minded_bishop" data-author="Chesterton" data-workhref="works/broad-minded-bishop-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="broad_minded_bishop" data-title="Broad_Minded_Bishop" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# «Broad_Minded_Bishop»
-
-Un Vescovo di Larghe Vedute Rimprovera il Verminoso San Francesco  
-
-Se Frate Francesco perdonò Frate Pulce,  
-pare che di tale strana [[concepts/charity|carità]] vi sia ancora bisogno,  
-visto che egli, con tutta la sua gaia benevolenza,  
-è tuttora morso da buffe creaturine.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/broad_minded_bishop" data-author="Chesterton" data-workhref="works/broad-minded-bishop-(chesterton)" data-aliases="{&quot;broad_minded_bishop&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="Broad_Minded_Bishop (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="concept/charity"></span>

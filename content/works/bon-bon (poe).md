@@ -35,7 +35,7 @@ tags:
 
 ## Testo / Text
 
-- [Bon-Bon](/testi/poe/atomized/bon_bon#bon_bon)
+- [Bon-Bon](/testi/poe/atomized/bon_bon#part--part_01)
 
 ## Parti / Parts
 

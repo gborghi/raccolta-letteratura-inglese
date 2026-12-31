@@ -23,7 +23,7 @@ tags:
 
 ## Testo / Text
 
-- [The Devil in the Belfry](/testi/poe/atomized/the_devil_in_the_belfry#the_devil_in_the_belfry)
+- [The Devil in the Belfry](/testi/poe/atomized/the_devil_in_the_belfry#part--part_01)
 
 ## Parti / Parts
 

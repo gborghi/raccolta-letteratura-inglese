@@ -60,7 +60,7 @@ Devo assolutamente averne uno dei tuoi. Per favore, dammene uno quando avrai le 
 
 
 
-<span class="atom-split" data-atom="j_g_holland_and_mrs_holland" data-title="To Dr. J. G. Holland, and Mrs. Holland" data-chapter="" data-kind="intro" data-tags="motif/home,motif/the_house,concept/nostalgia,concept/memory_and_time,concept/transience,form/letter,setting/new_england,cluster/memory_and_time,cluster/memory,cluster/nostalgia"></span>
+<span class="atom-split" data-atom="j_g_holland_and_mrs_holland_copy_1" data-title="To Dr. J. G. Holland, and Mrs. Holland" data-chapter="" data-kind="intro" data-tags="motif/home,motif/the_house,concept/nostalgia,concept/memory_and_time,concept/transience,form/letter,setting/new_england,cluster/memory_and_time,cluster/memory,cluster/nostalgia"></span>
 
 
 While the [[concepts/family|family]] lived for many years in the old mansion built by Emily Dickinson's grandfather, the Hon. Samuel Fowler Dickinson, they had moved away from it about 1840; and the following [[forms/letter|letter]] describes their return after fi f teen years to their early [[motifs/home|home]], where Emily was born, and where she died:—
@@ -136,7 +136,7 @@ Verrai ad Amherst? Le strade sono molto fredde in questo periodo, ma ti faremo s
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/snow,motif/frost,motif/winter,motif/spring,motif/the_book,motif/prayer,motif/letters_writing,concept/friendship,concept/faith,concept/immortality,concept/wonder_and_gratitude,form/letter,histref/the_bible,histref/christianity,setting/new_england,character/john_gilpin,cluster/memory_and_time,cluster/memory,cluster/nostalgia"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_1" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/snow,motif/frost,motif/winter,motif/spring,motif/the_book,motif/prayer,motif/letters_writing,concept/friendship,concept/faith,concept/immortality,concept/wonder_and_gratitude,form/letter,histref/the_bible,histref/christianity,setting/new_england,character/john_gilpin,cluster/memory_and_time,cluster/memory,cluster/nostalgia"></span>
 
 
 I should like to thank dear Mrs. Bowles for the little book, except my cheek is red with shame because I write so often. Even the “lilies of the field” have their dignities.
@@ -212,7 +212,7 @@ Porterai il mio [[motifs/love|amore]] dalla signora Bowles, di cui penso ogni gi
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/the_sea,motif/letters_writing,concept/friendship,concept/grief_and_loss,concept/communication_and_isolation,form/letter,setting/the_sea,cluster/memory_and_time,cluster/memory,cluster/nostalgia"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_2" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/the_sea,motif/letters_writing,concept/friendship,concept/grief_and_loss,concept/communication_and_isolation,form/letter,setting/the_sea,cluster/memory_and_time,cluster/memory,cluster/nostalgia"></span>
 
 
 After Mr. Bowles had sailed for [[settings/europe|Europe]], Emily sent this quaintly consoling note to Springfield.
@@ -224,7 +224,7 @@ Dopo che il signor Bowles era partito per l’[[settings/europe|Europa]], Emily 
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/time,motif/memory,concept/longing,concept/grief_and_loss,concept/friendship,form/lyric,form/letter,cluster/memory_and_time,cluster/memory,cluster/nostalgia"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_3" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/time,motif/memory,concept/longing,concept/grief_and_loss,concept/friendship,form/lyric,form/letter,cluster/memory_and_time,cluster/memory,cluster/nostalgia"></span>
 
 
 Before he comes We weigh the [[motifs/time|time]], 'Tis heavy, and 'tis light. When he departs An emptiness Is the superior freight.

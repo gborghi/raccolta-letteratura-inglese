@@ -38,7 +38,7 @@ tags:
 
 ## Testo / Text
 
-- [ephemeral](/testi/chesterton/atomized/ephemeral#ephemeral)
+- [ephemeral](/testi/chesterton/atomized/ephemeral#part--part_01)
 
 ## Parti / Parts
 

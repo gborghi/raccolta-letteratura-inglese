@@ -51,7 +51,7 @@ tags:
 
 ## Testo / Text
 
-- [Lord Arthur Savile's Crime](/testi/wilde/atomized/020_lord_arthur_saviles_crime#020_lord_arthur_saviles_crime)
+- [Lord Arthur Savile's Crime](/testi/wilde/atomized/020_lord_arthur_saviles_crime#part--part_01)
 
 ## Parti / Parts
 

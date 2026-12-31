@@ -40,7 +40,7 @@ tags:
 
 ## Testo / Text
 
-- [Jane_Austen_GE](/testi/chesterton/atomized/jane_austen_ge#jane_austen_ge)
+- [Jane_Austen_GE](/testi/chesterton/atomized/jane_austen_ge#part--part_01)
 
 ## Parti / Parts
 

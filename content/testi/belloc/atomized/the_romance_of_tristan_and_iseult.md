@@ -8,53 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_romance_of_tristan_and_iseult" data-author="Belloc" data-workhref="works/the-romance-of-tristan-and-iseult-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_romance_of_tristan_and_iseult" data-title="The Romance of Tristan and Iseult" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-PART THE FIRST
-
-THE CHILDHOOD OF TRISTAN
-
-THE MORHOLT OUT OF [[settings/ireland|IRELAND]]
-
-THE QUEST OF THE LADY WITH THE HAIR OF GOLD
-
-THE PHILTRE
-
-THE TALL PINE-TREE
-
-THE DISCOVERY
-
-THE CHANTRY LEAP
-
-PART THE SECOND
-
-THE WOOD OF MOROIS
-
-OGRIN THE HERMIT
-
-THE FORD
-
-THE ORDEAL BY IRON
-
-PART THE THIRD
-
-THE LITTLE FAIRY BELL
-
-ISEULT OF THE WHITE HANDS
-
-THE MADNESS OF TRISTAN
-
-THE DEATH OF TRISTAN
-
-Tristan and Iseult, as depicted in a 1901 painting by Herbert Draper
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_romance_of_tristan_and_iseult" data-author="Belloc" data-workhref="works/the-romance-of-tristan-and-iseult-(belloc)" data-aliases="{&quot;the_romance_of_tristan_and_iseult&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="The Romance of Tristan and Iseult — Part 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="motif/love,motif/ship,setting/castle,setting/ship"></span>

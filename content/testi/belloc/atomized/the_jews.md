@@ -8,51 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_jews" data-author="Belloc" data-workhref="works/the-jews-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_jews" data-title="The Jews" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-PREFACE
-
-CHAPTER I THE THESIS OF THIS BOOK
-
-CHAPTER II THE DENIAL OF THE PROBLEM
-
-CHAPTER III THE PRESENT PHASE OF THE PROBLEM
-
-CHAPTER IV THE GENERAL CAUSE OF FRICTION
-
-CHAPTER V THE SPECIAL CAUSES OF FRICTION
-
-CHAPTER VI THE CAUSE OF FRICTION UPON OUR SIDE
-
-CHAPTER VII THE ANTI-SEMITE
-
-CHAPTER VIII BOLSHEVISM
-
-CHAPTER IX THE POSITION IN THE WORLD AS A WHOLE
-
-ENDNOTES.
-
-CHAPTER X THE PRESENT RELATION BETWEEN THE ENGLISH STATE AND THE JEWS
-
-CHAPTER XI [[concepts/zionism|ZIONISM]]
-
-CHAPTER XII OUR DUTY
-
-ENDNOTES.
-
-CHAPTER XIII THEIR DUTY
-
-CHAPTER XIV VARIOUS THEORIES
-
-ENDNOTES.
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_jews" data-author="Belloc" data-workhref="works/the-jews-(belloc)" data-aliases="{&quot;the_jews&quot;:&quot;chapter_01_habit_or_law&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_habit_or_law" data-title="The Jews — Chapter 15: HABIT OR LAW?" data-chapter="HABIT OR LAW" data-kind="chapter" data-tags="concept/truth,setting/london"></span>

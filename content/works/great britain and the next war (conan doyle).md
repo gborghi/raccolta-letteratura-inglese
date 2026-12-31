@@ -24,7 +24,7 @@ tags:
 
 ## Testo / Text
 
-- [GREAT BRITAIN AND THE NEXT WAR](/testi/conan_doyle/atomized/great_britain_and_the_next_war#great_britain_and_the_next_war)
+- [GREAT BRITAIN AND THE NEXT WAR](/testi/conan_doyle/atomized/great_britain_and_the_next_war#part--part_01)
 
 ## Parti / Parts
 

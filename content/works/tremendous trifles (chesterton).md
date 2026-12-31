@@ -56,7 +56,6 @@ tags:
 
 ## Capitoli / Chapters
 
-- [Chapter 1](/testi/chesterton/atomized/tremendous_trifles#chapter_01)
 - [Chapter 1](/testi/chesterton/atomized/tremendous_trifles#chapter_02)
 - [Chapter 2](/testi/chesterton/atomized/tremendous_trifles#chapter_03)
 - [Chapter 3](/testi/chesterton/atomized/tremendous_trifles#chapter_04)

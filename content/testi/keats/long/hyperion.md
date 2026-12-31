@@ -8,13 +8,7 @@ tags:
   - author/Keats
 ---
 
-<div class="atom-reader" data-work="testi/keats/long/hyperion" data-author="Keats" data-workhref="works/hyperion-(keats)"></div>
-
-
-<span class="atom-split" data-atom="hyperion" data-title="Hyperion" data-chapter="" data-kind="intro"></span>
-
-
-
+<div class="atom-reader" data-work="testi/keats/long/hyperion" data-author="Keats" data-workhref="works/hyperion-(keats)" data-aliases="{&quot;hyperion&quot;:&quot;section_01_book_i&quot;}"></div>
 
 
 <span class="atom-split" data-atom="section_01_book_i" data-title="Hyperion — Book I" data-chapter="book i" data-kind="section" data-tags="archetype/child,archetype/king,archetype/rebel,archetype/shadow,motif/blood,motif/crown,motif/dawn,motif/death,motif/dreams,motif/fire,motif/lightning,motif/love,motif/mirror,motif/moon,motif/night,motif/noon,motif/pain,motif/prison,motif/rose,motif/seasons,motif/silence,motif/sleep,motif/stars,motif/summer,motif/tears,motif/time,motif/wheel,concept/beauty,concept/fear,concept/hope,concept/identity,concept/melancholy,concept/self,concept/solitude,concept/truth,concept/wonder,setting/cathedral,setting/court,setting/egypt,character/achilles,character/hyperion,character/nurse,character/saturn"></span>

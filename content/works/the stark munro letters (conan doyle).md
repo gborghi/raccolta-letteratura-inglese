@@ -31,7 +31,7 @@ tags:
 
 ## Testo / Text
 
-- [THE STARK MUNRO LETTERS](/testi/conan_doyle/atomized/the_stark_munro_letters#the_stark_munro_letters)
+- [THE STARK MUNRO LETTERS](/testi/conan_doyle/atomized/the_stark_munro_letters#part--part_01)
 
 ## Parti / Parts
 

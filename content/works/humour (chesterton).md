@@ -49,7 +49,7 @@ tags:
 
 ## Testo / Text
 
-- [Humour](/testi/chesterton/atomized/humour#humour)
+- [Humour](/testi/chesterton/atomized/humour#part--part_01)
 
 ## Parti / Parts
 

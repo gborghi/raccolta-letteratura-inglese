@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [asparagus](/testi/chesterton/atomized/asparagus#asparagus)
+- [asparagus](/testi/chesterton/atomized/asparagus#part--part_01)
 
 ## Parti / Parts
 

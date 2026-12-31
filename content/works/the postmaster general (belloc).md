@@ -30,7 +30,7 @@ tags:
 
 ## Testo / Text
 
-- [The Postmaster General](/testi/belloc/atomized/the_postmaster_general#the_postmaster_general)
+- [The Postmaster General](/testi/belloc/atomized/the_postmaster_general#part--part_01)
 
 ## Parti / Parts
 

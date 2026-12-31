@@ -8,41 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/mr_clutterbucks_election" data-author="Belloc" data-workhref="works/mr.-clutterbuck's-election-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="mr_clutterbucks_election" data-title="Mr. Clutterbuck’s Election" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-CHAPTER I
-
-CHAPTER II
-
-CHAPTER III
-
-CHAPTER IV
-
-CHAPTER V
-
-CHAPTER VI
-
-CHAPTER VII
-
-CHAPTER VIII
-
-CHAPTER IX
-
-CHAPTER X
-
-CHAPTER XI
-
-CHAPTER XII
-
-CHAPTER XIII
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/mr_clutterbucks_election" data-author="Belloc" data-workhref="works/mr.-clutterbuck's-election-(belloc)" data-aliases="{&quot;mr_clutterbucks_election&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="Mr. Clutterbuck’s Election — Chapter 14" data-chapter="Chapter 01" data-kind="chapter" data-tags="character/g_k_chesterton"></span>

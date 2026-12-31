@@ -34,7 +34,7 @@ tags:
 
 ## Testo / Text
 
-- [Berenice](/testi/poe/atomized/berenice#berenice)
+- [Berenice](/testi/poe/atomized/berenice#part--part_01)
 
 ## Parti / Parts
 

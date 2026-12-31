@@ -35,7 +35,7 @@ tags:
 
 ## Testo / Text
 
-- [The Four Men](/testi/belloc/atomized/the_four_men#the_four_men)
+- [The Four Men](/testi/belloc/atomized/the_four_men#part--part_01)
 
 ## Parti / Parts
 

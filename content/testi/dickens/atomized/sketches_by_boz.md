@@ -8,11 +8,10 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/sketches_by_boz" data-author="Dickens" data-workhref="works/sketches-by-boz-(dickens)"></div>
+<div class="atom-reader" data-work="testi/dickens/atomized/sketches_by_boz" data-author="Dickens" data-workhref="works/sketches-by-boz-(dickens)" data-aliases="{&quot;sketches_by_boz&quot;:&quot;story_01_preface&quot;,&quot;story_06_tales&quot;:&quot;story_07_chapter_i--part_01&quot;,&quot;story_38_7_943&quot;:&quot;story_39_2_845&quot;}"></div>
 
 
-<span class="atom-split" data-atom="sketches_by_boz" data-title="Sketches by Boz" data-chapter="" data-kind="intro"></span>
-
+<span class="atom-split" data-atom="story_01_preface" data-title="Sketches by Boz — Preface" data-chapter="Preface" data-kind="story" data-tags="concept/creativity_and_artistic_labor,form/sketch,character/charles_dickens"></span>
 
 Sketches by Boz
 
@@ -29,15 +28,6 @@ _With Illustrations by George Cruickshank and Phiz_
 [[settings/london|LONDON]]: CHAPMAN & HALL, ld.
 [[settings/new-york|NEW YORK]]: CHARLES SCRIBNER’S SONS
 1903
-
-
-
-
-
-
-
-<span class="atom-split" data-atom="story_01_preface" data-title="Sketches by Boz — Preface" data-chapter="Preface" data-kind="story" data-tags="concept/creativity_and_artistic_labor,form/sketch,character/charles_dickens"></span>
-
 
 PREFACE
 
@@ -59,9 +49,6 @@ But as this collection is not originated now, and was very leniently
 and favourably received when it was first made, I have not felt it
 right either to remodel or expunge, beyond a few words and phrases here
 and there.
-
-
-
 
 <span class="atom-split" data-atom="story_02_our_parish--part_01" data-title="Sketches by Boz — Our Parish (part 1)" data-chapter="Our Parish" data-kind="excerpt" data-tags="topos/double,archetype/king,motif/fire,motif/machine,motif/nature,motif/prayer,motif/silence,motif/water,motif/well,concept/charity,concept/nature,character/lord_mayor,character/sunday"></span>
 
@@ -10510,8 +10497,7 @@ misfortune; and we saw no more of the Prisoners’ Van.
 
 
 
-<span class="atom-split" data-atom="story_06_tales" data-title="Sketches by Boz — Tales" data-chapter="Tales" data-kind="story"></span>
-
+<span class="atom-split" data-atom="story_07_chapter_i--part_01" data-title="Sketches by Boz — Chapter I. (part 1)" data-chapter="Chapter I" data-kind="excerpt" data-tags="motif/bees,motif/city,motif/clock,motif/fire,motif/home,motif/marriage,motif/spring,motif/time,motif/water,concept/melancholy,concept/pride,concept/wonder,form/inscription,setting/london,character/nurse"></span>
 
 TALES
 
@@ -10519,12 +10505,6 @@ TALES
 
 
 CHAPTER I—THE BOARDING-HOUSE
-
-
-
-
-<span class="atom-split" data-atom="story_07_chapter_i--part_01" data-title="Sketches by Boz — Chapter I. (part 1)" data-chapter="Chapter I" data-kind="excerpt" data-tags="motif/bees,motif/city,motif/clock,motif/fire,motif/home,motif/marriage,motif/spring,motif/time,motif/water,concept/melancholy,concept/pride,concept/wonder,form/inscription,setting/london,character/nurse"></span>
-
 
 CHAPTER I.
 
@@ -10644,9 +10624,6 @@ like a head [[characters/nurse|nurse]] in a hospital. The house was not restored
 usual state of quiet repose, until the ladies were safely shut up in
 their respective bedrooms, engaged in the important occupation of
 dressing for dinner.
-
-
-
 
 <span class="atom-split" data-atom="story_07_chapter_i--part_02" data-title="Sketches by Boz — Chapter I. (part 2)" data-chapter="Chapter I" data-kind="excerpt" data-tags="archetype/artist,motif/desire,motif/home,motif/lion,motif/love,motif/window,concept/doubt,histref/milton,character/julia,character/milton"></span>
 
@@ -25931,8 +25908,7 @@ the names and numbers of children’s books principally in circulation:—
 
 
 
-<span class="atom-split" data-atom="story_38_7_943" data-title="Sketches by Boz — 7,943" data-chapter="7 943" data-kind="story"></span>
-
+<span class="atom-split" data-atom="story_39_2_845" data-title="Sketches by Boz — 2,845" data-chapter="2 845" data-kind="story"></span>
 
 7,943
 
@@ -25941,21 +25917,12 @@ Ditto and Bean-stalk
 
 Ditto and Eleven Brothers
 
-
-
-
-<span class="atom-split" data-atom="story_39_2_845" data-title="Sketches by Boz — 2,845" data-chapter="2 845" data-kind="story"></span>
-
-
 2,845
 
 Ditto and Jill
 1,998
 
 Total
-
-
-
 
 <span class="atom-split" data-atom="story_40_21_407--part_01" data-title="Sketches by Boz — 21,407 (part 1)" data-chapter="21 407" data-kind="excerpt" data-tags="archetype/child,archetype/hero,motif/animals,motif/city,motif/clock,motif/hill,motif/time,motif/water,motif/well,motif/winter,setting/london,character/valentine"></span>
 

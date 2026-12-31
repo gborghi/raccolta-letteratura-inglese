@@ -8,43 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/for_a_war_memorial" data-author="Chesterton" data-workhref="works/for-a-war-memorial-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="for_a_war_memorial" data-title="For_a_War_Memorial" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# Per un monumento ai caduti
-
-Per un monumento ai caduti  
-
-[Proposta d'[[forms/inscription|iscrizione]], probabilmente non prescelta dal Comitato.]  
-
-I merciai contrattano al mercato  
-Passano i carri e le carrozze;  
-Senati e scuole tirano avanti monotoni;  
-Ché le cose morte non sanno morire.  
-
-Una [[motifs/storm|tempesta]] calò sul luogo dei sepolcri  
-Con folgori a schiantare e squarciare;  
-Ma questi sono nomi di molti uomini  
-Che il [[motifs/lightning|fulmine]] trovò vivi.  
-
-Se gli usurai regneranno e i diritti [[motifs/decay|marciranno]]  
-E le visioni scorgeranno ancora una volta  
-La grande Cartagine, come aurea conchiglia,  
-Spalancarsi vuota sulla riva,  
-
-Ancora fino all'ultimo del [[motifs/time|tempo]] che si sgretola  
-Su questa pietra sia letto  
-Quanti uomini d'Inghilterra morirono  
-Per provare che non erano morti.  
-
-G.K. Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/for_a_war_memorial" data-author="Chesterton" data-workhref="works/for-a-war-memorial-(chesterton)" data-aliases="{&quot;for_a_war_memorial&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="For_a_War_Memorial (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/decay,motif/lightning,motif/storm,motif/time,form/inscription"></span>

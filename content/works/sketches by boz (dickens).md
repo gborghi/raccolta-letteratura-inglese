@@ -40,7 +40,7 @@ tags:
 ## Capitoli / Chapters
 
 - [Preface](/testi/dickens/atomized/sketches_by_boz#story_01_preface)
-- [Tales](/testi/dickens/atomized/sketches_by_boz#story_06_tales)
+- [Tales](/testi/dickens/atomized/sketches_by_boz#story_07_chapter_i--part_01)
 - [Sketches Of Young Gentlemen](/testi/dickens/atomized/sketches_by_boz#story_11_sketches_of_young_gentlemen)
 - [The Bashful Young Gentleman](/testi/dickens/atomized/sketches_by_boz#story_12_the_bashful_young_gentleman)
 - [The Out-And-Out Young Gentleman](/testi/dickens/atomized/sketches_by_boz#story_13_the_out_and_out_young_gentleman)
@@ -66,7 +66,7 @@ tags:
 - [The Couple Who Coddle Themselves](/testi/dickens/atomized/sketches_by_boz#story_34_the_couple_who_coddle_themselves)
 - [The Old Couple](/testi/dickens/atomized/sketches_by_boz#story_35_the_old_couple)
 - [Conclusion](/testi/dickens/atomized/sketches_by_boz#story_36_conclusion)
-- [7,943](/testi/dickens/atomized/sketches_by_boz#story_38_7_943)
+- [7,943](/testi/dickens/atomized/sketches_by_boz#story_39_2_845)
 - [2,845](/testi/dickens/atomized/sketches_by_boz#story_39_2_845)
 
 

@@ -8,34 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/poet_and_lunatics" data-author="Chesterton" data-workhref="works/poet-and-lunatics-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="poet_and_lunatics" data-title="The Poet and the Lunatics" data-chapter="" data-kind="intro"></span>
-
-
-The Poet
-and
-The Lunatics
-
-EPISODES IN THE LIFE OF GABRIEL GALE
-
-G. K. CHESTERTON
-
-CONTENTS
-
-I THE FANTASTIC FRIENDS
-II THE YELLOW BIRD
-III THE [[archetypes/shadow|SHADOW]] OF THE SHARK
-IV THE CRIME OF GABRIEL GALE
-V THE FINGER OF STONE
-VI THE HOUSE OF THE PEACOCK
-VII THE PURPLE [[motifs/jewel|JEWEL]]
-VIII THE ASYLUM OF ADVENTURE
-
-I
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/poet_and_lunatics" data-author="Chesterton" data-workhref="works/poet-and-lunatics-(chesterton)" data-aliases="{&quot;poet_and_lunatics&quot;:&quot;story_01_the_fantastic_friends--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_the_fantastic_friends--part_01" data-title="Poet and Lunatics — THE FANTASTIC FRIENDS (part 1)" data-chapter="THE FANTASTIC FRIENDS" data-kind="excerpt" data-tags="motif/city,motif/garden,motif/hill,motif/river,motif/road,motif/silence,motif/storm,motif/summer,motif/swallow,motif/time,motif/water,motif/well,concept/beauty,concept/doubt,concept/history,concept/melancholy,form/history"></span>

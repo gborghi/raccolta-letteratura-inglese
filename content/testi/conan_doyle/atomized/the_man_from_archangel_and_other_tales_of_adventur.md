@@ -7,36 +7,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_man_from_archangel_and_other_tales_of_adventur" data-author="Conan Doyle"></div>
-
-
-<span class="atom-split" data-atom="the_man_from_archangel_and_other_tales_of_adventur" data-title="THE MAN FROM ARCHANGEL AND OTHER TALES OF ADVENTURE" data-chapter="" data-kind="intro"></span>
-
-
-THE MAN FROM ARCHANGEL AND OTHER TALES OF ADVENTURE
-CONTENTS
-TALES OF ADVENTURE
-THE DÉBUT OF BIMBASHI JOYCE
-THE SURGEON OF GASTER FELL: HOW THE WOMAN CAME TO KIRKBY-MALHOUSE
-HOW I WENT FORTH TO GASTER FELL
-OF THE GREY COTTAGE IN THE GLEN
-OF THE MAN WHO CAME IN THE NIGHT
-BORROWED SCENES
-THE MAN FROM ARCHANGEL
-THE GREAT BROWN-PERICORD MOTOR
-THE SEALED ROOM
-TALES OF MEDICAL LIFE
-A PHYSIOLOGIST’S WIFE
-BEHIND THE TIMES
-HIS FIRST OPERATION
-THE THIRD GENERATION
-THE CURSE OF EVE
-A MEDICAL DOCUMENT
-THE SURGEON TALKS
-THE DOCTORS OF HOYLAND
-CRABBE’S PRACTICE
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_man_from_archangel_and_other_tales_of_adventur" data-author="Conan Doyle" data-aliases="{&quot;the_man_from_archangel_and_other_tales_of_adventur&quot;:&quot;story_01_tales_of_adventure&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_tales_of_adventure" data-title="THE MAN FROM ARCHANGEL AND OTHER TALES OF ADVENTURE — TALES OF ADVENTURE" data-chapter="TALES OF ADVENTURE" data-kind="story" data-tags="concept/empire_and_imperialism,form/short_story,form/adventure_fiction,histref/british_empire,setting/desert,setting/africa,character/the_mahdi,character/napoleon"></span>

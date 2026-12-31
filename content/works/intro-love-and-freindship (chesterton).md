@@ -43,7 +43,7 @@ tags:
 
 ## Testo / Text
 
-- [intro-love-and-freindship](/testi/chesterton/atomized/intro-love-and-freindship#intro-love-and-freindship)
+- [intro-love-and-freindship](/testi/chesterton/atomized/intro-love-and-freindship#part--part_01)
 
 ## Parti / Parts
 

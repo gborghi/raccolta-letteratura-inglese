@@ -51,7 +51,7 @@ tags:
 
 ## Testo / Text
 
-- [Sword](/testi/chesterton/atomized/sword#sword)
+- [Sword](/testi/chesterton/atomized/sword#part--part_01)
 
 ## Parti / Parts
 

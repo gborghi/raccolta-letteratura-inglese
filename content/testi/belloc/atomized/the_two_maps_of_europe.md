@@ -8,37 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_two_maps_of_europe" data-author="Belloc" data-workhref="works/the-two-maps-of-europe-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_two_maps_of_europe" data-title="The Two Maps of Europe" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-FOREWORD
-
-THE TWO MAPS OF EUROPE
-
-NUMBERS IN WAR
-
-SUPPLY
-
-WAR TO-DAY AND YESTERDAY
-
-WHAT TO BELIEVE IN WAR NEWS
-
-WHAT THE WAR HAS TAUGHT US
-
-THE POINTS AT ISSUE
-
-LESSONS WE HAVE LEARNT
-
-THE POLITICAL RESULTS
-
-The first edition
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_two_maps_of_europe" data-author="Belloc" data-workhref="works/the-two-maps-of-europe-(belloc)" data-aliases="{&quot;the_two_maps_of_europe&quot;:&quot;story_01_foreword&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_foreword" data-title="The Two Maps of Europe — FOREWORD" data-chapter="FOREWORD" data-kind="story" data-tags="concept/war_and_its_cost,form/nonfiction,histref/the_first_world_war"></span>

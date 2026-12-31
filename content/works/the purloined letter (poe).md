@@ -14,7 +14,7 @@ tags:
 
 ## Testo / Text
 
-- [The Purloined Letter](/testi/poe/atomized/the_purloined_letter#the_purloined_letter)
+- [The Purloined Letter](/testi/poe/atomized/the_purloined_letter#part--part_01)
 
 ## Parti / Parts
 

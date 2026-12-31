@@ -28,7 +28,7 @@ tags:
 
 ## Testo / Text
 
-- [on_evil_euphemisms](/testi/chesterton/atomized/on_evil_euphemisms#on_evil_euphemisms)
+- [on_evil_euphemisms](/testi/chesterton/atomized/on_evil_euphemisms#part--part_01)
 
 ## Parti / Parts
 

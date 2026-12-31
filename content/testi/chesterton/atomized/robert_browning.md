@@ -8,53 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/robert_browning" data-author="Chesterton" data-workhref="works/robert-browning-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="robert_browning" data-title="Robert Browning" data-chapter="" data-kind="intro"></span>
-
-
-
-Produced by Jonathan Ingram, Victoria Woosley and PG Distributed
-Proofreaders
-
-ROBERT BROWNING
-
-BY
-
-G.K. CHESTERTON
-
-CONTENTS
-
-CHAPTER I
-BROWNING IN EARLY LIFE               1
-
-CHAPTER II
-EARLY WORKS                         34
-
-CHAPTER III
-BROWNING AND HIS [[motifs/marriage|MARRIAGE]]           55
-
-CHAPTER IV
-BROWNING IN [[settings/italy|ITALY]]                   81
-
-CHAPTER V
-BROWNING IN LATER LIFE             105
-
-CHAPTER VI
-BROWNING AS A LITERARY [[archetypes/artist|ARTIST]]      133
-
-CHAPTER VII
-"THE RING AND THE BOOK"            160
-
-CHAPTER VIII
-THE PHILOSOPHY OF BROWNING         177
-
-INDEX                              203
-
-ROBERT BROWNING
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/robert_browning" data-author="Chesterton" data-workhref="works/robert-browning-(chesterton)" data-aliases="{&quot;robert_browning&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="Robert Browning — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="archetype/artist,archetype/hero,motif/blood,motif/memory,motif/nature,concept/doubt,concept/history,concept/nature,concept/self,concept/union,form/epic,form/history"></span>

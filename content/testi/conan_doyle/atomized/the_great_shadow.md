@@ -8,55 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_great_shadow" data-author="Conan Doyle" data-workhref="works/the-great-shadow-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="the_great_shadow" data-title="THE GREAT SHADOW" data-chapter="" data-kind="intro"></span>
-
-
-THE GREAT SHADOW
-AND OTHER NAPOLEONIC TALES
-CONTENTS
-THE GREAT SHADOW.
-CHAPTER I.
-THE NIGHT OF THE BEACONS.
-CHAPTER II.
-COUSIN EDIE OF EYEMOUTH.
-CHAPTER III.
-THE SHADOW ON THE WATERS.
-CHAPTER IV.
-THE CHOOSING OF JIM.
-CHAPTER V.
-THE MAN FROM THE SEA.
-CHAPTER VI.
-A WANDERING EAGLE.
-A SON MAJESTE,
-LE ROI DE SUEDE,
-STOCKHOLM.
-CHAPTER VII.
-THE CORRIEMUIR PEEL TOWER.
-CHAPTER VIII.
-THE COMING OF THE CUTTER.
-CHAPTER IX.
-THE DOINGS AT WEST INCH.
-CHAPTER X.
-THE RETURN OF THE SHADOW.
-CHAPTER XI.
-THE GATHERING OF THE NATIONS.
-CHAPTER XII.
-THE SHADOW ON THE LAND.
-CHAPTER XIII.
-THE END OF THE [[motifs/storm|STORM]].
-CHAPTER XIV.
-THE TALLY OF DEATH.
-CHAPTER XV.
-THE END OF IT.
-THE CRIME OF THE BRIGADIER.
-THE “SLAPPING SAL.”
-
-THE GREAT SHADOW.
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_great_shadow" data-author="Conan Doyle" data-workhref="works/the-great-shadow-(conan-doyle)" data-aliases="{&quot;the_great_shadow&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="THE GREAT SHADOW — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="motif/fire"></span>

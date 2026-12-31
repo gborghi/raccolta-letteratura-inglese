@@ -8,34 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/eternities" data-author="Chesterton" data-workhref="works/eternities-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="eternities" data-title="eternities" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Eternità  
-
-G.K.Chesterton  
-
-Non so contare i ciottoli nel ruscello.  
-[[motifs/well|Bene]] Egli ha parlato: "Non giurare sul tuo capo.  
-Tu non conosci i capelli", benché Egli, leggiamo,  
-scriva quel numero selvaggio nel Suo strano libro.  
-
-Non so contare le sabbie né scandagliare i mari,  
-la [[motifs/death|Morte]] viene, e lascio tanto sentiero non calcato.  
-Concedimi l'aureola immortale, o mio Dio,  
-e nominerò le [[motifs/leaves|foglie]] sopra gli alberi,  
-
-In cielo starò su oro e cristallo,  
-ancora rimuginando l'aritmetica della terra;  
-o vedrò svanire i fuochi dell'inferno  
-prima d'aver ringraziato il mio Dio per tutta l'erba.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/eternities" data-author="Chesterton" data-workhref="works/eternities-(chesterton)" data-aliases="{&quot;eternities&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="eternities (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/death,motif/leaves,motif/well"></span>

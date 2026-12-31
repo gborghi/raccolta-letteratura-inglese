@@ -35,7 +35,7 @@ tags:
 
 ## Testo / Text
 
-- [On_Darwinism_and_Mystery](/testi/chesterton/atomized/on_darwinism_and_mystery#on_darwinism_and_mystery)
+- [On_Darwinism_and_Mystery](/testi/chesterton/atomized/on_darwinism_and_mystery#part--part_01)
 
 ## Parti / Parts
 

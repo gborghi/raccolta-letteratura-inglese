@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [one_leg](/testi/chesterton/atomized/one_leg#one_leg)
+- [one_leg](/testi/chesterton/atomized/one_leg#part--part_01)
 
 ## Parti / Parts
 

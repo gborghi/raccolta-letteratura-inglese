@@ -34,7 +34,7 @@ tags:
 
 ## Testo / Text
 
-- [skeptic](/testi/chesterton/atomized/skeptic#skeptic)
+- [skeptic](/testi/chesterton/atomized/skeptic#part--part_01)
 
 ## Parti / Parts
 

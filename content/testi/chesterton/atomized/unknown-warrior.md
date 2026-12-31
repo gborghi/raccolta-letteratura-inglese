@@ -8,43 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/unknown-warrior" data-author="Chesterton" data-workhref="works/unknown-warrior-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="unknown-warrior" data-title="TO the UNKNOWN WARRIOR" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-AL MILITE IGNOTO  
-di G.K.Chesterton  
-
-Tu che i re salutarono; che non rifiutasti  
-l'unico grande piacere dei giorni ignobili,  
-fama senza nome e gloria senza pettegolezzo,  
-che nessun biografo insozza di lode.  
-
-Chi disse di te "Sconfitto"? Nel buio  
-il rifugio dove le luci della ribalta non giungono mai,  
-né il gran tamburo dello spettacolo di Barnum può infrangere  
-quella vibrante quiete dopo tutti i tamburi.  
-
-Anche se viene il [[motifs/time|tempo]] in cui ogni circo yankee  
-può usare i nostri soldati come uomini-sandwich,  
-quando chi paga il pifferaio comanda la musica,  
-tu non [[motifs/dance|danzerai]]. Non ti muoverai più.  
-
-Non marcerai per Fatty Arbuckle,  
-per quanto egli goda ancora di buona stampa,  
-tenera come San Francisco verso San Francesco  
-o come tutti gli angeli di Los Angeles.  
-
-Non prenderanno d'[[motifs/storm|assalto]] l'ultima fortezza non caduta,  
-il solitario [[settings/castle|castello]] dove, indomito e libero,  
-dimora il guerriero ignoto e mai sconfitto  
-che da solo sconfisse la Pubblicità.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/unknown-warrior" data-author="Chesterton" data-workhref="works/unknown-warrior-(chesterton)" data-aliases="{&quot;unknown-warrior&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="TO the UNKNOWN WARRIOR" data-chapter="part 01" data-kind="excerpt" data-tags="motif/dance,motif/storm,motif/time,setting/castle"></span>

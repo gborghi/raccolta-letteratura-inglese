@@ -54,7 +54,7 @@ tags:
 
 ## Testo / Text
 
-- [intro-pilgrims-progress](/testi/chesterton/atomized/intro-pilgrims-progress#intro-pilgrims-progress)
+- [intro-pilgrims-progress](/testi/chesterton/atomized/intro-pilgrims-progress#part--part_01)
 
 ## Parti / Parts
 

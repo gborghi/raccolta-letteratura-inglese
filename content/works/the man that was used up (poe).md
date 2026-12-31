@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [The Man That Was Used Up](/testi/poe/atomized/the_man_that_was_used_up#the_man_that_was_used_up)
+- [The Man That Was Used Up](/testi/poe/atomized/the_man_that_was_used_up#part--part_01)
 
 ## Parti / Parts
 

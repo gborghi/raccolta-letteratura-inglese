@@ -8,387 +8,10 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/hard_times" data-author="Dickens" data-workhref="works/hard-times-(dickens)"></div>
+<div class="atom-reader" data-work="testi/dickens/atomized/hard_times" data-author="Dickens" data-workhref="works/hard-times-(dickens)" data-aliases="{&quot;hard_times&quot;:&quot;chapter_38&quot;,&quot;chapter_01&quot;:&quot;chapter_38&quot;,&quot;chapter_02&quot;:&quot;chapter_39--part_01&quot;,&quot;chapter_03&quot;:&quot;chapter_40&quot;,&quot;chapter_04&quot;:&quot;chapter_41--part_01&quot;,&quot;chapter_05&quot;:&quot;chapter_42--part_01&quot;,&quot;chapter_06&quot;:&quot;chapter_43--part_01&quot;,&quot;chapter_07&quot;:&quot;chapter_44--part_01&quot;,&quot;chapter_08&quot;:&quot;chapter_45--part_01&quot;,&quot;chapter_09&quot;:&quot;chapter_46--part_01&quot;,&quot;chapter_10&quot;:&quot;chapter_47&quot;,&quot;chapter_11&quot;:&quot;chapter_48--part_01&quot;,&quot;chapter_12&quot;:&quot;chapter_49&quot;,&quot;chapter_13&quot;:&quot;chapter_50--part_01&quot;,&quot;chapter_14&quot;:&quot;chapter_51&quot;,&quot;chapter_15&quot;:&quot;chapter_52--part_01&quot;,&quot;chapter_16&quot;:&quot;chapter_53&quot;,&quot;chapter_17&quot;:&quot;chapter_54--part_01&quot;,&quot;chapter_18&quot;:&quot;chapter_55--part_01&quot;,&quot;chapter_19&quot;:&quot;chapter_56&quot;,&quot;chapter_20&quot;:&quot;chapter_57--part_01&quot;,&quot;chapter_21&quot;:&quot;chapter_58--part_01&quot;,&quot;chapter_22&quot;:&quot;chapter_59--part_01&quot;,&quot;chapter_23&quot;:&quot;chapter_60--part_01&quot;,&quot;chapter_24&quot;:&quot;chapter_61--part_01&quot;,&quot;chapter_25&quot;:&quot;chapter_62--part_01&quot;,&quot;chapter_26&quot;:&quot;chapter_63&quot;,&quot;chapter_27&quot;:&quot;chapter_64--part_01&quot;,&quot;chapter_28&quot;:&quot;chapter_65&quot;,&quot;chapter_29&quot;:&quot;chapter_66--part_01&quot;,&quot;chapter_30&quot;:&quot;chapter_67--part_01&quot;,&quot;chapter_31&quot;:&quot;chapter_68--part_01&quot;,&quot;chapter_32&quot;:&quot;chapter_69--part_01&quot;,&quot;chapter_33&quot;:&quot;chapter_70--part_01&quot;,&quot;chapter_34&quot;:&quot;chapter_71--part_01&quot;,&quot;chapter_35&quot;:&quot;chapter_72&quot;,&quot;chapter_36&quot;:&quot;chapter_74--part_01&quot;,&quot;chapter_37&quot;:&quot;chapter_75&quot;}"></div>
 
 
-<span class="atom-split" data-atom="hard_times" data-title="Hard Times" data-chapter="" data-kind="intro"></span>
-
-
-HARD TIMES
-AND
-REPRINTED PIECES {0}
-
-
-* * * * *
-
-By CHARLES DICKENS
-
-* * * * *
-
-_With illustrations by Marcus Stone_, _Maurice_
-_Greiffenhagen_, _and F. Walker_
-
-* * * * *
-
-[[settings/london|LONDON]]: CHAPMAN & HALL, LD.
-[[settings/new-york|NEW YORK]]: CHARLES SCRIBNER’S SONS
-
-1905
-
-
-
-
-CONTENTS
-
-_BOOK THE FIRST_.  _SOWING_
-PAGE
-
-
-
-<span class="atom-split" data-atom="chapter_01" data-title="Hard Times — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="concept/education"></span>
-
-
-CHAPTER I
-_The One Thing Needful_                3
-
-
-
-
-<span class="atom-split" data-atom="chapter_02" data-title="Hard Times — Chapter 2" data-chapter="Chapter 02" data-kind="chapter" data-tags="concept/education"></span>
-
-
-CHAPTER II
-_Murdering the Innocents_              4
-
-
-
-
-<span class="atom-split" data-atom="chapter_03" data-title="Hard Times — Chapter 3" data-chapter="Chapter 03" data-kind="chapter"></span>
-
-
-CHAPTER III
-_A Loophole_                           8
-
-
-
-
-<span class="atom-split" data-atom="chapter_04" data-title="Hard Times — Chapter 4" data-chapter="Chapter 04" data-kind="chapter" data-tags="character/josiah_bounderby"></span>
-
-
-CHAPTER IV
-_Mr. Bounderby_                       12
-
-
-
-
-<span class="atom-split" data-atom="chapter_05" data-title="Hard Times — Chapter 5" data-chapter="Chapter 05" data-kind="chapter"></span>
-
-
-CHAPTER V
-_The Keynote_                         18
-
-
-
-
-<span class="atom-split" data-atom="chapter_06" data-title="Hard Times — Chapter 6" data-chapter="Chapter 06" data-kind="chapter"></span>
-
-
-CHAPTER VI
-_Sleary’s Horsemanship_               23
-
-
-
-
-<span class="atom-split" data-atom="chapter_07" data-title="Hard Times — Chapter 7" data-chapter="Chapter 07" data-kind="chapter" data-tags="character/mrs_sparsit"></span>
-
-
-CHAPTER VII
-_Mrs. Sparsit_                        33
-
-
-
-
-<span class="atom-split" data-atom="chapter_08" data-title="Hard Times — Chapter 8" data-chapter="Chapter 08" data-kind="chapter" data-tags="concept/wonder"></span>
-
-
-CHAPTER VIII
-_Never Wonder_                        38
-
-
-
-
-<span class="atom-split" data-atom="chapter_09" data-title="Hard Times — Chapter 9" data-chapter="Chapter 09" data-kind="chapter" data-tags="character/sissy_jupe"></span>
-
-
-CHAPTER IX
-_Sissy’s Progress_                    43
-
-
-
-
-<span class="atom-split" data-atom="chapter_10" data-title="Hard Times — Chapter 10" data-chapter="Chapter 10" data-kind="chapter" data-tags="character/stephen_blackpool"></span>
-
-
-CHAPTER X
-_Stephen Blackpool_                   49
-
-
-
-
-<span class="atom-split" data-atom="chapter_11" data-title="Hard Times — Chapter 11" data-chapter="Chapter 11" data-kind="chapter"></span>
-
-
-CHAPTER XI
-_No Way Out_                          53
-
-
-
-
-<span class="atom-split" data-atom="chapter_12" data-title="Hard Times — Chapter 12" data-chapter="Chapter 12" data-kind="chapter"></span>
-
-
-CHAPTER XII
-_The Old Woman_                       59
-
-
-
-
-<span class="atom-split" data-atom="chapter_13" data-title="Hard Times — Chapter 13" data-chapter="Chapter 13" data-kind="chapter"></span>
-
-
-CHAPTER XIII
-_Rachael_                             63
-
-
-
-
-<span class="atom-split" data-atom="chapter_14" data-title="Hard Times — Chapter 14" data-chapter="Chapter 14" data-kind="chapter"></span>
-
-
-CHAPTER XIV
-_The Great Manufacturer_              69
-
-
-
-
-<span class="atom-split" data-atom="chapter_15" data-title="Hard Times — Chapter 15" data-chapter="Chapter 15" data-kind="chapter" data-tags="character/thomas_gradgrind,character/louisa_gradgrind"></span>
-
-
-CHAPTER XV
-_Father and Daughter_                 73
-
-
-
-
-<span class="atom-split" data-atom="chapter_16" data-title="Hard Times — Chapter 16" data-chapter="Chapter 16" data-kind="chapter" data-tags="motif/marriage,character/louisa_gradgrind"></span>
-
-
-CHAPTER XVI
-_Husband and Wife_                    79
-_BOOK THE SECOND_.  _REAPING_
-
-
-
-
-<span class="atom-split" data-atom="chapter_17" data-title="Hard Times — Chapter 1" data-chapter="Chapter 17" data-kind="chapter"></span>
-
-
-CHAPTER I
-_Effects in the Bank_                 84
-
-
-
-
-<span class="atom-split" data-atom="chapter_18" data-title="Hard Times — Chapter 2" data-chapter="Chapter 18" data-kind="chapter" data-tags="character/james_harthouse"></span>
-
-
-CHAPTER II
-_Mr. James Harthouse_                 94
-
-
-
-
-<span class="atom-split" data-atom="chapter_19" data-title="Hard Times — Chapter 3" data-chapter="Chapter 19" data-kind="chapter" data-tags="character/tom_gradgrind"></span>
-
-
-CHAPTER III
-_The Whelp_                          101
-
-
-
-
-<span class="atom-split" data-atom="chapter_20" data-title="Hard Times — Chapter 4" data-chapter="Chapter 20" data-kind="chapter" data-tags="concept/class_conflict"></span>
-
-
-CHAPTER IV
-_Men and Brothers_                   111
-
-
-
-
-<span class="atom-split" data-atom="chapter_21" data-title="Hard Times — Chapter 5" data-chapter="Chapter 21" data-kind="chapter" data-tags="concept/class_conflict"></span>
-
-
-CHAPTER V
-_Men and Masters_                    105
-
-
-
-
-<span class="atom-split" data-atom="chapter_22" data-title="Hard Times — Chapter 6" data-chapter="Chapter 22" data-kind="chapter"></span>
-
-
-CHAPTER VI
-_Fading Away_                        116
-
-
-
-
-<span class="atom-split" data-atom="chapter_23" data-title="Hard Times — Chapter 7" data-chapter="Chapter 23" data-kind="chapter" data-tags="character/james_harthouse"></span>
-
-
-CHAPTER VII
-_Gunpowder_                          126
-
-
-
-
-<span class="atom-split" data-atom="chapter_24" data-title="Hard Times — Chapter 8" data-chapter="Chapter 24" data-kind="chapter"></span>
-
-
-CHAPTER VIII
-_Explosion_                          136
-
-
-
-
-<span class="atom-split" data-atom="chapter_25" data-title="Hard Times — Chapter 9" data-chapter="Chapter 25" data-kind="chapter"></span>
-
-
-CHAPTER IX
-_Hearing the Last of it_             146
-
-
-
-
-<span class="atom-split" data-atom="chapter_26" data-title="Hard Times — Chapter 10" data-chapter="Chapter 26" data-kind="chapter"></span>
-
-
-CHAPTER X
-_Mrs. Sparsit’s Staircase_           152
-
-
-
-
-<span class="atom-split" data-atom="chapter_27" data-title="Hard Times — Chapter 11" data-chapter="Chapter 27" data-kind="chapter"></span>
-
-
-CHAPTER XI
-_Lower and Lower_                    156
-
-
-
-
-<span class="atom-split" data-atom="chapter_28" data-title="Hard Times — Chapter 12" data-chapter="Chapter 28" data-kind="chapter"></span>
-
-
-CHAPTER XII
-_Down_                               163
-_BOOK THE THIRD_.  _GARNERING_
-
-
-
-
-<span class="atom-split" data-atom="chapter_29" data-title="Hard Times — Chapter 1" data-chapter="Chapter 29" data-kind="chapter"></span>
-
-
-CHAPTER I
-_Another Thing Needful_              167
-
-
-
-
-<span class="atom-split" data-atom="chapter_30" data-title="Hard Times — Chapter 2" data-chapter="Chapter 30" data-kind="chapter"></span>
-
-
-CHAPTER II
-_Very Ridiculous_                    172
-
-
-
-
-<span class="atom-split" data-atom="chapter_31" data-title="Hard Times — Chapter 3" data-chapter="Chapter 31" data-kind="chapter"></span>
-
-
-CHAPTER III
-_Very Decided_                       179
-
-
-
-
-<span class="atom-split" data-atom="chapter_32" data-title="Hard Times — Chapter 4" data-chapter="Chapter 32" data-kind="chapter"></span>
-
-
-CHAPTER IV
-_Lost_                               186
-
-
-
-
-<span class="atom-split" data-atom="chapter_33" data-title="Hard Times — Chapter 5" data-chapter="Chapter 33" data-kind="chapter"></span>
-
-
-CHAPTER V
-_Found_                              193
-
-
-
-
-<span class="atom-split" data-atom="chapter_34" data-title="Hard Times — Chapter 6" data-chapter="Chapter 34" data-kind="chapter"></span>
-
-
-CHAPTER VI
-_The Starlight_                      200
-
-
-
-
-<span class="atom-split" data-atom="chapter_35" data-title="Hard Times — Chapter 7" data-chapter="Chapter 35" data-kind="chapter"></span>
-
-
-CHAPTER VII
-_Whelp-Hunting_                      208
-
-
-
-
-<span class="atom-split" data-atom="chapter_36" data-title="Hard Times — Chapter 8" data-chapter="Chapter 36" data-kind="chapter"></span>
-
-
-CHAPTER VIII
-_Philosophical_                      216
-
-
-
-
-<span class="atom-split" data-atom="chapter_37" data-title="Hard Times — Chapter 9" data-chapter="Chapter 37" data-kind="chapter" data-tags="character/tom_gradgrind"></span>
-
-
-CHAPTER IX
-_Final_                              222
-
-LIST OF ILLUSTRATIONS
-
-PAGE
-_Stephen and Rachael in the Sick-room_                         64
-_Mr. Harthouse Dining at the Bounderbys’_                     100
-_Mr. Harthouse and [[characters/tom-gradgrind|Tom Gradgrind]] in the Garden_               132
-_Stephen Blackpool recovered from the Old Hell Shaft_         206
-
-
-
-
-<span class="atom-split" data-atom="chapter_38" data-title="Hard Times — Chapter 1" data-chapter="Chapter 38" data-kind="chapter" data-tags="motif/animals,motif/wind"></span>
+<span class="atom-split" data-atom="chapter_38" data-title="Hard Times — Chapter 1" data-chapter="Chapter 38" data-kind="chapter" data-tags="motif/animals,motif/wind,concept/education"></span>
 
 
 BOOK THE FIRST
@@ -431,7 +54,7 @@ gallons of facts poured into them until they were full to the brim.
 
 
 
-<span class="atom-split" data-atom="chapter_39--part_01" data-title="Hard Times — Chapter 2 (part 1)" data-chapter="Chapter 39" data-kind="excerpt" data-tags="motif/animals,motif/childhood,motif/horse,motif/insects,motif/nature,motif/spring,motif/time,motif/well,motif/wind,concept/doubt,concept/hope,concept/nature,concept/self,character/sissy_jupe,character/thomas_gradgrind"></span>
+<span class="atom-split" data-atom="chapter_39--part_01" data-title="Hard Times — Chapter 2 (part 1)" data-chapter="Chapter 39" data-kind="excerpt" data-tags="motif/animals,motif/childhood,motif/horse,motif/insects,motif/nature,motif/spring,motif/time,motif/well,motif/wind,concept/doubt,concept/hope,concept/nature,concept/self,character/sissy_jupe,character/thomas_gradgrind,concept/education"></span>
 
 
 CHAPTER II
@@ -1998,7 +1621,7 @@ figures and the basket in the darkness of the street.
 
 
 
-<span class="atom-split" data-atom="chapter_44--part_01" data-title="Hard Times — Chapter 7 (part 1)" data-chapter="Chapter 44" data-kind="excerpt" data-tags="motif/horse,motif/marriage,motif/night,motif/sleep,concept/body,concept/faith,concept/humility,concept/union,setting/castle,setting/court,character/queen,character/tom_gradgrind"></span>
+<span class="atom-split" data-atom="chapter_44--part_01" data-title="Hard Times — Chapter 7 (part 1)" data-chapter="Chapter 44" data-kind="excerpt" data-tags="motif/horse,motif/marriage,motif/night,motif/sleep,concept/body,concept/faith,concept/humility,concept/union,setting/castle,setting/court,character/queen,character/tom_gradgrind,character/mrs_sparsit"></span>
 
 
 CHAPTER VII
@@ -4192,7 +3815,7 @@ secret place, his work is noiseless, and his Hands are mutes.
 
 
 
-<span class="atom-split" data-atom="chapter_52--part_01" data-title="Hard Times — Chapter 15 (part 1)" data-chapter="Chapter 52" data-kind="excerpt" data-tags="archetype/child,motif/clock,motif/love,motif/marriage,motif/night,motif/silence,motif/tears,motif/time,motif/well,motif/window,concept/education,concept/hope"></span>
+<span class="atom-split" data-atom="chapter_52--part_01" data-title="Hard Times — Chapter 15 (part 1)" data-chapter="Chapter 52" data-kind="excerpt" data-tags="archetype/child,motif/clock,motif/love,motif/marriage,motif/night,motif/silence,motif/tears,motif/time,motif/well,motif/window,concept/education,concept/hope,character/thomas_gradgrind,character/louisa_gradgrind"></span>
 
 
 CHAPTER XV
@@ -4525,7 +4148,7 @@ and cold—held Sissy at a distance—changed to her altogether.
 
 
 
-<span class="atom-split" data-atom="chapter_53" data-title="Hard Times — Chapter 16" data-chapter="Chapter 53" data-kind="chapter" data-tags="motif/desire,motif/home,motif/journey,motif/love,motif/marriage,motif/mirror,motif/nature,motif/rose,motif/seasons,motif/time,motif/well,concept/honour,concept/hope,concept/melancholy,concept/nature,character/josiah_bounderby,character/thomas_gradgrind,character/tom_gradgrind"></span>
+<span class="atom-split" data-atom="chapter_53" data-title="Hard Times — Chapter 16" data-chapter="Chapter 53" data-kind="chapter" data-tags="motif/desire,motif/home,motif/journey,motif/love,motif/marriage,motif/mirror,motif/nature,motif/rose,motif/seasons,motif/time,motif/well,concept/honour,concept/hope,concept/melancholy,concept/nature,character/josiah_bounderby,character/thomas_gradgrind,character/tom_gradgrind,character/louisa_gradgrind"></span>
 
 
 CHAPTER XVI
@@ -5662,7 +5285,7 @@ out with him to escort him thither.
 
 
 
-<span class="atom-split" data-atom="chapter_56" data-title="Hard Times — Chapter 3" data-chapter="Chapter 56" data-kind="chapter" data-tags="archetype/ghost,archetype/lover,archetype/monster,motif/fire,motif/home,motif/night,motif/river,motif/road,motif/soul,motif/time,motif/well,concept/doubt,concept/honour,concept/hope,concept/imagination,character/james_harthouse"></span>
+<span class="atom-split" data-atom="chapter_56" data-title="Hard Times — Chapter 3" data-chapter="Chapter 56" data-kind="chapter" data-tags="archetype/ghost,archetype/lover,archetype/monster,motif/fire,motif/home,motif/night,motif/river,motif/road,motif/soul,motif/time,motif/well,concept/doubt,concept/honour,concept/hope,concept/imagination,character/james_harthouse,character/tom_gradgrind"></span>
 
 
 CHAPTER III
@@ -5884,7 +5507,7 @@ waters.
 
 
 
-<span class="atom-split" data-atom="chapter_57--part_01" data-title="Hard Times — Chapter 4 (part 1)" data-chapter="Chapter 57" data-kind="excerpt" data-tags="motif/death,motif/dust,motif/fire,motif/flag,motif/nature,motif/silence,motif/time,motif/water,motif/well,concept/body,concept/doubt,concept/freedom,concept/honour,concept/hope,concept/nature,concept/wonder"></span>
+<span class="atom-split" data-atom="chapter_57--part_01" data-title="Hard Times — Chapter 4 (part 1)" data-chapter="Chapter 57" data-kind="excerpt" data-tags="motif/death,motif/dust,motif/fire,motif/flag,motif/nature,motif/silence,motif/time,motif/water,motif/well,concept/body,concept/doubt,concept/freedom,concept/honour,concept/hope,concept/nature,concept/wonder,concept/class_conflict"></span>
 
 
 CHAPTER IV
@@ -6194,7 +5817,7 @@ Bounderby.
 
 
 
-<span class="atom-split" data-atom="chapter_58--part_01" data-title="Hard Times — Chapter 5 (part 1)" data-chapter="Chapter 58" data-kind="excerpt" data-tags="motif/death,motif/soul,motif/time,motif/well,motif/wind,concept/self,concept/truth,setting/london,character/josiah_bounderby,character/stephen_blackpool"></span>
+<span class="atom-split" data-atom="chapter_58--part_01" data-title="Hard Times — Chapter 5 (part 1)" data-chapter="Chapter 58" data-kind="excerpt" data-tags="motif/death,motif/soul,motif/time,motif/well,motif/wind,concept/self,concept/truth,setting/london,character/josiah_bounderby,character/stephen_blackpool,concept/class_conflict"></span>
 
 
 CHAPTER V
@@ -12158,7 +11781,7 @@ door again to say it, ‘that I wath tho muth of a Cackler!’
 
 
 
-<span class="atom-split" data-atom="chapter_75" data-title="Hard Times — Chapter 9" data-chapter="Chapter 75" data-kind="chapter" data-tags="archetype/innocent,motif/childhood,motif/death,motif/fire,motif/home,motif/love,motif/night,motif/rose,motif/sleep,motif/tears,motif/time,motif/well,concept/beauty,concept/body,concept/charity,concept/education,concept/faith,concept/guilt,concept/hope,concept/melancholy,concept/temptation,character/josiah_bounderby,character/stephen_blackpool"></span>
+<span class="atom-split" data-atom="chapter_75" data-title="Hard Times — Chapter 9" data-chapter="Chapter 75" data-kind="chapter" data-tags="archetype/innocent,motif/childhood,motif/death,motif/fire,motif/home,motif/love,motif/night,motif/rose,motif/sleep,motif/tears,motif/time,motif/well,concept/beauty,concept/body,concept/charity,concept/education,concept/faith,concept/guilt,concept/hope,concept/melancholy,concept/temptation,character/josiah_bounderby,character/stephen_blackpool,character/tom_gradgrind"></span>
 
 
 CHAPTER IX

@@ -8,30 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/the_judgment_of_england" data-author="Chesterton" data-workhref="works/the-judgment-of-england-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="the_judgment_of_england" data-title="The_Judgment_of_England" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# Il Giudizio dell'Inghilterra
-
-Il Giudizio dell'Inghilterra  
-
-"Mal se la cava la terra, preda di mali incalzanti,  
-dove la Ricchezza s'accumula e gli Uomini [[motifs/decay|deperiscono]]."  
-Così un tempo invano risuonò la nobile voce  
-sugli Ultimi Contadini erranti per la piana,  
-il Fato ha rovesciato l'[[forms/riddle|enigma]] e la rima,  
-mentre affonda il commercio innalzato su quel delitto,  
-le città sprecone si riempiono di vite disfatte,  
-cui la nostra [[concepts/madness|follia]] non lasciò che una gioia sola;  
-e l'ironia che sfolgora come il Giorno del Giudizio  
-vede gli Uomini accumularsi e la Ricchezza [[motifs/decay|deperire]].
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/the_judgment_of_england" data-author="Chesterton" data-workhref="works/the-judgment-of-england-(chesterton)" data-aliases="{&quot;the_judgment_of_england&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The_Judgment_of_England (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/decay,concept/madness,form/riddle"></span>

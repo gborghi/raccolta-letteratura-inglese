@@ -8,21 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/gkc_all_is_grist" data-author="Chesterton" data-workhref="works/gkc-all-is-grist-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="gkc_all_is_grist" data-title="All Is Grist" data-chapter="" data-kind="intro"></span>
-
-
-All Is Grist
-
-A Book of Essays, first published 1931
-
-By G.K.Chesterton
-
-Contents
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/gkc_all_is_grist" data-author="Chesterton" data-workhref="works/gkc-all-is-grist-(chesterton)" data-aliases="{&quot;gkc_all_is_grist&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="GKC All is Grist — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="motif/childhood,motif/home,motif/nature,motif/time,concept/education,concept/nature,concept/truth,concept/union,histref/dante,histref/puritanism,histref/renaissance,character/beatrice,character/nurse"></span>

@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [Some Words with a Mummy](/testi/poe/atomized/some_words_with_a_mummy#some_words_with_a_mummy)
+- [Some Words with a Mummy](/testi/poe/atomized/some_words_with_a_mummy#part--part_01)
 
 ## Parti / Parts
 

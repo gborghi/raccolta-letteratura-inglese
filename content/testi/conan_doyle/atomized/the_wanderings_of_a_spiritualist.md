@@ -8,40 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_wanderings_of_a_spiritualist" data-author="Conan Doyle" data-workhref="works/the-wanderings-of-a-spiritualist-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="the_wanderings_of_a_spiritualist" data-title="THE WANDERINGS OF A SPIRITUALIST" data-chapter="" data-kind="intro"></span>
-
-
-THE WANDERINGS OF A SPIRITUALIST
-On the Life Hereafter
-TO MY WIFE
-THIS MEMORIAL OF A [[motifs/journey|JOURNEY]] WHICH
-HER HELP AND PRESENCE CHANGED
-FROM A DUTY TO A PLEASURE
-A. C D.
-July 18, 1921.
-
-THE WANDERINGS OF A SPIRITUALIST
-CONTENTS
-CHAPTER I
-CHAPTER II
-CHAPTER III
-CHAPTER IV
-CHAPTER V
-CHAPTER VI
-CHAPTER VII
-CHAPTER VIII
-CHAPTER IX
-CHAPTER X
-CHAPTER XI
-CHAPTER XII
-CHAPTER XIII
-
-HOW THIS BOOK WAS WRITTEN.
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_wanderings_of_a_spiritualist" data-author="Conan Doyle" data-workhref="works/the-wanderings-of-a-spiritualist-(conan-doyle)" data-aliases="{&quot;the_wanderings_of_a_spiritualist&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="THE WANDERINGS OF A SPIRITUALIST — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="motif/ship,concept/spiritualism,setting/ship"></span>

@@ -54,9 +54,9 @@ tags:
 
 ## Capitoli / Chapters
 
-- [Part 1: THE HOMELESSNESS OF MAN](/testi/chesterton/atomized/whats_wrong#chapter_01_the_homelessness_of_man)
-- [Part 2: IMPERIALISM, OR THE MISTAKE ABOUT MAN](/testi/chesterton/atomized/whats_wrong#chapter_02_imperialism_or_the_mistake_abo)
-- [Part 3: FEMINISM, OR THE MISTAKE ABOUT WOMAN](/testi/chesterton/atomized/whats_wrong#chapter_03_feminism_or_the_mistake_about)
+- [Part 1: THE HOMELESSNESS OF MAN](/testi/chesterton/atomized/whats_wrong#chapter_05--part_01)
+- [Part 2: IMPERIALISM, OR THE MISTAKE ABOUT MAN](/testi/chesterton/atomized/whats_wrong#chapter_04_the_home_home_of_man)
+- [Part 3: FEMINISM, OR THE MISTAKE ABOUT WOMAN](/testi/chesterton/atomized/whats_wrong#chapter_04_the_home_home_of_man)
 - [Part 5: THE HOME OF MAN](/testi/chesterton/atomized/whats_wrong#chapter_04_the_home_home_of_man)
 
 

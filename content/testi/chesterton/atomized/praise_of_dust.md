@@ -8,56 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/praise_of_dust" data-author="Chesterton" data-workhref="works/praise-of-dust-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="praise_of_dust" data-title="The Praise Of Dust" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# lode della [[motifs/dust|polvere]]
-
-La Lode Della [[motifs/dust|Polvere]]  
-
-G. K. Chesterton  
-
-«Che dire della vile [[motifs/dust|polvere]]?» disse il predicatore.  
-E mi parve che il mondo intero si destasse,  
-la pietra morta visse sotto il mio piede,  
-e tutto il mio [[concepts/body|corpo]] parlò.  
-
-«Tu, che fai il [[archetypes/tyrant|tiranno]] alla [[motifs/dust|polvere]],  
-e ne calpesti il volto rugoso,  
-questa stella paziente che non ti scaglia  
-lontano nello spazio senza dimora.  
-
-«Scendi giù dal tuo polveroso santuario  
-a veder la [[motifs/dust|polvere]] viva,  
-i [[motifs/flowers|fiori]] che, finito il tuo sermone,  
-stanno ardendo in silenzio.  
-
-«Ricchi fiori bianchi e rossi come [[motifs/blood|sangue]]; pietre,  
-licheni che come [[motifs/fire|fuoco]] incrostano;  
-un baglior d'azzurro, un lampo d'oro,  
-la visione della [[motifs/dust|polvere]].  
-
-«Passa oltre tutto questo: finché giungi  
-dove, al margine d'una [[motifs/city|città]],  
-sotto un albero--lo conosco [[motifs/well|bene]]--  
-sotto la sporgenza d'un graticcio,  
-
-«Il sole cade su un capo bruno.  
-Anche tu, o freddo d'argilla,  
-mangiatore di pietre, forse udrai  
-le trombe di quel giorno  
-
-«quando Dio a tutti i suoi paladini  
-per il proprio splendore giurò  
-di fare un volto più bello del cielo,  
-di [[motifs/dust|polvere]] e nulla più.»
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/praise_of_dust" data-author="Chesterton" data-workhref="works/praise-of-dust-(chesterton)" data-aliases="{&quot;praise_of_dust&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Praise Of Dust" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/tyrant,motif/blood,motif/city,motif/dust,motif/fire,motif/flowers,motif/well,concept/body"></span>

@@ -7,245 +7,10 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_british_campaign_in_france_and_flanders_volume" data-author="Conan Doyle"></div>
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_british_campaign_in_france_and_flanders_volume" data-author="Conan Doyle" data-aliases="{&quot;the_british_campaign_in_france_and_flanders_volume&quot;:&quot;chapter_07--part_01&quot;,&quot;chapter_01&quot;:&quot;chapter_07--part_01&quot;,&quot;chapter_02&quot;:&quot;chapter_08--part_01&quot;,&quot;chapter_03&quot;:&quot;chapter_09--part_01&quot;,&quot;chapter_04&quot;:&quot;chapter_10--part_01&quot;,&quot;chapter_05&quot;:&quot;chapter_11--part_01&quot;,&quot;chapter_06&quot;:&quot;chapter_12--part_01&quot;}"></div>
 
 
-<span class="atom-split" data-atom="the_british_campaign_in_france_and_flanders_volume" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI" data-chapter="" data-kind="intro"></span>
-
-
-THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI
-CONTENTS
-
-
-
-<span class="atom-split" data-atom="chapter_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="concept/war_and_its_cost,form/history,histref/first_world_war,setting/france,setting/the_battlefield"></span>
-
-
-VOLUME I.
-PREFACE
-I. THE BREAKING OF THE PEACE
-II. THE OPENING OF THE WAR
-III. THE BATTLE OF MONS
-IV. THE BATTLE OF LE CATEAU
-V. THE BATTLE OF THE MARNE
-VI. THE BATTLE OF THE AISNE
-VII. THE LA BASSÉE — ARMENTIÈRES OPERATIONS (From October 11 to October 31, 1914)
-VIII. THE FIRST BATTLE OF YPRES (Up to the Action of Gheluvelt, October 31)
-IX. THE FIRST BATTLE OF YPRES (continued) (From the Action of Gheluvelt to the Winter Lull)
-X. A RETROSPECT AND GENERAL SUMMARY
-XI. THE WINTER LULL OF 1914
-THE END
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-VOLUME I.
-PREFAZIA
-I. LA ROVINA DELLA PACE
-II. INIZIO DELLA GUERRA
-III. BATTAGLIA DI MONS
-IV. BATTAGLIA DI LE CATEAU
-V. BATTAGLIA DELLA MARNE
-VI. BATTAGLIA DELL’AISNE
-VII. LA LAVA BASSEE – OPERAZIONI IN ARMENTIÈRES (dal 11 ottobre al 31 ottobre 1914)
-VIII. PRIMA BATTAGLIA DI YPRES (fino all’azione di Gheluvelt, 31 ottobre)
-IX. PRIMA BATTAGLIA DI YPRES (continuazione) (dall’azione di Gheluvelt alla tregua invernale)
-X. RIEPILOGO E SOMMARIO GENERALE
-XI. LA TREGUA INVERNALE DEL 1914
-Fine
-
-
-
-<span class="atom-split" data-atom="chapter_02" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 2" data-chapter="Chapter 02" data-kind="chapter" data-tags="concept/war_and_its_cost,form/history,histref/first_world_war,setting/france,setting/the_battlefield"></span>
-
-
-VOLUME II.
-PREFACE
-I. THE OPENING MONTHS OF 1915
-II. NEUVE CHAPELLE AND HILL 60
-III. THE SECOND BATTLE OF YPRES Stage I. The Gas Attack, April 22-30
-IV. THE SECOND BATTLE OF YPRES Stage II. The Bellewaarde Lines
-V. THE BATTLE OF RICHEBOURG FESTUBERT May 9-24
-VI. THE TRENCHES OF HOOGE
-VII. THE BATTLE OF LOOS The First Day — September 25
-VIII. THE BATTLE OF LOOS The Second Day — September 26
-IX. THE BATTLE OF LOOS From September 27 to the End of the Year
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-VOLUME II.
-PREFAZIA
-I. I primi mesi del 1915
-II. Neuve Chapelle e Hill 60
-III. La seconda battaglia di Ypres – Fase I: L’attacco al gas, 22-30 aprile
-IV. La seconda battaglia di Ypres – Fase II: Le linee di Bellewaarde
-V. La battaglia di Richbourg-Festubert, 9-24 maggio
-VI. Le trincee di Hooge
-VII. La battaglia di Loos – Primo giorno, 25 settembre
-VIII. La battaglia di Loos – Secondo giorno, 26 settembre
-IX. La battaglia di Loos: Dal 27 settembre alla fine dell’anno
-
-
-
-<span class="atom-split" data-atom="chapter_03" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 3" data-chapter="Chapter 03" data-kind="chapter" data-tags="concept/war_and_its_cost,form/history,histref/first_world_war,setting/france,setting/the_battlefield"></span>
-
-
-VOLUME III.
-PREFACE
-I. JANUARY TO JULY 1916
-II. THE BATTLE OF THE SOMME Attack of the Seventh and Eighth Corps on Gommecourt, Serre, and Beaumont Hamel
-III. THE BATTLE OF THE SOMME Attack of the Tenth and Third Corps, July 1, 1916
-IV. THE BATTLE OF THE SOMME The Attack of the Fifteenth and Thirteenth Corps, July 1, 1916
-V. THE BATTLE OF THE SOMME From July 2 to July 14, 1916
-VI. THE BATTLE OF THE SOMME The Breaking of the Second Line. July 14, 1916
-VII. THE BATTLE OF THE SOMME July 14 to July 31
-VIII. THE BATTLE OF THE SOMME The Operations of Gough’s Army upon the Northern Flank up to September 15
-IX. THE BATTLE OF THE SOMME August 1 to September 15
-X. THE BATTLE OF THE SOMME Breaking of the Third Line, September 15
-XI. THE GAINING OF THE THIEPVAL RIDGE
-XII. THE BATTLE OF THE SOMME From September 15 to the Battle of the Ancre
-XIII. THE BATTLE OF THE ANCRE November 13, 1916
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-VOLUME III.
-PREFAZIA
-I. Gennaio a luglio 1916
-II. LA BATTAGLIA DEL SOMME: L’attacco dei Settimo e Ottavo Corpo su Gommecourt, Serre e Beaumont Hamel
-III. LA BATTAGLIA DEL SOMME: L’attacco del Decimo e Terzo Corpo, 1° luglio 1916
-IV. LA BATTAGLIA DEL SOMME: L’attacco del Quindicesimo e Tredicesimo Corpo, 1° luglio 1916
-V. LA BATTAGLIA DEL SOMME: Dal 2 al 14 luglio 1916
-VI. LA BATTAGLIA DEL SOMME: La rottura della seconda linea, 14 luglio 1916
-VII. LA BATTAGLIA DEL SOMME: Dal 14 al 31 luglio 1916
-VIII. LA BATTAGLIA DEL SOMME: Le operazioni dell’esercito di Gough sul fronte settentrionale fino al 15 settembre
-IX. LA BATTAGLIA DEL SOMME: Dal 1° agosto al 15 settembre 1916
-X. LA BATTAGLIA DEL SOMME: La rottura della terza linea, 15 settembre 1916
-XI. L’occupazione della cresta di Thiepval
-XII. LA BATTAGLIA DEL SOMME: Dal 15 settembre alla battaglia dell’Ancre
-XIII. LA BATTAGLIA DELL’ANCRE: 13 novembre 1916
-
-
-
-<span class="atom-split" data-atom="chapter_04" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 4" data-chapter="Chapter 04" data-kind="chapter" data-tags="concept/war_and_its_cost,form/history,histref/first_world_war,setting/france,setting/the_battlefield"></span>
-
-
-VOLUME IV.
-PREFACE
-I. THE GERMAN RETREAT UPON THE ARRAS-SOISSONS FRONT
-II. THE BATTLE OF ARRAS April 9 to April 23, 1917
-III. OPERATIONS IN THE ARRAS SECTOR FROM APRIL 23 ONWARDS
-IV. THE BATTLE OF MESSINES June 7, 1917
-V. OPERATIONS FROM JUNE 10 TO JULY 31
-VI. THE THIRD BATTLE OF YPRES July 31, 1917
-VII. THE THIRD BATTLE OF YPRES August 1 to September 6
-VIII. THE THIRD BATTLE OF YPRES September 6 to October 3, 1917
-IX. THE THIRD BATTLE OF YPRES October 4 to November 10, 1917
-X. THE BATTLE OF CAMBRAI First Phase of Battle, November 20
-XI. THE BATTLE OF CAMBRAI Second Phase of Battle, November 30
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-VOLUME IV.
-PREFAZIA
-I. LA RETRATTATA TERRITORIALE TEDESCA SUL Fronte di Arras-Soissons
-II. LA BATTAGLIA DI ARRAS – Dal 9 al 23 aprile 1917
-III OPERAZIONI NEL SETTORE DI ARRAS A PARTIRE DAL 23 APRILE
-IV. LA BATTAGLIA DI MESSINES – 7 giugno 1917
-V. OPERAZIONI DALL’10 GIUGNO AL 31 LUGLIO
-VI. LA TERZA BATTAGLIA DI YPRES – 31 luglio 1917
-VII. LA TERZA BATTAGLIA DI YPRES – Dal 1° agosto al 6 settembre 1917
-VIII. LA TERZA BATTAGLIA DI YPRES – Dal 6 settembre al 3 ottobre 1917
-IX. LA TERZA BATTAGLIA DI YPRES – Dal 4 ottobre al 10 novembre 1917
-X. LA BATTAGLIA DI CAMBRAI – Prima fase, 20 novembre
-XI. LA BATTAGLIA DI CAMBRAI – Seconda fase, 30 novembre
-
-
-
-<span class="atom-split" data-atom="chapter_05" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 5" data-chapter="Chapter 05" data-kind="chapter" data-tags="concept/war_and_its_cost,form/history,histref/first_world_war,setting/france,setting/the_battlefield"></span>
-
-
-VOLUME V.
-PREFACE
-I. EVENTS UPON THE BRITISH FRONT UP TO MARCH 21, 1918
-II. THE SECOND BATTLE OF THE SOMME Attack upon the Seventeenth and Sixth Corps
-III. THE SECOND BATTLE OF THE SOMME Attack on the Fourth and Fifth Corps
-IV. THE SECOND BATTLE OF THE SOMME Attack upon the Fifth Army, March 2
-V. THE SECOND BATTLE OF THE SOMME The Retreat of the Seventh and Nineteenth Corps
-VI. THE SECOND BATTLE OF THE SOMME The Retreat of the Eighteenth Corps, March 21-29
-VII. THE SECOND BATTLE OF THE SOMME The Retreat of the Third Corps
-VIII. THE SOMME FRONT FROM APRIL 1 ONWARDS
-IX. THE BATTLE OF THE LYS April 9-12
-X. THE BATTLE OF THE LYS April 13 to May 8
-XI. THE BATTLES OF THE CHEMIN DES DAMES AND OF THE ARDRES May 27 to June 2
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-VOLUME V.  
-PREFAZIA  
-I. AVVENIMENTI SUL Fronte Britannico Fino al 21 Marzo 1918  
-II. LA SECONDA BATTAGLIA DEL SOMME: L’Attacco ai Sedicesimo e Sesto Corpi d’Armata  
-III. LA SECONDA BATTAGLIA DEL SOMME: L’Attacco ai Quarto e Quinto Corpi d’Armata  
-IV. LA SECONDA BATTAGLIA DEL SOMME: L’Attacco all’Quinta Armata, 2 marzo  
-V. LA SECONDA BATTAGLIA DEL SOMME: La Ritirata del Settimo e Diciannovesimo Corpo d’Armata  
-VI. LA SECONDA BATTAGLIA DEL SOMME: La Ritirata dell’Ottavo Corpo d’Armata, 21-29 marzo  
-VII. LA SECONDA BATTAGLIA DEL SOMME: La Ritirata del Terzo Corpo d’Armata  
-VIII. IL FRONTE DEL SOMME DALL’1 APRILE IN POI  
-IX. LA BATTAGLIA DEL LYS, 9-12 aprile  
-X. LA BATTAGLIA DEL LYS, dal 13 aprile al 8 maggio  
-XI. LE BATTAGLIE DEL CHEMIN DES DAMES E DELL’ARDRES, dal 27 maggio al 2 giugno
-
-
-
-<span class="atom-split" data-atom="chapter_06" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 6" data-chapter="Chapter 06" data-kind="chapter" data-tags="concept/war_and_its_cost,form/history,histref/first_world_war,setting/france,setting/the_battlefield"></span>
-
-
-VOLUME VI.
-I. THE OPENING OPERATIONS From July 1 to August 8, 191
-II. ATTACK OF RAWLINSON’S FOURTH ARMY The Battle of Amiens, August 8–22
-III. CONTINUATION OF THE OPERATIONS OF RAWLINSON’S FOURTH ARMY From August 22 to the Battle of the Hindenburg Line, September 29
-IV. THE ATTACK OF BYNG’S THIRD ARMY August 21, 1918, to September 29, 1918
-V. THE ADVANCE OF HORNE’S FIRST ARMY From August 26 to September 27
-VI. THE OPERATIONS OF RAWLINSON’S FOURTH ARMY From the Battle of the Hindenburg Line (September 29) to the Battle of the Selle, October 17
-VII. THE OPERATIONS OF RAWLINSON’S FOURTH ARMY From the Battle of the Selle, October 17, to the end
-VIII. OPERATIONS OF BYNG’S THIRD ARMY From the Battle of the Hindenburg Line (September 29) to the Battle of the Selle (October 17)
-IX. OPERATIONS OF BYNG’S THIRD ARMY From the Battle of the Selle, October 12, to the end
-X. THE ADVANCE OF HORNE’S FIRST ARMY From September 27 to the end
-XI. OPERATIONS OF THE SECOND AND FIFTH ARMIES September 28 — November 11
-XII. THE END
-APPENDIX
-
-TO GENERAL SIR WILLIAM ROBERTSON THIS CHRONICLE OF THE GREAT WAR
-IN WHICH HE RENDERED SUCH INVALUABLE SERVICE TO HIS COUNTRY IS DEDICATED
-Map to illustrate the British Campaign in France and Flanders, 1914
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-VOLUME VI.
-I. LE OPERAZIONI INIZIALI Dal 1° luglio all’8 agosto 1918
-II. L’ATTACCO DELLA QUARTA ARMA DI RAWLINSON La battaglia di Amiens, dall’8 al 22 agosto
-III. PROSEGUIMENTO DELLLE OPERAZIONI DELLA QUARTA ARMA DI RAWLINSON Dal 22 agosto alla battaglia della Linea Hindenburg, il 29 settembre
-IV. L’ATTACCO DELLA TERZA ARMA DI BYNG Dal 21 agosto al 29 settembre 1918
-V. L’avanzata DELLA PRIMA ARMA DI HORNE Dal 26 agosto al 27 settembre
-VI. LE OPERAZIONI DELLA QUARTA ARMA DI RAWLINSON Dalla battaglia della Linea Hindenburg (29 settembre) alla battaglia del Selle, il 17 ottobre
-VII. LE OPERAZIONI DELLA QUARTA ARMA DI RAWLINSON Dalla battaglia del Selle (17 ottobre) fino alla fine
-VIII. LE OPERAZIONI DELLA TERZA ARMA DI BYNG Dalla battaglia della Linea Hindenburg (29 settembre) alla battaglia del Selle (17 ottobre)
-IX. LE OPERAZIONI DELLA TERZA ARMA DI BYNG Dalla battaglia del Selle (12 ottobre) fino alla fine
-X. L’avanzata DELLA PRIMA ARMA DI HORNE Dal 27 settembre fino alla fine
-XI. LE OPERAZIONI DELLA SECONDA E DELLA QUINTA ARMA Dal 28 settembre al 11 novembre
-XII. LA FINALE
-APPENDICE
-
-A Sir William Robertson, generale: questa cronaca della Grande Guerra, nella quale egli ha reso servizi inestimabili al suo paese, è dedicata a lui.  
-Mappa per illustrare la campagna britannica in Francia e Fiandra nel 1914.
-
-
-
-<span class="atom-split" data-atom="chapter_07--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 1 (part 1)" data-chapter="Chapter 07" data-kind="excerpt" data-tags="concept/war_and_its_cost,concept/history,form/history,form/nonfiction,histref/first_world_war"></span>
+<span class="atom-split" data-atom="chapter_07--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 1 (part 1)" data-chapter="Chapter 07" data-kind="excerpt" data-tags="concept/war_and_its_cost,concept/history,form/history,form/nonfiction,histref/first_world_war,setting/france,setting/the_battlefield"></span>
 
 
 VOLUME I.
@@ -2464,7 +2229,7 @@ La fine
 
 
 
-<span class="atom-split" data-atom="chapter_08--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 2 (part 1)" data-chapter="Chapter 08" data-kind="excerpt" data-tags="concept/war_and_its_cost,concept/endurance,concept/courage,form/history,form/nonfiction,histref/first_world_war,setting/france"></span>
+<span class="atom-split" data-atom="chapter_08--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 2 (part 1)" data-chapter="Chapter 08" data-kind="excerpt" data-tags="concept/war_and_its_cost,concept/endurance,concept/courage,form/history,form/nonfiction,histref/first_world_war,setting/france,setting/the_battlefield"></span>
 
 
 VOLUME II.
@@ -3213,7 +2978,7 @@ Sir Douglas Haig, che gli succedette al comando supremo, era senza dubbio l’uo
 
 
 
-<span class="atom-split" data-atom="chapter_09--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 3 (part 1)" data-chapter="Chapter 09" data-kind="excerpt" data-tags="concept/war_and_its_cost,concept/history,form/history,histref/first_world_war,setting/france,character/sir_arthur_conan_doyle"></span>
+<span class="atom-split" data-atom="chapter_09--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 3 (part 1)" data-chapter="Chapter 09" data-kind="excerpt" data-tags="concept/war_and_its_cost,concept/history,form/history,histref/first_world_war,setting/france,character/sir_arthur_conan_doyle,setting/the_battlefield"></span>
 
 
 VOLUME III.
@@ -4284,7 +4049,7 @@ And now as the year drew to its close, Germany, wounded and weary, saw as she gl
 
 
 
-<span class="atom-split" data-atom="chapter_10--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 4 (part 1)" data-chapter="Chapter 10" data-kind="excerpt" data-tags="concept/war_and_its_cost,concept/history,concept/heroism,form/history,histref/first_world_war,setting/france,character/sir_arthur_conan_doyle"></span>
+<span class="atom-split" data-atom="chapter_10--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 4 (part 1)" data-chapter="Chapter 10" data-kind="excerpt" data-tags="concept/war_and_its_cost,concept/history,concept/heroism,form/history,histref/first_world_war,setting/france,character/sir_arthur_conan_doyle,setting/the_battlefield"></span>
 
 
 VOLUME IV.
@@ -5198,7 +4963,7 @@ La Battaglia di Cambrai pose di fatto fine ai combattimenti del 1917, sebbene si
 
 
 
-<span class="atom-split" data-atom="chapter_11--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 5 (part 1)" data-chapter="Chapter 11" data-kind="excerpt" data-tags="motif/battlefield_2,concept/war_and_its_cost,concept/heroism_courage,concept/endurance,concept/nationalism_and_patriotism,concept/comradeship,concept/history,form/history,histref/first_world_war,setting/battlefield,setting/france"></span>
+<span class="atom-split" data-atom="chapter_11--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 5 (part 1)" data-chapter="Chapter 11" data-kind="excerpt" data-tags="motif/battlefield_2,concept/war_and_its_cost,concept/heroism_courage,concept/endurance,concept/nationalism_and_patriotism,concept/comradeship,concept/history,form/history,histref/first_world_war,setting/battlefield,setting/france,setting/the_battlefield"></span>
 
 
 VOLUME V.
@@ -6206,7 +5971,7 @@ A quell’ora, sembrava che le possibilità degli Alleati fossero al punto più 
 
 
 
-<span class="atom-split" data-atom="chapter_12--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 6 (part 1)" data-chapter="Chapter 12" data-kind="excerpt" data-tags="motif/battlefield_2,concept/war_and_its_cost,concept/heroism_courage,concept/endurance,concept/nationalism_and_patriotism,concept/comradeship,form/history,histref/first_world_war,setting/battlefield,setting/france,character/ferdinand_foch"></span>
+<span class="atom-split" data-atom="chapter_12--part_01" data-title="THE BRITISH CAMPAIGN IN FRANCE AND FLANDERS VOLUMES I-VI — Volume 6 (part 1)" data-chapter="Chapter 12" data-kind="excerpt" data-tags="motif/battlefield_2,concept/war_and_its_cost,concept/heroism_courage,concept/endurance,concept/nationalism_and_patriotism,concept/comradeship,form/history,histref/first_world_war,setting/battlefield,setting/france,character/ferdinand_foch,setting/the_battlefield"></span>
 
 
 VOLUME VI.

@@ -35,7 +35,7 @@ tags:
 
 ## Testo / Text
 
-- [Landor's Cottage](/testi/poe/atomized/landor_s_cottage#landor_s_cottage)
+- [Landor's Cottage](/testi/poe/atomized/landor_s_cottage#part--part_01)
 
 ## Parti / Parts
 

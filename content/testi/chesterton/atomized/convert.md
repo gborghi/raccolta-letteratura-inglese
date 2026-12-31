@@ -8,35 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/convert" data-author="Chesterton" data-workhref="works/convert-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="convert" data-title="The Convert" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-IL CONVERTITO  
-
-Dopo un istante in cui chinai il capo  
-e il mondo intero si rovesciò e tornò diritto,  
-e sbucai dove la vecchia [[motifs/road|strada]] splendeva bianca,  
-percorsi le vie e udii ciò che gli uomini dicevano,  
-foreste di lingue, come [[motifs/autumn|autunnali]] [[motifs/leaves|foglie]] non ancora cadute,  
-non prive d'incanto ma strane e lievi;  
-vecchi enigmi e nuovi credi, non per dispetto  
-ma dolcemente, come si sorride intorno ai morti.  
-
-I savi hanno cento mappe da offrire  
-che tracciano il loro cosmo strisciante come un albero,  
-scuotono la ragione attraverso molti setacci  
-che trattengono la sabbia e lasciano andar l'oro:  
-e tutte queste cose per me son meno che [[motifs/dust|polvere]]  
-perché il mio nome è Lazzaro e io vivo.  
-
---G. K. Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/convert" data-author="Chesterton" data-workhref="works/convert-(chesterton)" data-aliases="{&quot;convert&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Convert" data-chapter="part 01" data-kind="excerpt" data-tags="motif/autumn,motif/dust,motif/leaves,motif/road"></span>

@@ -8,45 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/aristocrat" data-author="Chesterton" data-workhref="works/aristocrat-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="aristocrat" data-title="The Aristocrat" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-L’aristocratico  
-
-(Raccolta del 1915)  
-
-G. K. Chesterton  
-
-Il Diavolo è un gentiluomo e vi invita a trascorrere del tempo  
-nella sua piccola dimora, che si trova in quel posto lì, non è lontano.  
-Dicono che le attività che offre siano meravigliose: c’è sempre qualcosa di nuovo,  
-scenette fatate, imprese spaventose che solo lui può compiere.
-Può sparare ai cherubini alati se volano nella sua proprietà,  
-oppure pescare con le sirene come esca.
-È salito tra le innumerevoli [[motifs/stars|stelle]] del cielo,  
-ha soffiato nel suo trombone sopra l’orizzonte,  
-e ha conquistato la stellata [[motifs/crown|corona]] di Dio stesso, mettendola poi su uno scaffale.
-Ma il Diavolo è un gentiluomo: non si vanta mai.  
-
-O chiudi gli occhi, spezza il cuore, taglia via una mano.
-Perde la tua [[motifs/love|amore]], rasati la testa. Ma non andare a stare  
-In quel luogo chiamato “What’sitsname”, dove le persone sono ricche e intelligenti;  
-In quella casa d’oro e bella, dove tutto peggiora per sempre.
-Ci sono cose che non devi sapere. Anche se vivi e muori invano.
-Ci sono anime più stanche di piaceri di quanto tu sia stanco di [[motifs/pain|dolore]].
-C’è un gioco crudele, giocato dietro porte nascoste.
-Dove il “folle” rimane per sempre. E l’aprile non arriva mai più.
-Dove lo splendore del giorno diventa più cupo della notte.
-E la vita appassisce, come un avvoltoio che un tempo era una allodola.
-Ed è quel “Diavolo Blu”. Che un tempo era un “Uccello Blu”.
-Perché il Diavolo è un gentiluomo. E non mantiene mai le sue promesse.
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/aristocrat" data-author="Chesterton" data-workhref="works/aristocrat-(chesterton)" data-aliases="{&quot;aristocrat&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Aristocrat" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/fool,motif/crown,motif/love,motif/pain,motif/stars"></span>

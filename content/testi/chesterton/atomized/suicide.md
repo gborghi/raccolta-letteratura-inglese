@@ -8,52 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/suicide" data-author="Chesterton" data-workhref="works/suicide-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="suicide" data-title="A Ballade of Suicide" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Ballata del [[concepts/suicide|Suicidio]]  
-
-La forca nel mio [[motifs/garden|giardino]], dice la gente,  
-è nuova e linda e di giusta altezza;  
-annodo il cappio con mano esperta  
-come chi s'annoda la cravatta per un ballo;  
-ma proprio mentre tutti i vicini--sul muro--  
-traggono un lungo respiro per gridare "Urrà!"  
-il più strano capriccio m'ha colto. . . . Dopotutto  
-credo che oggi non m'impiccherò.  
-
-Domani è il [[motifs/time|momento]] in cui riscuoto la paga--  
-la spada di mio zio pende nell'atrio--  
-vedo una nuvoletta tutta rosa e grigia--  
-forse la madre del Rettore NON verrà in visita--  
-mi pare d'aver sentito dal signor Gall  
-che i funghi si potrebbero cuocere in altro modo--  
-non ho mai letto le opere di Giovenale--  
-credo che oggi non m'impiccherò.  
-
-Il mondo avrà un altro giorno di bucato;  
-i decadenti [[motifs/decay|decadono]]; i pedanti stancano;  
-e H.G. Wells ha scoperto che i bimbi giocano,  
-e Bernard [[works/shaw-(chesterton)|Shaw]] scoprì che strillano;  
-i razionalisti si fanno razionali--  
-e tra folti boschi si trova un ruscello smarrito,  
-tanto segreto che il cielo stesso pare piccolo--  
-credo che oggi non m'impiccherò.  
-
-ENVOI  
-Principe, odo la tromba di Germinale,  
-i tumbrel arrancano su per la via terribile;  
-anche oggi il tuo capo regale può cadere--  
-credo che oggi non m'impiccherò.  
-
--- G.K. Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/suicide" data-author="Chesterton" data-workhref="works/suicide-(chesterton)" data-aliases="{&quot;suicide&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="A Ballade of Suicide" data-chapter="part 01" data-kind="excerpt" data-tags="motif/decay,motif/garden,motif/time,concept/suicide"></span>

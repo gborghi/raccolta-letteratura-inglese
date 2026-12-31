@@ -26,7 +26,7 @@ tags:
 
 ## Testo / Text
 
-- [DEDICATION.](/testi/belloc/atomized/a_moral_alphabet#story_01_dedication)
+- [DEDICATION.](/testi/belloc/atomized/a_moral_alphabet#story_02_the_alphabet--part_01)
 
 ## Connections
 

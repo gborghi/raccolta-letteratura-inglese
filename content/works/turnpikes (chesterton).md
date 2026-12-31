@@ -39,7 +39,7 @@ tags:
 
 ## Testo / Text
 
-- [turnpikes](/testi/chesterton/atomized/turnpikes#turnpikes)
+- [turnpikes](/testi/chesterton/atomized/turnpikes#part--part_01)
 
 ## Parti / Parts
 

@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [leisure-state](/testi/chesterton/atomized/leisure-state#leisure-state)
+- [leisure-state](/testi/chesterton/atomized/leisure-state#part--part_01)
 
 ## Parti / Parts
 

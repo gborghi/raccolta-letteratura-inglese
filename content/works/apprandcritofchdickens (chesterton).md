@@ -162,7 +162,7 @@ tags:
 
 ## Testo / Text
 
-- [ApprAndCritOfChDickens](/testi/chesterton/atomized/apprandcritofchdickens#apprandcritofchdickens)
+- [ApprAndCritOfChDickens](/testi/chesterton/atomized/apprandcritofchdickens#chapter_01_page--part_01)
 
 ## Connections
 

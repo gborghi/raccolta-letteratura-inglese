@@ -7,29 +7,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_great_keinplatz_experiment_and_other_tales_of" data-author="Conan Doyle"></div>
-
-
-<span class="atom-split" data-atom="the_great_keinplatz_experiment_and_other_tales_of" data-title="THE GREAT KEINPLATZ EXPERIMENT AND OTHER TALES OF TWILIGHT AND THE UNSEEN" data-chapter="" data-kind="intro"></span>
-
-
-THE GREAT KEINPLATZ EXPERIMENT AND OTHER TALES OF TWILIGHT AND THE UNSEEN
-CONTENTS
-THE BROWN HAND
-THE USHER OF LEA HOUSE SCHOOL
-B. 24
-THE GREAT KEINPLATZ EXPERIMENT
-CYPRIAN OVERBECK WELLS
-A LITERARY MOSAIC
-PLAYING WITH FIRE
-THE RING OF THOTH
-THE LOS AMIGOS FIASCO
-HOW IT HAPPENED
-LOT NO. 249
-DE PROFUNDIS
-THE LIFT
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_great_keinplatz_experiment_and_other_tales_of" data-author="Conan Doyle" data-aliases="{&quot;the_great_keinplatz_experiment_and_other_tales_of&quot;:&quot;story_01_the_brown_hand&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_the_brown_hand" data-title="THE GREAT KEINPLATZ EXPERIMENT AND OTHER TALES OF TWILIGHT AND THE UNSEEN — THE BROWN HAND" data-chapter="THE BROWN HAND" data-kind="story" data-tags="motif/ghosts,motif/hands,concept/the_supernatural,concept/the_uncanny,form/short_story,setting/rural_england"></span>

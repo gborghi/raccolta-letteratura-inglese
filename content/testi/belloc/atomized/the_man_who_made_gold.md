@@ -8,45 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_man_who_made_gold" data-author="Belloc" data-workhref="works/the-man-who-made-gold-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_man_who_made_gold" data-title="The Man Who Made Gold" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-PROLOGUE
-
-CHAPTER I
-
-CHAPTER II
-
-CHAPTER III
-
-CHAPTER IV
-
-CHAPTER V
-
-CHAPTER VI
-
-CHAPTER VII
-
-CHAPTER VIII
-
-CHAPTER IX
-
-CHAPTER X
-
-CHAPTER XI
-
-CHAPTER XII
-
-CHAPTER XIII
-
-CHAPTER XIV
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_man_who_made_gold" data-author="Belloc" data-workhref="works/the-man-who-made-gold-(belloc)" data-aliases="{&quot;the_man_who_made_gold&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="The Man Who Made Gold — Chapter 15" data-chapter="Chapter 01" data-kind="chapter" data-tags="motif/money_gold,concept/economics,concept/capitalism,form/novel,form/satire,setting/oxford"></span>

@@ -8,42 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/childsnow" data-author="Chesterton" data-workhref="works/childsnow-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="childsnow" data-title="A Child of the Snows" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Un [[archetypes/child|Bambino]] delle Nevi  
-
--------------------------------------------------------------  
-
-S'ode un [[forms/hymn|inno]] quando i vetri sono appannati,  
-e mai prima né dopo,  
-quando le notti sono forti d'una lunga tenebra,  
-e il buio è vivo di pioggia.  
-
-Mai sappiamo se non nel nevischio e nella [[motifs/snow|neve]],  
-il luogo dove sono i grandi fuochi,  
-che il grembo della terra è un'allegria furente  
-e il cuore della terra una stella.  
-
-E di [[motifs/night|notte]] giungiamo all'antica locanda  
-dove il [[archetypes/child|bambino]] è avvolto nel [[motifs/frost|gelo]],  
-seguiamo i passi dove tutte le anime s'incontrano  
-alla locanda in capo al mondo.  
-
-Gli dèi giacciono morti dove le [[motifs/leaves|foglie]] giacciono rosse,  
-poiché la fiamma del sole è volata via,  
-gli dèi giacciono freddi dove le [[motifs/leaves|foglie]] giacciono d'oro,  
-e un [[archetypes/child|Bambino]] viene avanti solo.  
-- G.K. Chesterton
-
--------------------------------------------------------------
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/childsnow" data-author="Chesterton" data-workhref="works/childsnow-(chesterton)" data-aliases="{&quot;childsnow&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="A Child of the Snows" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/child,motif/frost,motif/leaves,motif/night,motif/snow,form/hymn"></span>

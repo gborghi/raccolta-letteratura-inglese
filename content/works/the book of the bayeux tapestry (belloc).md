@@ -38,7 +38,7 @@ tags:
 
 ## Testo / Text
 
-- [The Book of the Bayeux Tapestry](/testi/belloc/atomized/the_book_of_the_bayeux_tapestry#the_book_of_the_bayeux_tapestry)
+- [The Book of the Bayeux Tapestry](/testi/belloc/atomized/the_book_of_the_bayeux_tapestry#story_01_introduction--part_01)
 
 ## Connections
 

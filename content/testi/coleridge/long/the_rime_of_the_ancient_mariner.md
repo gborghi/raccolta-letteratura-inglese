@@ -8,13 +8,7 @@ tags:
   - author/Coleridge
 ---
 
-<div class="atom-reader" data-work="testi/coleridge/long/the_rime_of_the_ancient_mariner" data-author="Coleridge" data-workhref="works/the-rime-of-the-ancient-mariner-(coleridge)"></div>
-
-
-<span class="atom-split" data-atom="the_rime_of_the_ancient_mariner" data-title="THE RIME OF THE ANCIENT MARINER" data-chapter="" data-kind="intro"></span>
-
-
-
+<div class="atom-reader" data-work="testi/coleridge/long/the_rime_of_the_ancient_mariner" data-author="Coleridge" data-workhref="works/the-rime-of-the-ancient-mariner-(coleridge)" data-aliases="{&quot;the_rime_of_the_ancient_mariner&quot;:&quot;section_00_argument&quot;}"></div>
 
 
 <span class="atom-split" data-atom="section_00_argument" data-title="The Rime of the Ancient Mariner — Argument" data-chapter="argument" data-kind="section" data-tags="motif/ship,setting/ship,character/ancient_mariner"></span>

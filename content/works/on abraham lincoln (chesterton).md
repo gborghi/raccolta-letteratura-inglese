@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [On_Abraham_Lincoln](/testi/chesterton/atomized/on_abraham_lincoln#on_abraham_lincoln)
+- [On_Abraham_Lincoln](/testi/chesterton/atomized/on_abraham_lincoln#part--part_01)
 
 ## Parti / Parts
 

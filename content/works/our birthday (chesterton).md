@@ -29,7 +29,7 @@ tags:
 
 ## Testo / Text
 
-- [Our_Birthday](/testi/chesterton/atomized/our_birthday#our_birthday)
+- [Our_Birthday](/testi/chesterton/atomized/our_birthday#part--part_01)
 
 ## Parti / Parts
 

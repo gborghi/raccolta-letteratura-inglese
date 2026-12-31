@@ -7,13 +7,7 @@ tags:
   - author/Keats
 ---
 
-<div class="atom-reader" data-work="testi/keats/long/endymion" data-author="Keats"></div>
-
-
-<span class="atom-split" data-atom="endymion" data-title="Endymion - A Poetic Romance" data-chapter="" data-kind="intro"></span>
-
-
-
+<div class="atom-reader" data-work="testi/keats/long/endymion" data-author="Keats" data-aliases="{&quot;endymion&quot;:&quot;section_01_book_i&quot;}"></div>
 
 
 <span class="atom-split" data-atom="section_01_book_i" data-title="Endymion — Book I" data-chapter="book i" data-kind="section" data-tags="archetype/child,archetype/damsel,archetype/innocent,archetype/king,archetype/shadow,motif/autumn,motif/bees,motif/bells,motif/blood,motif/cave,motif/city,motif/crown,motif/dawn,motif/death,motif/dreams,motif/fire,motif/flowers,motif/ghosts,motif/grave,motif/hill,motif/home,motif/lamb,motif/leaves,motif/lion,motif/love,motif/memory,motif/mirror,motif/moon,motif/nature,motif/night,motif/nightingale,motif/pain,motif/river,motif/rose,motif/silence,motif/sleep,motif/soul,motif/spring,motif/stars,motif/summer,motif/swallow,motif/tears,motif/time,motif/water,motif/well,motif/wind,motif/winter,concept/ambition,concept/beauty,concept/body,concept/fear,concept/freedom,concept/friendship,concept/grotesque,concept/history,concept/honour,concept/hope,concept/madness,concept/melancholy,concept/nature,concept/pride,concept/self,concept/truth,concept/wonder,form/history,form/novel,setting/mountains,character/apollo,character/chorus,character/endymion,character/lucifer,character/nurse,character/speed,character/venus"></span>

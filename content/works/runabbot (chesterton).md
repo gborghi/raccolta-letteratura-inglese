@@ -41,7 +41,7 @@ tags:
 
 ## Testo / Text
 
-- [runabbot](/testi/chesterton/atomized/runabbot#runabbot)
+- [runabbot](/testi/chesterton/atomized/runabbot#part--part_01)
 
 ## Parti / Parts
 

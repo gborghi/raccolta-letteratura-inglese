@@ -8,29 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_green_flag_and_other_stories" data-author="Conan Doyle" data-workhref="works/the-green-flag-and-other-stories-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="the_green_flag_and_other_stories" data-title="THE GREEN FLAG AND OTHER STORIES" data-chapter="" data-kind="intro"></span>
-
-
-THE GREEN [[motifs/flag|FLAG]] AND OTHER STORIES
-CONTENTS
-THE GREEN [[motifs/flag|FLAG]]
-[[characters/captain-sharkey|CAPTAIN SHARKEY]].
-HOW THE GOVERNOR OF SAINT KITT’S CAME HOME.
-THE DEALINGS OF [[characters/captain-sharkey|CAPTAIN SHARKEY]] WITH STEPHEN CRADDOCK
-HOW COPLEY BANKS SLEW [[characters/captain-sharkey|CAPTAIN SHARKEY]]
-THE CROXLEY MASTER
-THE LORD OF CHATEAU NOIR
-THE STRIPED CHEST
-A SHADOW BEFORE
-THE KING OF THE FOXES
-THE THREE CORRESPONDENTS
-THE DEBUT OF BIMBASHI JOYCE
-A FOREIGN OFFICE ROMANCE
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_green_flag_and_other_stories" data-author="Conan Doyle" data-workhref="works/the-green-flag-and-other-stories-(conan-doyle)" data-aliases="{&quot;the_green_flag_and_other_stories&quot;:&quot;story_01_the_green_flag&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_the_green_flag" data-title="THE GREEN FLAG AND OTHER STORIES — THE GREEN FLAG" data-chapter="THE GREEN FLAG" data-kind="story" data-tags="archetype/rebel,archetype/villain,motif/blood,motif/flag,concept/honour,setting/ireland"></span>

@@ -16,7 +16,7 @@ To Mr. Samuel Bowlers and Mrs. Bowles · To Mr. Samuel Bowlers and Mrs. Bowles �
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="archetype/christ_figure,motif/the_grave,motif/bees,motif/bread_and_wine_eucharist,motif/death,concept/love_divine,concept/humility,concept/self_sacrifice,concept/grace_and_redemption,form/lyric,form/letter,histref/christianity,character/christ,cluster/grace_and_redemption,cluster/humility,cluster/bread_and_wine_eucharist"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_1" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="archetype/christ_figure,motif/the_grave,motif/bees,motif/bread_and_wine_eucharist,motif/death,concept/love_divine,concept/humility,concept/self_sacrifice,concept/grace_and_redemption,form/lyric,form/letter,histref/christianity,character/christ,cluster/grace_and_redemption,cluster/humility,cluster/bread_and_wine_eucharist"></span>
 
 
 Perhaps you think me stooping! I'm not ashamed of that! [[characters/christ|Christ]] stooped until he touched the [[motifs/grave|grave]]! Do those at sacrament Commemorate dishonor— Or [[motifs/love|love]], annealed of [[motifs/love|love]], Until it bend as low as [[motifs/death|death]] Re-royalized above?

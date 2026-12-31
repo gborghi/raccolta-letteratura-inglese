@@ -8,49 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_hedge_and_the_horse" data-author="Belloc" data-workhref="works/the-hedge-and-the-horse-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_hedge_and_the_horse" data-title="The Hedge and the Horse" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-I
-
-II
-
-III
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII
-
-IX
-
-X
-
-XI
-
-XII
-
-XIII
-
-XIV
-
-XV
-
-The original frontispiece
-
-TO
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_hedge_and_the_horse" data-author="Belloc" data-workhref="works/the-hedge-and-the-horse-(belloc)" data-aliases="{&quot;the_hedge_and_the_horse&quot;:&quot;story_01_m_h--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_m_h--part_01" data-title="The Hedge and the Horse — M. H. (part 1)" data-chapter="M H" data-kind="excerpt" data-tags="histref/america,setting/america,setting/london,setting/new_york"></span>

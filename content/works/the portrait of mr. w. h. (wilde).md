@@ -47,7 +47,7 @@ tags:
 
 ## Testo / Text
 
-- [The Portrait of Mr. W. H.](/testi/wilde/atomized/010_the_portrait_of_mr_w_h#010_the_portrait_of_mr_w_h)
+- [The Portrait of Mr. W. H.](/testi/wilde/atomized/010_the_portrait_of_mr_w_h#part--part_01)
 
 ## Parti / Parts
 

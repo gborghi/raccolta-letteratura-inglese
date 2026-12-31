@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [Mormonism](/testi/chesterton/atomized/mormonism#mormonism)
+- [Mormonism](/testi/chesterton/atomized/mormonism#part--part_01)
 
 ## Parti / Parts
 

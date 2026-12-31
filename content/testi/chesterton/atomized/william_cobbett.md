@@ -8,33 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/william_cobbett" data-author="Chesterton" data-workhref="works/william-cobbett-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="william_cobbett" data-title="William Cobbett" data-chapter="" data-kind="intro"></span>
-
-
-WILLIAM COBBETT
-
-by G.K.Chesterton
-
-CONTENTS
-
-CHAPTER I THE REVIVAL OF COBBETT
-
-CHAPTER II A [[archetypes/self-made-man|SELF-MADE MAN]]
-
-CHAPTER III THE [[forms/tragedy|TRAGEDY]] OF THE PATRIOT
-
-CHAPTER IV REVOLUTION AND THE BONES OF PAINE
-
-CHAPTER V THE AMATEUR HISTORIAN
-
-CHAPTER VI THE RURAL RIDER
-
-CHAPTER VII LAST DAYS AND [[motifs/death|DEATH]]
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/william_cobbett" data-author="Chesterton" data-workhref="works/william-cobbett-(chesterton)" data-aliases="{&quot;william_cobbett&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="William Cobbett — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="motif/memory,motif/time,concept/body,concept/honour,concept/hope,concept/melancholy,concept/paradox,form/essay,character/jones"></span>

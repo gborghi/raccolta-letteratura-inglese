@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [telegraph-poles](/testi/chesterton/atomized/telegraph-poles#telegraph-poles)
+- [telegraph-poles](/testi/chesterton/atomized/telegraph-poles#part--part_01)
 
 ## Parti / Parts
 

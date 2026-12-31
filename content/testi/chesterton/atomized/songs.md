@@ -8,51 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/songs" data-author="Chesterton" data-workhref="works/songs-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="songs" data-title="Songs of Education" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Canti dell'[[concepts/education|Educazione]]  
-
-III. Per l'Asilo Nido  
-
-Modulo 8277059, Sottosezione K  
-
-Ricordo mia madre, il giorno che ci incontrammo,  
-cosa che mai del tutto scorderò;  
-e mi diverto a immaginare che, per quanto giovane io sia,  
-la riconoscerei ancora se ci trovassimo su un tram.  
-Ma la madre è felice a girare una manovella  
-che accresce il saldo nella banca di qualcuno;  
-e provo soddisfazione che la madre sia libera  
-dal sinistro compito di badare a me.  
-
-Ci hanno rallegrato la stanza, ampia e fresca,  
-con diagrammi usati nella Scuola per Idioti,  
-e Libri per i Ciechi che c'insegneranno a vedere;  
-ma la madre è felice, perché la madre è libera.  
-Perché la madre danza su per quarantotto piani,  
-per [[motifs/love|amore]] dei Magazzini Internazionali di Leeds,  
-e la fiamma di quella [[concepts/faith|fede]] forse si sarebbe fatta fredda,  
-con la cura di un bimbo di sette settimane.  
-
-Perché la madre è felice a ungere una [[motifs/wheel|ruota]]  
-per qualcun altro, che accaparra l'Acciaio;  
-e benché il nostro unico incontro non sia stato lungo,  
-colse l'occasione per cantarmi questo canto:  
-"Oh, taci, mio bimbo, presto verrà il [[motifs/time|tempo]]  
-in cui il tuo [[motifs/sleep|sonno]] sarà rotto da fischi e ronzii;  
-ci sono leve da girare e girare tutto il giorno,  
-e manopole da premere alla solita maniera;  
-
-Oh, taci, mio bimbo, riposa mentre canto,  
-ché il Progresso viene presto, e la [[concepts/freedom|Libertà]] troppo presto."
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/songs" data-author="Chesterton" data-workhref="works/songs-(chesterton)" data-aliases="{&quot;songs&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="Songs of Education" data-chapter="part 01" data-kind="excerpt" data-tags="motif/love,motif/sleep,motif/time,motif/wheel,concept/education,concept/faith,concept/freedom"></span>

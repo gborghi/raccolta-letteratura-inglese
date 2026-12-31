@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [rash_vows](/testi/chesterton/atomized/rash_vows#rash_vows)
+- [rash_vows](/testi/chesterton/atomized/rash_vows#part--part_01)
 
 ## Parti / Parts
 

@@ -8,61 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/sanity" data-author="Chesterton" data-workhref="works/sanity-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="sanity" data-title="The Outline of Sanity" data-chapter="" data-kind="intro"></span>
-
-
-G. K. CHESTERTON
-
-THE OUTLINE OF SANITY
-
-[[settings/new-york|New York]]
-DODD, MEAD & COMPANY
-1927
-
-= = = = = = = = = = = = = = = =
-
-CONTENTS
-
-I SOME GENERAL IDEAS--
-1. THE BEGINNING OF THE QUARREL
-2. THE PERIL OF THE HOUR
-3. THE CHANCE OF RECOVERY
-4. ON A SENSE OF PROPORTION
-
-II SOME ASPECTS OF BIG BUSINESS--
-1. THE BLUFF OF THE BIG SHOPS
-2. A MISUNDERSTANDING ABOUT METHOD
-3. A CASE IN POINT
-4. THE TYRANNY OF TRUSTS
-
-III SOME ASPECTS OF THE LAND--
-1. THE SIMPLE [[concepts/truth|TRUTH]]
-2. VOWS AND VOLUNTEERS
-3. THE REAL LIFE ON THE LAND
-
-IV SOME ASPECTS OF MACHINERY--
-1. THE [[motifs/wheel|WHEEL]] OF FATE
-2. THE ROMANCE OF MACHINERY
-3. THE HOLIDAY OF THE SLAVE
-4. THE FREE MAN AND THE FORD CAR
-
-V A NOTE ON EMIGRATION--
-1. THE NEED OF A NEW SPIRIT
-2. THE RELIGION OF SMALL PROPERTY
-
-VI A SUMMARY
-
-= = = = = = = = = = = = = = = =
-
-I SOME GENERAL IDEAS
-
-1. The Beginning of the Quarrel
-2. The Peril of the Hour
-3. The Chance of Recovery
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/sanity" data-author="Chesterton" data-workhref="works/sanity-(chesterton)" data-aliases="{&quot;sanity&quot;:&quot;story_03_on_a_sense_of_proportion--part_01&quot;,&quot;story_06_some_aspects_of_the_land&quot;:&quot;story_07_the_simple_truth_truth--part_01&quot;,&quot;story_10_some_aspects_of_machinery&quot;:&quot;story_11_the_wheel_wheel_of_fate--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_03_on_a_sense_of_proportion--part_01" data-title="Sanity — ON A SENSE OF PROPORTION (part 1)" data-chapter="ON A SENSE OF PROPORTION" data-kind="excerpt" data-tags="motif/dreams,motif/home,motif/time,motif/well,concept/distributism,concept/hope,concept/individualism,concept/paradox,concept/truth,form/sketch,histref/spanish_inquisition"></span>
@@ -3096,8 +3042,7 @@ Ecco la ragione per cui non trattiamo i magnati dei Trust e i monopolisti come s
 
 
 
-<span class="atom-split" data-atom="story_06_some_aspects_of_the_land" data-title="Sanity — SOME ASPECTS OF THE LAND--" data-chapter="SOME ASPECTS OF THE LAND" data-kind="story" data-tags="concept/truth"></span>
-
+<span class="atom-split" data-atom="story_07_the_simple_truth_truth--part_01" data-title="Sanity — THE SIMPLE TRUTH (part 1)" data-chapter="THE SIMPLE Truth TRUTH" data-kind="excerpt" data-tags="motif/garden,motif/machine,motif/nature,motif/rose,motif/time,motif/well,concept/nature,concept/paradox,concept/truth"></span>
 
 III SOME ASPECTS OF THE LAND
 
@@ -3106,22 +3051,6 @@ III SOME ASPECTS OF THE LAND
 3. The Real Life on the Land
 
 = = = = = = = = = = = = = = = =
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-III ALCUNI ASPETTI DELLA TERRA
-
-1. La semplice [[concepts/truth|Verità]]
-2. Voti e volontari
-3. La vera vita sulla terra
-
-= = = = = = = = = = = = = = = =
-
-
-
-<span class="atom-split" data-atom="story_07_the_simple_truth_truth--part_01" data-title="Sanity — THE SIMPLE TRUTH (part 1)" data-chapter="THE SIMPLE Truth TRUTH" data-kind="excerpt" data-tags="motif/garden,motif/machine,motif/nature,motif/rose,motif/time,motif/well,concept/nature,concept/paradox,concept/truth"></span>
-
 
 I THE SIMPLE [[concepts/truth|TRUTH]]
 
@@ -3244,8 +3173,15 @@ Lastly, there is a misconception about what is meant by "living
 on the land"--and I have added some suggestions about how much
 more desirable it is than many suppose.
 
-
 <span class="qlang-split" data-lang="it"></span>
+
+III ALCUNI ASPETTI DELLA TERRA
+
+1. La semplice [[concepts/truth|Verità]]
+2. Voti e volontari
+3. La vera vita sulla terra
+
+= = = = = = = = = = = = = = = =
 
 I LA SEMPLICE [[concepts/truth|VERITÀ]]
 
@@ -3258,8 +3194,6 @@ Tra le cose che abbiamo udito mille volte c'è l'affermazione che gli inglesi si
 Il primo fatto riguardo all'istituzione di un contadinato inglese è che si tratta di istituire, per la prima [[motifs/time|volta]] da molti secoli, una classe tradizionale. L'assenza di una tale classe si rivelerà un fatto assai terribile, se la contesa diventerà davvero tra il bolscevismo e l'ideale storico della proprietà. Ma il converso è ugualmente vero e assai più consolante. Questa differenza nella qualità significa che il mutamento comincerà a essere efficace già per mera quantità. Intendo dire che non ci siamo occupati tanto della forza o della debolezza di un contadinato, quanto della presenza o dell'assenza di un contadinato. Come la società ha sofferto per la sua mera assenza, così la società comincerà a mutare per la sua mera presenza. Sarà un'Inghilterra alquanto diversa quella in cui il contadino debba essere per nulla considerato. Comincerà ad alterare l'aspetto delle cose, anche quando i politici penseranno ai contadini tanto spesso quanto pensano ai medici. È noto che essi hanno persino pensato ai soldati.
 
 L'argomento primario a favore del contadino è di una semplicità cruda e quasi selvaggia. Un uomo in Inghilterra potrebbe vivere della terra, se non dovesse pagare l'affitto al proprietario terriero e i salari al lavoratore. Egli starebbe dunque meglio, anche su piccola scala, se fosse il proprietario terriero di se stesso e il lavoratore di se stesso. Ma vi sono ovviamente certe ulteriori considerazioni, e a mio avviso certi comuni fraintendimenti, cui le note seguenti si riferiscono grossolanamente nel loro ordine. In primo luogo, s'intende, una cosa è dire che ciò è desiderabile, e un'altra che è desiderato. E in primo luogo, come si vedrà, non nego che, se dev'essere desiderato, difficilmente possa esserlo come si desidera una mera indulgenza; occorrerà indubbiamente un certo spirito di sforzo e di sacrificio per amore di un'acuta necessità nazionale, se dobbiamo chiedere a qualsiasi proprietario terriero di fare a meno dell'affitto o a qualsiasi agricoltore di fare a meno d'aiuto. Ma almeno c'è davvero una crisi e una necessità; a tal punto che lo squire spesso non farebbe che condonare un debito che ha già cancellato come debito inesigibile, e il datore di lavoro non farebbe che sacrificare il servizio di uomini che sono già in sciopero. Tuttavia, avremo bisogno delle virtù che appartengono a una crisi; e sarà [[motifs/well|bene]] rendere il fatto chiaro. Poi, mentre c'è tutta la differenza tra il desiderabile e il desiderato, vorrei far notare che anche ora questa vita normale è più desiderata di quanto molti suppongano. È forse desiderata inconsciamente; ma penso valga la pena di buttar là qualche suggerimento che possa portarla in superficie. Infine, c'è un fraintendimento su ciò che s'intende per «vivere della terra» — e ho aggiunto alcuni suggerimenti su quanto ciò sia più desiderabile di quanto molti suppongano.
-
-
 
 <span class="atom-split" data-atom="story_07_the_simple_truth_truth--part_02" data-title="Sanity — THE SIMPLE TRUTH (part 2)" data-chapter="THE SIMPLE Truth TRUTH" data-kind="excerpt" data-tags="archetype/artist,motif/dance,motif/well,concept/distributism,concept/pride,concept/self_sacrifice,concept/truth,setting/castle"></span>
 
@@ -4100,8 +4034,7 @@ e il compiersi della nostra piccola vita.
 
 
 
-<span class="atom-split" data-atom="story_10_some_aspects_of_machinery" data-title="Sanity — SOME ASPECTS OF MACHINERY--" data-chapter="SOME ASPECTS OF MACHINERY" data-kind="story" data-tags="motif/wheel"></span>
-
+<span class="atom-split" data-atom="story_11_the_wheel_wheel_of_fate--part_01" data-title="Sanity — THE WHEEL OF FATE (part 1)" data-chapter="THE Wheel WHEEL OF FATE" data-kind="excerpt" data-tags="motif/city,motif/desire,motif/garden,motif/home,motif/machine,motif/road,motif/time,motif/water,motif/wheel,concept/body,concept/despair,concept/doubt,concept/hope,concept/resignation,concept/self,setting/paris"></span>
 
 IV SOME ASPECTS OF MACHINERY
 
@@ -4111,23 +4044,6 @@ IV SOME ASPECTS OF MACHINERY
 4. The Free Man and the Ford Car
 
 = = = = = = = = = = = = = = = =
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-IV ALCUNI ASPETTI DELLA MACCHINA
-
-1. La [[motifs/wheel|Ruota]] del Fato
-2. Il Fascino della macchina
-3. La vacanza dello schiavo
-4. L'uomo libero e la Ford
-
-= = = = = = = = = = = = = = = =
-
-
-
-<span class="atom-split" data-atom="story_11_the_wheel_wheel_of_fate--part_01" data-title="Sanity — THE WHEEL OF FATE (part 1)" data-chapter="THE Wheel WHEEL OF FATE" data-kind="excerpt" data-tags="motif/city,motif/desire,motif/garden,motif/home,motif/machine,motif/road,motif/time,motif/water,motif/wheel,concept/body,concept/despair,concept/doubt,concept/hope,concept/resignation,concept/self,setting/paris"></span>
-
 
 I THE [[motifs/wheel|WHEEL]] OF FATE
 
@@ -4224,8 +4140,16 @@ us that nobody can destroy machinery.  Those who begin by saying
 that we cannot abolish the [[motifs/machine|machine]], that we must use the [[motifs/machine|machine]],
 are themselves refusing to use the mind.
 
-
 <span class="qlang-split" data-lang="it"></span>
+
+IV ALCUNI ASPETTI DELLA MACCHINA
+
+1. La [[motifs/wheel|Ruota]] del Fato
+2. Il Fascino della macchina
+3. La vacanza dello schiavo
+4. L'uomo libero e la Ford
+
+= = = = = = = = = = = = = = = =
 
 I LA [[motifs/wheel|RUOTA]] DEL FATO
 
@@ -4236,8 +4160,6 @@ Ora, supponiamo che ciò che era realmente accaduto fosse qualcosa di simile a q
 Ora, senza [[concepts/doubt|dubbio]] la maggior parte della gente, persino nella logica [[motifs/city|città]] di [[settings/paris|Parigi]], direbbe che la Torre Eiffel è venuta per restare. E senza [[concepts/doubt|dubbio]] la maggior parte della gente nella medesima [[motifs/city|città]], poco più di cent'anni prima, avrebbe detto che la Bastiglia era venuta per restare. Ma essa non restò; lasciò il vicinato assai bruscamente. In parole povere, la Bastiglia era qualcosa che l'uomo aveva fatto e, pertanto, che l'uomo poteva disfare. La Torre Eiffel è qualcosa che l'uomo ha fatto e che l'uomo potrebbe disfare; benché forse possiamo ritenere praticamente probabile che passerà del [[motifs/time|tempo]] prima che l'uomo abbia il buon gusto o il buon senso o persino la comune sanità mentale di disfarla. Ma questa sola piccola frase sul fatto che la cosa «venga» basta da sola a indicare qualcosa di profondamente sbagliato nel funzionamento stesso della mente degli uomini su questo argomento. Ovviamente un uomo dovrebbe dire: «Ho fatto una pila elettrica. La distruggo, o ne faccio un'altra?». Invece di ciò, egli pare stregato da una sorta di magia e sta lì a fissare la cosa come se fosse un drago a sette teste; e sa solo dire: «La pila elettrica è venuta. È venuta per restare?».
 
 Prima di intraprendere qualsiasi discorso sul problema pratico del macchinario, è necessario smettere di pensare come macchine. È necessario cominciare dal principio e considerare la fine. Ora, non desideriamo necessariamente distruggere ogni sorta di macchinario. Ma [[motifs/desire|desideriamo]] distruggere una certa sorta di mentalità. Ed è precisamente quella sorta di mentalità che comincia col dirci che nessuno può distruggere il macchinario. Coloro che cominciano col dire che non possiamo abolire la [[motifs/machine|macchina]], che dobbiamo usare la [[motifs/machine|macchina]], stanno essi stessi rifiutando di usare la mente.
-
-
 
 <span class="atom-split" data-atom="story_11_the_wheel_wheel_of_fate--part_02" data-title="Sanity — THE WHEEL OF FATE (part 2)" data-chapter="THE Wheel WHEEL OF FATE" data-kind="excerpt" data-tags="motif/childhood,motif/fire,motif/hill,motif/home,motif/machine,motif/nature,motif/soul,motif/time,motif/well,motif/wheel,concept/democracy,concept/doubt,concept/hope,concept/nature,concept/self,setting/london"></span>
 

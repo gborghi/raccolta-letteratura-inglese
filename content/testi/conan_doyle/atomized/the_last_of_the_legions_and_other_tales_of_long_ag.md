@@ -7,29 +7,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_last_of_the_legions_and_other_tales_of_long_ag" data-author="Conan Doyle"></div>
-
-
-<span class="atom-split" data-atom="the_last_of_the_legions_and_other_tales_of_long_ag" data-title="THE LAST OF THE LEGIONS AND OTHER TALES OF LONG AGO" data-chapter="" data-kind="intro"></span>
-
-
-THE LAST OF THE LEGIONS AND OTHER TALES OF LONG AGO
-CONTENTS
-THE LAST OF THE LEGIONS
-THE LAST GALLEY
-THROUGH THE VEIL
-THE COMING OF THE HUNS
-THE CONTEST
-THE FIRST CARGO
-AN ICONOCLAST
-GIANT MAXIMIN
-THE RED STAR
-THE SILVER MIRROR
-THE HOME-COMING
-A POINT OF CONTACT
-THE CENTURION
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_last_of_the_legions_and_other_tales_of_long_ag" data-author="Conan Doyle" data-aliases="{&quot;the_last_of_the_legions_and_other_tales_of_long_ag&quot;:&quot;story_01_the_last_of_the_legions&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_the_last_of_the_legions" data-title="THE LAST OF THE LEGIONS AND OTHER TALES OF LONG AGO — THE LAST OF THE LEGIONS" data-chapter="THE LAST OF THE LEGIONS" data-kind="story" data-tags="concept/empire_and_imperialism,concept/order_vs_chaos,form/short_story,histref/ancient_rome,setting/england"></span>

@@ -8,50 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/anti-puritan" data-author="Chesterton" data-workhref="works/anti-puritan-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="anti-puritan" data-title="A Ballade Of An Anti-puritan" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Una Ballata Di Un Anti-puritano  
-
-Parlavano di Progresso che si slancia in spire,  
-di luce e di Mrs Humphrey Ward--  
-non è vero ch'io aggrottai la fronte,  
-o corsi per la stanza ruggendo;  
-avrei potuto starmene seduto a russare--  
-mi [[motifs/rose|alzai]] cortese nel circolo  
-e dissi: «Mi sento un po' annoiato;  
-qualcuno mi porti in un pub?»  
-
-I più saggi del mondo nuovo mi  
-circondavano; e mi duole annotare  
-che non trovai profonde le loro vedute,  
-né ben sicure le conclusioni;  
-la vita semplice non me la posso permettere,  
-e poi non mi piace il rancio--  
-voglio purè e salsiccia, «incisa»--  
-qualcuno mi porti in un pub?  
-
-So dove si trovano ancora gli Uomini,  
-l'ira e l'accordo clamoroso,  
-e virtù che crescono dal suolo,  
-e sodalizio di birra e desco,  
-e il canto, che è una corda robusta,  
-e la [[concepts/hope|speranza]], che è un arbusto tenace,  
-e la bontà, che è l'ultima parola di Dio--  
-qualcuno mi porti in un pub?  
-
-Congedo  
-Principe, Bayard avrebbe spezzato la spada  
-a veder che sorta di cavalieri fai--  
-son questi gli ultimi--o Signore  
-qualcuno mi porti in un pub?
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/anti-puritan" data-author="Chesterton" data-workhref="works/anti-puritan-(chesterton)" data-aliases="{&quot;anti-puritan&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="A Ballade Of An Anti-puritan" data-chapter="part 01" data-kind="excerpt" data-tags="motif/rose,concept/hope"></span>

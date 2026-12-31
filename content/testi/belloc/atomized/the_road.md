@@ -8,49 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_road" data-author="Belloc" data-workhref="works/the-road-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_road" data-title="The Road" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-AUTHOR’S INTRODUCTION
-
-A PREFACE
-
-PART I. THE ROAD IN GENERAL
-
-CHAPTER I. THE ORIGIN OF ROADS
-
-CHAPTER II. THE CROSSING OF MARSH AND WATER
-
-CHAPTER III. PASSABILITY
-
-CHAPTER IV. THE OBSTACLE OF VEGETATION
-
-CHAPTER V. POLITICAL INFLUENCES
-
-CHAPTER VI. THE REACTION OF THE ROAD
-
-PART II. THE ENGLISH ROAD
-
-CHAPTER VII. THE ROAD IN HISTORY
-
-CHAPTER VIII. THE “BLINDNESS” OF ENGLISH ROADS
-
-CHAPTER IX. FIVE STAGES
-
-CHAPTER X. THE TRACKWAYS
-
-CHAPTER XI. THE MAKING OF THE ROMAN ROAD
-
-CHAPTER XII. THE DARK AGES
-
-CHAPTER XIII. WHEELED TRAFFIC AND THE MODERN ROAD
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_road" data-author="Belloc" data-workhref="works/the-road-(belloc)" data-aliases="{&quot;the_road&quot;:&quot;chapter_01_the_future&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_the_future" data-title="The Road — Chapter 14: THE FUTURE" data-chapter="THE FUTURE" data-kind="chapter" data-tags="motif/the_road,motif/road,motif/journey,concept/history,concept/critique_of_progress,form/essay,form/nonfiction,histref/ancient_rome,setting/england"></span>

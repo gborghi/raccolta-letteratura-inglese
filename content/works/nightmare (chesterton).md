@@ -47,7 +47,7 @@ tags:
 
 ## Testo / Text
 
-- [nightmare](/testi/chesterton/atomized/nightmare#nightmare)
+- [nightmare](/testi/chesterton/atomized/nightmare#part--part_01)
 
 ## Parti / Parts
 

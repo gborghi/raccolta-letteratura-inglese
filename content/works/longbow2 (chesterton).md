@@ -70,7 +70,7 @@ tags:
 
 ## Testo / Text
 
-- [Tales of the Long Bow](/testi/chesterton/atomized/longbow2#longbow2)
+- [Tales of the Long Bow](/testi/chesterton/atomized/longbow2#chapter_01--part_01)
 
 ## Connections
 

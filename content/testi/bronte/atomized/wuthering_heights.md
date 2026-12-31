@@ -8,24 +8,14 @@ tags:
   - author/Bronte
 ---
 
-<div class="atom-reader" data-work="testi/bronte/atomized/wuthering_heights" data-author="Bronte" data-workhref="works/wuthering-heights-(bronte)"></div>
-
-
-<span class="atom-split" data-atom="wuthering_heights" data-title="Wuthering Heights" data-chapter="" data-kind="intro"></span>
-
-
-[[works/wuthering-heights-(bronte)|Wuthering Heights]]
-
-by Emily Brontë
-
-
-
-
-
+<div class="atom-reader" data-work="testi/bronte/atomized/wuthering_heights" data-author="Bronte" data-workhref="works/wuthering-heights-(bronte)" data-aliases="{&quot;wuthering_heights&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="Wuthering Heights — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="archetype/innocent,motif/animals,motif/desire,motif/fire,motif/home,motif/horse,motif/love,motif/silence,motif/storm,motif/summer,motif/time,motif/well,motif/wind,concept/doubt,concept/grotesque,concept/history,concept/honour,concept/hope,concept/pride,concept/wonder,form/history,setting/court,character/hareton_earnshaw,character/heathcliff"></span>
 
+[[works/wuthering-heights-(bronte)|Wuthering Heights]]
+
+by Emily Brontë
 
 CHAPTER I
 
@@ -230,9 +220,6 @@ before I went [[motifs/home|home]], I was encouraged so far as to volunteer anot
 visit to-morrow. He evidently wished no repetition of my intrusion. I
 shall go, notwithstanding. It is astonishing how sociable I feel myself
 compared with him.
-
-
-
 
 <span class="atom-split" data-atom="chapter_02--part_01" data-title="Wuthering Heights — Chapter 2 (part 1)" data-chapter="Chapter 02" data-kind="excerpt" data-tags="archetype/child,archetype/villain,motif/clock,motif/dust,motif/fire,motif/frost,motif/garden,motif/hill,motif/snow,motif/time,motif/window,concept/doubt,form/essay,character/heathcliff"></span>
 

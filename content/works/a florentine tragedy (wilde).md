@@ -44,7 +44,7 @@ tags:
 
 ## Testo / Text
 
-- [A Florentine Tragedy](/testi/wilde/plays/a_florentine_tragedy#a_florentine_tragedy)
+- [A Florentine Tragedy](/testi/wilde/plays/a_florentine_tragedy#act_1--scene_1--part_01)
 
 ## Parti / Parts
 

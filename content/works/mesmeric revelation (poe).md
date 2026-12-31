@@ -28,7 +28,7 @@ tags:
 
 ## Testo / Text
 
-- [Mesmeric Revelation](/testi/poe/atomized/mesmeric_revelation#mesmeric_revelation)
+- [Mesmeric Revelation](/testi/poe/atomized/mesmeric_revelation#part--part_01)
 
 ## Parti / Parts
 

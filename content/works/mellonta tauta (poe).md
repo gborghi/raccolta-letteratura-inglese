@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [Mellonta Tauta](/testi/poe/atomized/mellonta_tauta#mellonta_tauta)
+- [Mellonta Tauta](/testi/poe/atomized/mellonta_tauta#part--part_01)
 
 ## Parti / Parts
 

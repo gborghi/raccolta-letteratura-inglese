@@ -46,7 +46,7 @@ tags:
 
 ## Testo / Text
 
-- [La Sainte Courtisane](/testi/wilde/plays/la_sainte_courtisane#la_sainte_courtisane)
+- [La Sainte Courtisane](/testi/wilde/plays/la_sainte_courtisane#act_1--scene_1--part_01)
 
 ## Parti / Parts
 

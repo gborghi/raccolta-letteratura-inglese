@@ -8,33 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/but_soft_we_are_observed" data-author="Belloc" data-workhref="works/but-soft--we-are-observed!-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="but_soft_we_are_observed" data-title="But Soft: We Are Observed!" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-CHAP. I
-
-CHAPTER II
-
-CHAPTER III
-
-CHAPTER IV
-
-CHAPTER V
-
-CHAPTER VI
-
-CHAPTER VII
-
-CHAPTER VIII
-
-CHAPTER IX
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/but_soft_we_are_observed" data-author="Belloc" data-workhref="works/but-soft--we-are-observed!-(belloc)" data-aliases="{&quot;but_soft_we_are_observed&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="But Soft: We Are Observed! — Chapter 10 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="setting/new_york"></span>

@@ -8,23 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_gully_of_bluemansdyke_and_other_stories" data-author="Conan Doyle" data-workhref="works/the-gully-of-bluemansdyke-and-other-stories-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="the_gully_of_bluemansdyke_and_other_stories" data-title="THE GULLY OF BLUEMANSDYKE AND OTHER STORIES" data-chapter="" data-kind="intro"></span>
-
-
-THE GULLY OF BLUEMANSDYKE AND OTHER STORIES
-CONTENTS
-THE GULLY OF BLUEMANSDYKE.
-THE PARSON OF JACKMAN’S GULCH.
-MY FRIEND THE MURDERER.
-THE SILVER HATCHET.
-THE MAN FROM ARCHANGEL.
-THAT LITTLE SQUARE BOX.
-A NIGHT AMONG THE NIHILISTS.
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_gully_of_bluemansdyke_and_other_stories" data-author="Conan Doyle" data-workhref="works/the-gully-of-bluemansdyke-and-other-stories-(conan-doyle)" data-aliases="{&quot;the_gully_of_bluemansdyke_and_other_stories&quot;:&quot;story_01_the_gully_of_bluemansdyke&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_the_gully_of_bluemansdyke" data-title="THE GULLY OF BLUEMANSDYKE AND OTHER STORIES — THE GULLY OF BLUEMANSDYKE." data-chapter="THE GULLY OF BLUEMANSDYKE" data-kind="story" data-tags="archetype/villain,motif/blood,concept/courage,concept/revenge,setting/mountains"></span>

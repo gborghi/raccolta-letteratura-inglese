@@ -35,7 +35,7 @@ tags:
 
 ## Testo / Text
 
-- [shop-of-ghosts](/testi/chesterton/atomized/shop-of-ghosts#shop-of-ghosts)
+- [shop-of-ghosts](/testi/chesterton/atomized/shop-of-ghosts#part--part_01)
 
 ## Parti / Parts
 

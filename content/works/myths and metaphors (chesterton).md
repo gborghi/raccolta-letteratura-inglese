@@ -33,7 +33,7 @@ tags:
 
 ## Testo / Text
 
-- [Myths_and_Metaphors](/testi/chesterton/atomized/myths_and_metaphors#myths_and_metaphors)
+- [Myths_and_Metaphors](/testi/chesterton/atomized/myths_and_metaphors#part--part_01)
 
 ## Parti / Parts
 

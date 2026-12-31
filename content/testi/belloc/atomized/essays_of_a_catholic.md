@@ -8,46 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/essays_of_a_catholic" data-author="Belloc" data-workhref="works/essays-of-a-catholic-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="essays_of_a_catholic" data-title="Essays of a Catholic" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-The New Paganism
-
-On Usury
-
-The Approach to the Sceptic
-
-The Catholic Church and the Modern State
-
-The Conversion of England
-
-The Counter-Attack through History
-
-A Letter to an Anglo-Catholic Friend
-
-On Legend
-
-The Faith through the Press
-
-Science as an Enemy of Truth
-
-The Schools
-
-The Revival of Latin
-
-An Article of Mr. Haldane's
-
-The Faith and Industrial Capitalism
-
-A Letter to Dean Inge
-
-The Two Cultures of the West
-
+<div class="atom-reader" data-work="testi/belloc/atomized/essays_of_a_catholic" data-author="Belloc" data-workhref="works/essays-of-a-catholic-(belloc)" data-aliases="{&quot;essays_of_a_catholic&quot;:&quot;story_01_the_new_paganism--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_the_new_paganism--part_01" data-title="Essays of a Catholic — The New Paganism (part 1)" data-chapter="The New Paganism" data-kind="excerpt"></span>

@@ -8,43 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_history_of_spiritualism_volume_i" data-author="Conan Doyle" data-workhref="works/the-history-of-spiritualism,-volume-i-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="the_history_of_spiritualism_volume_i" data-title="The History of Spiritualism, Volume I" data-chapter="" data-kind="intro"></span>
-
-
-THE HISTORY OF [[concepts/spiritualism|SPIRITUALISM]] VOLUME
-I
-CONTENTS
-PREFACE
-CHAPTER I
-THE STORY OF SWEDENBORG
-CHAPTER II
-EDWARD IRVING: THE SHAKERS
-CHAPTER III
-THE [[archetypes/prophet|PROPHET]] OF THE NEW REVELATION
-CHAPTER IV
-THE HYDESVILLE EPISODE
-CHAPTER V
-THE CAREER OF THE FOX SISTERS
-CHAPTER VI
-FIRST DEVELOPMENTS IN [[settings/america|AMERICA]]
-CHAPTER VII
-THE DAWN IN ENGLAND
-CHAPTER VIII
-CONTINUED PROGRESS IN ENGLAND
-CHAPTER IX
-THE CAREER OF D. D. HOME
-CHAPTER X
-THE DAVENPORT BROTHERS
-CHAPTER XI
-THE RESEARCHES OF SIR WILLIAM CROOKES (1870-1874)
-CHAPTER XII
-THE EDDY BROTHERS AND THE HOLMESES
-CHAPTER XIII
-HENRY SLADE AND DR. MONCK
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_history_of_spiritualism_volume_i" data-author="Conan Doyle" data-workhref="works/the-history-of-spiritualism,-volume-i-(conan-doyle)" data-aliases="{&quot;the_history_of_spiritualism_volume_i&quot;:&quot;chapter_01&quot;,&quot;chapter_16&quot;:&quot;chapter_02&quot;,&quot;chapter_17&quot;:&quot;chapter_03&quot;,&quot;chapter_18&quot;:&quot;chapter_04&quot;,&quot;chapter_19&quot;:&quot;chapter_05&quot;,&quot;chapter_20&quot;:&quot;chapter_07&quot;,&quot;chapter_21&quot;:&quot;chapter_08&quot;,&quot;chapter_22&quot;:&quot;chapter_09&quot;,&quot;chapter_23&quot;:&quot;chapter_10&quot;,&quot;chapter_24&quot;:&quot;chapter_15--part_02&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 14" data-chapter="Chapter 01" data-kind="chapter" data-tags="concept/spiritualism"></span>
@@ -79,7 +43,7 @@ ARTHUR CONAN DOYLE. THE PSYCHIC BOOKSHOP, ABBEY HOUSE, VICTORIA STREET, S.W.
 
 
 
-<span class="atom-split" data-atom="chapter_02" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 1" data-chapter="Chapter 02" data-kind="chapter" data-tags="motif/soul,concept/spiritualism,histref/bible,histref/christianity,setting/london,character/emanuel_swedenborg"></span>
+<span class="atom-split" data-atom="chapter_02" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 1" data-chapter="Chapter 02" data-kind="chapter" data-tags="motif/soul,concept/spiritualism,histref/bible,histref/christianity,setting/london,character/emanuel_swedenborg,form/nonfiction"></span>
 
 
 CHAPTER I
@@ -154,7 +118,7 @@ Alcuni brevi aneddoti personali su Swedenborg potrebbero concludere opportunamen
 
 
 
-<span class="atom-split" data-atom="chapter_03" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 2" data-chapter="Chapter 03" data-kind="chapter" data-tags="archetype/prophet,motif/soul,motif/supernatural,concept/spiritualism,histref/america,histref/bible,setting/america,setting/london"></span>
+<span class="atom-split" data-atom="chapter_03" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 2" data-chapter="Chapter 03" data-kind="chapter" data-tags="archetype/prophet,motif/soul,motif/supernatural,concept/spiritualism,histref/america,histref/bible,setting/america,setting/london,form/nonfiction"></span>
 
 
 CHAPTER II
@@ -225,7 +189,7 @@ Questo episodio legato alle manifestazioni spirituali degli Shaker rappresenta u
 
 
 
-<span class="atom-split" data-atom="chapter_04" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 3" data-chapter="Chapter 04" data-kind="chapter" data-tags="archetype/prophet,motif/soul,concept/spiritualism,histref/christianity"></span>
+<span class="atom-split" data-atom="chapter_04" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 3" data-chapter="Chapter 04" data-kind="chapter" data-tags="archetype/prophet,motif/soul,concept/spiritualism,histref/christianity,form/nonfiction"></span>
 
 
 CHAPTER III
@@ -321,7 +285,7 @@ Church prese in considerazione tali possibilità. Ma che Davis agisse da solo, o
 
 
 
-<span class="atom-split" data-atom="chapter_05" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 4" data-chapter="Chapter 05" data-kind="chapter" data-tags="motif/soul,motif/supernatural,motif/uncanny,concept/immortality_of_the_soul,concept/spiritualism,concept/uncanny,histref/america,histref/christianity,setting/america"></span>
+<span class="atom-split" data-atom="chapter_05" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 4" data-chapter="Chapter 05" data-kind="chapter" data-tags="motif/soul,motif/supernatural,motif/uncanny,concept/immortality_of_the_soul,concept/spiritualism,concept/uncanny,histref/america,histref/christianity,setting/america,form/nonfiction"></span>
 
 
 CHAPTER IV
@@ -671,7 +635,7 @@ L’autore ha affermato che esista poco legame tra la mediumnità fisica e la mo
 
 
 
-<span class="atom-split" data-atom="chapter_07" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 6" data-chapter="Chapter 07" data-kind="chapter" data-tags="archetype/prophet,concept/spiritualism,histref/america,histref/bible,histref/christianity,setting/america,setting/london"></span>
+<span class="atom-split" data-atom="chapter_07" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 6" data-chapter="Chapter 07" data-kind="chapter" data-tags="archetype/prophet,concept/spiritualism,histref/america,histref/bible,histref/christianity,setting/america,setting/london,form/nonfiction"></span>
 
 
 CHAPTER VI
@@ -981,7 +945,7 @@ La storia di questo movimento può ben essere paragonata a un mare in movimento,
 
 
 
-<span class="atom-split" data-atom="chapter_09" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 8" data-chapter="Chapter 09" data-kind="chapter" data-tags="motif/ghosts,motif/soul,concept/spiritualism,histref/america,setting/america,setting/london"></span>
+<span class="atom-split" data-atom="chapter_09" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 8" data-chapter="Chapter 09" data-kind="chapter" data-tags="motif/ghosts,motif/soul,concept/spiritualism,histref/america,setting/america,setting/london,form/nonfiction"></span>
 
 
 CHAPTER VIII
@@ -1836,7 +1800,7 @@ Gli altri non presero alcuna decisione chiara, il che comportava l’ammissione 
 
 
 
-<span class="atom-split" data-atom="chapter_15--part_02" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 14 (part 2)" data-chapter="Chapter 15" data-kind="excerpt" data-tags="motif/supernatural,concept/spiritualism"></span>
+<span class="atom-split" data-atom="chapter_15--part_02" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 14 (part 2)" data-chapter="Chapter 15" data-kind="excerpt" data-tags="motif/supernatural,concept/spiritualism,concept/heaven_and_the_afterlife,form/nonfiction"></span>
 
 
 APPENDIX
@@ -1939,135 +1903,3 @@ Indice
 
 
 
-<span class="atom-split" data-atom="chapter_16" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 1" data-chapter="Chapter 16" data-kind="chapter" data-tags="concept/spiritualism,form/nonfiction"></span>
-
-
-CHAPTER I
-THE CAREER OF EUSAPIA PALLADINO
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO I  
-LA CARRIERA DI EUSAPIA PALLADINO
-
-
-
-<span class="atom-split" data-atom="chapter_17" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 2" data-chapter="Chapter 17" data-kind="chapter" data-tags="concept/spiritualism,form/nonfiction"></span>
-
-
-CHAPTER II
-GREAT MEDIUMS FROM 1870 TO 1900: CHARLES H. FOSTER-MADAME D’ESPERANCE-WILLIAM EGLINTON-STAINTON MOSES
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO II  
-GRANDI MEZZI DI COMUNICAZIONE DAL 1870 AL 1900: CHARLES H. FOSTER, MADAME D’ESPERANCE, WILLIAM EGLINTON, STAINTON MOSES
-
-
-
-<span class="atom-split" data-atom="chapter_18" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 3" data-chapter="Chapter 18" data-kind="chapter" data-tags="concept/spiritualism,form/nonfiction"></span>
-
-
-CHAPTER III
-THE SOCIETY FOR PSYCHICAL RESEARCH
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO III  
-LA SOCETÀ PER LA RICERCA PSIICHICA
-
-
-
-<span class="atom-split" data-atom="chapter_19" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 5" data-chapter="Chapter 19" data-kind="chapter" data-tags="concept/spiritualism,form/nonfiction"></span>
-
-
-CHAPTER IV
-ECTOPLASM
-CHAPTER V
-SPIRIT PHOTOGRAPHY
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO IV  
-**Ectoplasma** # CAPITOLO V  
-**Fotografia spiritica**
-
-
-
-<span class="atom-split" data-atom="chapter_20" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 6" data-chapter="Chapter 20" data-kind="chapter" data-tags="concept/spiritualism,form/nonfiction"></span>
-
-
-CHAPTER VI
-VOICE MEDIUMSHIP AND MOULDS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO VI  
-MEDIAZIONE VOCALE E FORME PREESISTENTI
-
-
-
-<span class="atom-split" data-atom="chapter_21" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 7" data-chapter="Chapter 21" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER VII
-FRENCH, GERMAN, AND ITALIAN [[concepts/spiritualism|SPIRITUALISM]]
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO VII  
-SPIRITUALISMO FRANCESE, TESCHIO E ITALIANO
-
-
-
-<span class="atom-split" data-atom="chapter_22" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 8" data-chapter="Chapter 22" data-kind="chapter" data-tags="concept/spiritualism,form/nonfiction"></span>
-
-
-CHAPTER VIII
-SOME GREAT MODERN MEDIUMS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO VIII  
-ALCUNI GRANDI MEZZI MODERNI
-
-
-
-<span class="atom-split" data-atom="chapter_23" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 10" data-chapter="Chapter 23" data-kind="chapter" data-tags="concept/spiritualism"></span>
-
-
-CHAPTER IX
-[[concepts/spiritualism|SPIRITUALISM]] AND THE WAR
-CHAPTER X
-THE RELIGIOUS ASPECT OF [[concepts/spiritualism|SPIRITUALISM]]
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO IX  
-Lo [[concepts/spiritualism|spiritualismo]] e la guerra  
-CAPITOLO X  
-L’aspetto religioso dello [[concepts/spiritualism|spiritualismo]]
-
-
-
-<span class="atom-split" data-atom="chapter_24" data-title="THE HISTORY OF SPIRITUALISM VOLUME I — Chapter 11" data-chapter="Chapter 24" data-kind="chapter" data-tags="concept/spiritualism,concept/heaven_and_the_afterlife,form/nonfiction"></span>
-
-
-CHAPTER XI
-THE AFTER-LIFE AS SEEN BY SPIRITUALISTS
-APPENDIX
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Capitolo XI  
-L’aldilà secondo i spiritualisti  
-Appendice

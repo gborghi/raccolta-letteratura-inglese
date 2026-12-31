@@ -42,10 +42,9 @@ tags:
 
 ## Capitoli / Chapters
 
-- [Part 6: THE ACTION](/testi/belloc/atomized/six_british_battles#chapter_01_the_action)
-- [Part 2: THE PRELIMINARIES OF THE ACTION](/testi/belloc/atomized/six_british_battles#chapter_02_the_preliminaries_of_the_actio)
-- [Part 5: THE ASPECT OF THESE BATTLES](/testi/belloc/atomized/six_british_battles#chapter_03_the_aspect_of_these_battles)
-- [Part 6: THE RESULTS OF THE BATTLE](/testi/belloc/atomized/six_british_battles#chapter_04_the_results_of_the_battle)
+- [Part 6: THE ACTION](/testi/belloc/atomized/six_british_battles#chapter_09_the_action--part_01)
+- [Part 2: THE PRELIMINARIES OF THE ACTION](/testi/belloc/atomized/six_british_battles#chapter_16_the_campaign--part_01)
+- [Part 5: THE ASPECT OF THESE BATTLES](/testi/belloc/atomized/six_british_battles#chapter_18_the_terrain--part_01)
 - [Part 1: THE POLITICAL OBJECTIVE](/testi/belloc/atomized/six_british_battles#chapter_05_the_political_objective)
 - [Part 1: THE POLITICAL CIRCUMSTANCE](/testi/belloc/atomized/six_british_battles#chapter_10_the_political_circumstance)
 - [Part 2: THE GENERAL MILITARY SITUATION](/testi/belloc/atomized/six_british_battles#chapter_11_the_general_military_situation)

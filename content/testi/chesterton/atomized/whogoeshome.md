@@ -8,33 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/whogoeshome" data-author="Chesterton" data-workhref="works/whogoeshome-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="whogoeshome" data-title="WhoGoesHome" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Chi Va a [[motifs/home|Casa]]?  
-
-Nella [[motifs/city|città]] posata su melma e limo  
-gridano nel loro parlamento 'Chi va a [[motifs/home|casa]]?'  
-e nessuna risposta viene da arco o cupola,  
-perché nessuno nella [[motifs/city|città]] delle tombe va a [[motifs/home|casa]].  
-Eppure costoro periranno e comprenderanno,  
-perché Dio ha pietà di questa grande terra.  
-
-Uomini che tornano uomini; chi va a [[motifs/home|casa]]?  
-Campana a martello e trombettiere! Chi va a [[motifs/home|casa]]?  
-Perché c'è [[motifs/blood|sangue]] sul campo e [[motifs/blood|sangue]] sulla spuma  
-e [[motifs/blood|sangue]] sul [[concepts/body|corpo]] quando l'Uomo va a [[motifs/home|casa]].  
-E una voce d'addio . . . Chi è per la Vittoria?  
-Chi è per la Libertà? Chi va a [[motifs/home|casa]]?  
-
-G. K. Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/whogoeshome" data-author="Chesterton" data-workhref="works/whogoeshome-(chesterton)" data-aliases="{&quot;whogoeshome&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="WhoGoesHome (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/blood,motif/city,motif/home,concept/body"></span>

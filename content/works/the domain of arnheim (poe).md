@@ -25,7 +25,7 @@ tags:
 
 ## Testo / Text
 
-- [The Domain of Arnheim](/testi/poe/atomized/the_domain_of_arnheim#the_domain_of_arnheim)
+- [The Domain of Arnheim](/testi/poe/atomized/the_domain_of_arnheim#part--part_01)
 
 ## Parti / Parts
 

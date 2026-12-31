@@ -8,11 +8,10 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/everlasting_man" data-author="Chesterton" data-workhref="works/everlasting-man-(chesterton)"></div>
+<div class="atom-reader" data-work="testi/chesterton/atomized/everlasting_man" data-author="Chesterton" data-workhref="works/everlasting-man-(chesterton)" data-aliases="{&quot;everlasting_man&quot;:&quot;chapter_01_prefaratory_note&quot;}"></div>
 
 
-<span class="atom-split" data-atom="everlasting_man" data-title="everlasting man" data-chapter="" data-kind="intro"></span>
-
+<span class="atom-split" data-atom="chapter_01_prefaratory_note" data-title="everlasting man — Chapter 1: PREFARATORY NOTE" data-chapter="PREFARATORY NOTE" data-kind="chapter"></span>
 
 THE EVERLASTING MAN
 
@@ -52,11 +51,6 @@ Appendix II. On Authority and Accuracy
 
 * * *
 
-
-
-<span class="atom-split" data-atom="chapter_01_prefaratory_note" data-title="everlasting man — Chapter 1: PREFARATORY NOTE" data-chapter="PREFARATORY NOTE" data-kind="chapter"></span>
-
-
 PREFARATORY NOTE
 
 This book needs a preliminary note that its scope be not misunderstood.
@@ -83,7 +77,6 @@ but still more on having asserted the reasonable right of the amateur
 to do what he can with the facts which the specialists provide.
 
 * * *
-
 
 <span class="qlang-split" data-lang="it"></span>
 
@@ -112,8 +105,6 @@ ma ancor più per aver rivendicato il ragionevole diritto del dilettante
 a fare quel che può con i fatti che gli specialisti gli forniscono.
 
 * * *
-
-
 
 <span class="atom-split" data-atom="chapter_02_introduction--part_01" data-title="everlasting man — Chapter 2: INTRODUCTION (part 1)" data-chapter="INTRODUCTION" data-kind="excerpt"></span>
 

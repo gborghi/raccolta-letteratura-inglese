@@ -51,7 +51,7 @@ tags:
 
 ## Testo / Text
 
-- [The Canterville Ghost](/testi/wilde/atomized/021_the_canterville_ghost#021_the_canterville_ghost)
+- [The Canterville Ghost](/testi/wilde/atomized/021_the_canterville_ghost#part--part_01)
 
 ## Parti / Parts
 

@@ -27,7 +27,7 @@ tags:
 
 ## Testo / Text
 
-- [Maelzel's Chess-Player](/testi/poe/atomized/maelzel_s_chess_player#maelzel_s_chess_player)
+- [Maelzel's Chess-Player](/testi/poe/atomized/maelzel_s_chess_player#part--part_01)
 
 ## Parti / Parts
 

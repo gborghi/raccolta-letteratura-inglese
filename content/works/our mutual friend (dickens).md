@@ -51,10 +51,10 @@ tags:
 
 ## Capitoli / Chapters
 
-- [Book 1: THE CUP AND THE LIP](/testi/dickens/atomized/our_mutual_friend#chapter_01_the_cup_and_the_lip)
-- [Book 2: BIRDS OF A FEATHER](/testi/dickens/atomized/our_mutual_friend#chapter_02_birds_birds_of_a_feather)
-- [Book 3: A LONG LANE](/testi/dickens/atomized/our_mutual_friend#chapter_03_a_long_lane)
-- [Book 4: A TURNING](/testi/dickens/atomized/our_mutual_friend#chapter_04_a_turning)
+- [Book 1: THE CUP AND THE LIP](/testi/dickens/atomized/our_mutual_friend#chapter_05)
+- [Book 2: BIRDS OF A FEATHER](/testi/dickens/atomized/our_mutual_friend#chapter_22)
+- [Book 3: A LONG LANE](/testi/dickens/atomized/our_mutual_friend#chapter_39--part_01)
+- [Book 4: A TURNING](/testi/dickens/atomized/our_mutual_friend#chapter_56--part_01)
 - [Chapter 1](/testi/dickens/atomized/our_mutual_friend#chapter_05)
 - [Chapter 17](/testi/dickens/atomized/our_mutual_friend#chapter_21)
 - [Chapter 1](/testi/dickens/atomized/our_mutual_friend#chapter_22)

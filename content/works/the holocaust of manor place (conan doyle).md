@@ -29,7 +29,7 @@ tags:
 
 ## Testo / Text
 
-- [THE HOLOCAUST OF MANOR PLACE](/testi/conan_doyle/atomized/the_holocaust_of_manor_place#the_holocaust_of_manor_place)
+- [THE HOLOCAUST OF MANOR PLACE](/testi/conan_doyle/atomized/the_holocaust_of_manor_place#part--part_01)
 
 ## Parti / Parts
 

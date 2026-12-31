@@ -39,7 +39,7 @@ tags:
 
 ## Testo / Text
 
-- [The Romance of Tristan and Iseult](/testi/belloc/atomized/the_romance_of_tristan_and_iseult#the_romance_of_tristan_and_iseult)
+- [The Romance of Tristan and Iseult](/testi/belloc/atomized/the_romance_of_tristan_and_iseult#chapter_01--part_01)
 
 ## Connections
 

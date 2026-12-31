@@ -8,51 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/human-tree" data-author="Chesterton" data-workhref="works/human-tree-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="human-tree" data-title="The Human Tree" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-L'Albero Umano  
-
-Molti sono stati gli amanti della Terra,  
-provati in mari e in guerre, io credo;  
-eppure il più possente io ho veduto:  
-sì, il migliore io vidi.  
-Uno che in un campo solo  
-si ergeva più immoto d'una pietra  
-per timore che una falena volasse.  
-
-Gli [[motifs/birds|uccelli]] avevano nidificato tra i suoi capelli,  
-sulle sue scarpe muschi rari,  
-imperi d'insetti vi fiorivano,  
-vermi in antiche guerre;  
-ma i suoi occhi ardono come vetro,  
-udendo un gran mare d'erba  
-ruggire verso le [[motifs/stars|stelle]].  
-
-Da essi all'albero umano  
-[[motifs/rose|saliva]] un grido di continuo:  
-‘Tu sei immoto, Padre nostro, noi  
-volentieri vorremmo che tu annuissi.  
-Rendi i cieli come sangue sotto di te,  
-e anche se ci uccidi, noi ti conosceremo.  
-Rispondici, o Dio!  
-
-‘Mostra la tua antica fama e il tuo tuono,  
-spezza una volta la quiete in due,  
-per timore che sussurriamo, che ci [[concepts/wonder|domandiamo]]  
-sei tu davvero là?'  
-Ma io lo vidi là solo,  
-in piedi più immoto d'una pietra  
-per timore che una falena cadesse.  
-
-G.K. CHESTERTON
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/human-tree" data-author="Chesterton" data-workhref="works/human-tree-(chesterton)" data-aliases="{&quot;human-tree&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Human Tree" data-chapter="part 01" data-kind="excerpt" data-tags="motif/birds,motif/rose,motif/stars,concept/wonder"></span>

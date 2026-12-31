@@ -48,7 +48,7 @@ tags:
 
 ## Testo / Text
 
-- [De Profundis](/testi/wilde/atomized/029_de_profundis#029_de_profundis)
+- [De Profundis](/testi/wilde/atomized/029_de_profundis#part--part_01)
 
 ## Parti / Parts
 

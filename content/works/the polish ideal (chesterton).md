@@ -40,7 +40,7 @@ tags:
 
 ## Testo / Text
 
-- [The_Polish_Ideal](/testi/chesterton/atomized/the_polish_ideal#the_polish_ideal)
+- [The_Polish_Ideal](/testi/chesterton/atomized/the_polish_ideal#part--part_01)
 
 ## Parti / Parts
 

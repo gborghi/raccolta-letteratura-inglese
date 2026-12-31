@@ -41,7 +41,7 @@ tags:
 
 ## Testo / Text
 
-- [cheese](/testi/chesterton/atomized/cheese#cheese)
+- [cheese](/testi/chesterton/atomized/cheese#part--part_01)
 
 ## Parti / Parts
 

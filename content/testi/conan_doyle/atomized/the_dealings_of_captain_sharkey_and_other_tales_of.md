@@ -7,30 +7,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_dealings_of_captain_sharkey_and_other_tales_of" data-author="Conan Doyle"></div>
-
-
-<span class="atom-split" data-atom="the_dealings_of_captain_sharkey_and_other_tales_of" data-title="THE DEALINGS OF CAPTAIN SHARKEY AND OTHER TALES OF PIRATES" data-chapter="" data-kind="intro"></span>
-
-
-THE DEALINGS OF CAPTAIN SHARKEY AND OTHER TALES OF PIRATES
-CONTENTS
-TALES OF PIRATES
-CAPTAIN SHARKEY: HOW THE GOVERNOR OF SAINT KITT’S CAME HOME
-THE DEALINGS OF CAPTAIN SHARKEY WITH STEPHEN CRADDOCK
-THE BLIGHTING OF SHARKEY
-HOW COPLEY BANKS SLEW CAPTAIN SHARKEY
-THE “SLAPPING SAL”
-A PIRATE OF THE LAND: ONE CROWDED HOUR
-TALES OF BLUE WATER
-THE STRIPED CHEST
-THE CAPTAIN OF THE “POLESTAR”
-THE FIEND OF THE COOPERAGE
-JELLAND’S VOYAGE
-J. HABAKUK JEPHSON’S STATEMENT
-THAT LITTLE SQUARE BOX
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_dealings_of_captain_sharkey_and_other_tales_of" data-author="Conan Doyle" data-aliases="{&quot;the_dealings_of_captain_sharkey_and_other_tales_of&quot;:&quot;story_01_tales_of_pirates&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_tales_of_pirates" data-title="THE DEALINGS OF CAPTAIN SHARKEY AND OTHER TALES OF PIRATES — TALES OF PIRATES" data-chapter="TALES OF PIRATES" data-kind="story" data-tags="archetype/villain,motif/the_sea,motif/ship,motif/flag,motif/piracy,form/short_story,form/adventure_fiction,setting/the_sea,character/captain_sharkey"></span>

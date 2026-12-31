@@ -8,13 +8,7 @@ tags:
   - author/Poe
 ---
 
-<div class="atom-reader" data-work="testi/poe/atomized/the_mystery_of_marie_roget" data-author="Poe" data-workhref="works/the-mystery-of-marie-roget-(poe)"></div>
-
-
-<span class="atom-split" data-atom="the_mystery_of_marie_roget" data-title="The Mystery of Marie Roget" data-chapter="" data-kind="intro"></span>
-
-
-
+<div class="atom-reader" data-work="testi/poe/atomized/the_mystery_of_marie_roget" data-author="Poe" data-workhref="works/the-mystery-of-marie-roget-(poe)" data-aliases="{&quot;the_mystery_of_marie_roget&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Mystery of Marie Roget (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/child,archetype/shadow,motif/death,motif/dreams,motif/supernatural,motif/time,concept/beauty,form/tragedy,histref/reformation,setting/new_york"></span>

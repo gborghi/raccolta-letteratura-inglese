@@ -28,7 +28,7 @@ tags:
 
 ## Testo / Text
 
-- [Diddling](/testi/poe/atomized/diddling#diddling)
+- [Diddling](/testi/poe/atomized/diddling#part--part_01)
 
 ## Parti / Parts
 

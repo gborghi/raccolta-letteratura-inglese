@@ -30,7 +30,7 @@ tags:
 
 ## Testo / Text
 
-- [A Predicament](/testi/poe/atomized/a_predicament#a_predicament)
+- [A Predicament](/testi/poe/atomized/a_predicament#part--part_01)
 
 ## Parti / Parts
 

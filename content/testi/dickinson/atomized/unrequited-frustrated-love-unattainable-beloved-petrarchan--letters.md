@@ -413,7 +413,7 @@ Con le tue stesse parole incantevoli… perché la voce è il palazzo di tutti n
 
 
 
-<span class="atom-split" data-atom="thomas_wentworth_higginson" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="archetype/mentor,motif/summer,motif/home,concept/friendship,concept/patience_and_waiting,concept/education,form/letter,histref/greek_mythology,cluster/unrequited_frustrated_love,cluster/unattainable_beloved,cluster/petrarchan_sonnet"></span>
+<span class="atom-split" data-atom="thomas_wentworth_higginson_copy_1" data-title="To Mr. Thomas Wentworth Higginson" data-chapter="" data-kind="intro" data-tags="archetype/mentor,motif/summer,motif/home,concept/friendship,concept/patience_and_waiting,concept/education,form/letter,histref/greek_mythology,cluster/unrequited_frustrated_love,cluster/unattainable_beloved,cluster/petrarchan_sonnet"></span>
 
 
 DEAR FRIEND,—Whom my dog understood could not elude others.

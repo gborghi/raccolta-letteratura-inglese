@@ -49,8 +49,8 @@ tags:
 
 ## Capitoli / Chapters
 
-- [SOME ASPECTS OF THE LAND--](/testi/chesterton/atomized/sanity#story_06_some_aspects_of_the_land)
-- [SOME ASPECTS OF MACHINERY--](/testi/chesterton/atomized/sanity#story_10_some_aspects_of_machinery)
+- [SOME ASPECTS OF THE LAND--](/testi/chesterton/atomized/sanity#story_07_the_simple_truth_truth--part_01)
+- [SOME ASPECTS OF MACHINERY--](/testi/chesterton/atomized/sanity#story_11_the_wheel_wheel_of_fate--part_01)
 
 
 <div class="work-readability" style="border:1px solid var(--lightgray,#e5e5e5);border-radius:8px;padding:.5rem .7rem;margin:.7rem 0;font-size:.9rem"><span style="color:var(--gray,#888);text-transform:uppercase;font-size:.72rem;letter-spacing:.03em;margin-right:.4rem">Readability (prose)</span><span style="display:inline-block;margin:0 .5rem"><b style="font-size:1.05em">57.9</b> <span style="color:var(--gray,#888);font-size:.8em">Flesch ease</span></span><span style="display:inline-block;margin:0 .5rem"><b style="font-size:1.05em">11.4</b> <span style="color:var(--gray,#888);font-size:.8em">FK grade</span></span><span style="display:inline-block;margin:0 .5rem"><b style="font-size:1.05em">14.8</b> <span style="color:var(--gray,#888);font-size:.8em">Fog</span></span><span style="display:inline-block;margin:0 .5rem"><b style="font-size:1.05em">12%</b> <span style="color:var(--gray,#888);font-size:.8em">complex</span></span><span style="display:inline-block;margin:0 .5rem"><b style="font-size:1.05em">24.9</b> <span style="color:var(--gray,#888);font-size:.8em">words/sent</span></span></div>

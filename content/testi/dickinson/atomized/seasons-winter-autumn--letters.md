@@ -52,7 +52,7 @@ Troverai quelle colline azzurre, Austin, con le ombre autunnali che vi riposano 
 
 
 
-<span class="atom-split" data-atom="_anthon" data-title="To Mrs. Anthon" data-chapter="" data-kind="intro" data-tags="topos/book_of_nature,motif/autumn,motif/frost,motif/seed_and_germination,motif/nature,concept/metamorphosis,concept/transience,concept/the_natural_order,form/lyric,form/letter,cluster/seasons,cluster/winter,cluster/autumn"></span>
+<span class="atom-split" data-atom="_anthon_copy_1" data-title="To Mrs. Anthon" data-chapter="" data-kind="intro" data-tags="topos/book_of_nature,motif/autumn,motif/frost,motif/seed_and_germination,motif/nature,concept/metamorphosis,concept/transience,concept/the_natural_order,form/lyric,form/letter,cluster/seasons,cluster/winter,cluster/autumn"></span>
 
 
 There are two ripenings, one of sight, Whose forces spheric [[motifs/wind|wind]], Until the velvet product Drops spicy to the ground. A homelier maturing, A process in the burr That teeth of frosts alone disclose On far October air.

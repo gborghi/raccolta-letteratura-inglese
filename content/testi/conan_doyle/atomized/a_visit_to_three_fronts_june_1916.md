@@ -8,20 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/a_visit_to_three_fronts_june_1916" data-author="Conan Doyle" data-workhref="works/a-visit-to-three-fronts,-june-1916-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="a_visit_to_three_fronts_june_1916" data-title="A VISIT TO THREE FRONTS. JUNE 1916" data-chapter="" data-kind="intro"></span>
-
-
-A VISIT TO THREE FRONTS. JUNE 1916
-CONTENTS
-PREFACE
-A GLIMPSE OF THE BRITISH ARMY
-A GLIMPSE OF THE ITALIAN ARMY
-A GLIMPSE OF THE FRENCH LINE
-
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/a_visit_to_three_fronts_june_1916" data-author="Conan Doyle" data-workhref="works/a-visit-to-three-fronts,-june-1916-(conan-doyle)" data-aliases="{&quot;a_visit_to_three_fronts_june_1916&quot;:&quot;story_01_preface&quot;}"></div>
 
 
 <span class="atom-split" data-atom="story_01_preface" data-title="A VISIT TO THREE FRONTS. JUNE 1916 — PREFACE" data-chapter="PREFACE" data-kind="story" data-tags="concept/war_and_its_cost,concept/nationalism_and_patriotism,form/nonfiction,histref/the_first_world_war,setting/italy,setting/the_battlefield"></span>

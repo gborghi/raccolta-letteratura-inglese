@@ -8,49 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/great-minimum" data-author="Chesterton" data-workhref="works/great-minimum-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="great-minimum" data-title="The Great Minimum" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il Grande Minimo  
-
-È qualcosa aver pianto come abbiamo pianto,  
-è qualcosa aver fatto come abbiamo fatto,  
-è qualcosa aver vegliato mentre tutti dormivano,  
-e visto le [[motifs/stars|stelle]] che mai vedono il sole.  
-
-È qualcosa aver respirato la mistica [[motifs/rose|rosa]],  
-benché si spezzi e lasci le verghe spinose,  
-è qualcosa aver patito una volta la fame come quelli  
-che devon patirla, chi ha mangiato il pane degli dèi.  
-
-Averti veduta e il tuo volto indimenticato,  
-ardito come uno squillo di trombe alla mischia,  
-puro come bianchi gigli in uno spazio d'acque,  
-sarebbe qualcosa, anche se oggi tu m'abbandonassi.  
-
-Aver conosciuto le cose che ai deboli restan celate,  
-perigliose passioni antiche, strane e sublimi;  
-è qualcosa esser più saggi del mondo,  
-è qualcosa esser più vecchi del cielo.  
-
-In un [[motifs/time|tempo]] di tarme scettiche e ruggini ciniche,  
-e vite impinguate che della loro dolcezza si stancano,  
-in un mondo d'amori fuggevoli e brame che svaniscono,  
-è qualcosa esser certi d'un [[motifs/desire|desiderio]].  
-
-Ecco, benedette le nostre orecchie ché hanno udito;  
-sì, benedetti i nostri occhi ché hanno veduto:  
-scoppi il tuono su uomo e bestia e uccello  
-e la [[motifs/lightning|folgore]]. È qualcosa essere stati.  
-
-G.K.Chesterton
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/great-minimum" data-author="Chesterton" data-workhref="works/great-minimum-(chesterton)" data-aliases="{&quot;great-minimum&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Great Minimum" data-chapter="part 01" data-kind="excerpt" data-tags="motif/desire,motif/lightning,motif/rose,motif/stars,motif/time"></span>

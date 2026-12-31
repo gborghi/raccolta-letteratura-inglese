@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [penny-dreadfuls](/testi/chesterton/atomized/penny-dreadfuls#penny-dreadfuls)
+- [penny-dreadfuls](/testi/chesterton/atomized/penny-dreadfuls#part--part_01)
 
 ## Parti / Parts
 

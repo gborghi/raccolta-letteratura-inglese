@@ -8,13 +8,7 @@ tags:
   - author/Sayers
 ---
 
-<div class="atom-reader" data-work="testi/sayers/atomized/the_lost_tools_of_learning" data-author="Sayers" data-workhref="works/the-lost-tools-of-learning-(sayers)"></div>
-
-
-<span class="atom-split" data-atom="the_lost_tools_of_learning" data-title="The Lost Tools of Learning" data-chapter="" data-kind="intro"></span>
-
-
-
+<div class="atom-reader" data-work="testi/sayers/atomized/the_lost_tools_of_learning" data-author="Sayers" data-workhref="works/the-lost-tools-of-learning-(sayers)" data-aliases="{&quot;the_lost_tools_of_learning&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Lost Tools of Learning (part 1)" data-chapter="part 01" data-kind="excerpt" data-tags="motif/childhood,motif/time,motif/wheel,concept/education,concept/freedom,concept/hope,concept/truth,setting/oxford"></span>

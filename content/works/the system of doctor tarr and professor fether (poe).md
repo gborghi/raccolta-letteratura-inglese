@@ -24,7 +24,7 @@ tags:
 
 ## Testo / Text
 
-- [The System of Doctor Tarr and Professor Fether](/testi/poe/atomized/the_system_of_doctor_tarr_and_professor_fether#the_system_of_doctor_tarr_and_professor_fether)
+- [The System of Doctor Tarr and Professor Fether](/testi/poe/atomized/the_system_of_doctor_tarr_and_professor_fether#part--part_01)
 
 ## Parti / Parts
 

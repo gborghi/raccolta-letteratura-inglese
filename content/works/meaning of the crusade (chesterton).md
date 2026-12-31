@@ -66,7 +66,7 @@ tags:
 
 ## Testo / Text
 
-- [meaning of the crusade](/testi/chesterton/atomized/meaning_of_the_crusade#meaning_of_the_crusade)
+- [meaning of the crusade](/testi/chesterton/atomized/meaning_of_the_crusade#part--part_01)
 
 ## Parti / Parts
 

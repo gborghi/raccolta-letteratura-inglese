@@ -30,7 +30,7 @@ tags:
 
 ## Testo / Text
 
-- [THROUGH THE MAGIC DOOR](/testi/conan_doyle/atomized/through_the_magic_door#through_the_magic_door)
+- [THROUGH THE MAGIC DOOR](/testi/conan_doyle/atomized/through_the_magic_door#part--part_01)
 
 ## Parti / Parts
 

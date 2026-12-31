@@ -29,7 +29,7 @@ tags:
 
 ## Testo / Text
 
-- [The Fall of the House of Usher](/testi/poe/atomized/the_fall_of_the_house_of_usher#the_fall_of_the_house_of_usher)
+- [The Fall of the House of Usher](/testi/poe/atomized/the_fall_of_the_house_of_usher#part--part_01)
 
 ## Parti / Parts
 

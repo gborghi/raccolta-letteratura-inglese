@@ -8,54 +8,7 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/the_mystery_of_edwin_drood" data-author="Dickens" data-workhref="works/the-mystery-of-edwin-drood-(dickens)"></div>
-
-
-<span class="atom-split" data-atom="the_mystery_of_edwin_drood" data-title="The Mystery of Edwin Drood" data-chapter="" data-kind="intro"></span>
-
-
-The Mystery of [[characters/edwin-drood|Edwin Drood]]
-
-by Charles Dickens
-
-
-Contents
-
-CHAPTER I. THE [[motifs/dawn|DAWN]]
-CHAPTER II. A DEAN, AND A CHAPTER ALSO
-CHAPTER III. THE NUNS’ HOUSE
-CHAPTER IV. MR. SAPSEA
-CHAPTER V. MR. [[characters/durdles|DURDLES]] AND FRIEND
-CHAPTER VI. PHILANTHROPY IN MINOR CANON CORNER
-CHAPTER VII. MORE CONFIDENCES THAN ONE
-CHAPTER VIII. DAGGERS DRAWN
-CHAPTER IX. [[motifs/birds|BIRDS]] IN THE BUSH
-CHAPTER X. SMOOTHING THE WAY
-CHAPTER XI. A PICTURE AND A RING
-CHAPTER XII. A [[motifs/night|NIGHT]] WITH [[characters/durdles|DURDLES]]
-CHAPTER XIII. BOTH AT THEIR BEST
-CHAPTER XIV. WHEN SHALL THESE THREE MEET AGAIN?
-CHAPTER XV. IMPEACHED
-CHAPTER XVI. DEVOTED
-CHAPTER XVII. PHILANTHROPY, PROFESSIONAL AND UNPROFESSIONAL
-CHAPTER XVIII. A SETTLER IN CLOISTERHAM
-CHAPTER XIX. [[archetypes/shadow|SHADOW]] ON THE SUN-DIAL
-CHAPTER XX. A FLIGHT
-CHAPTER XXI. A RECOGNITION
-CHAPTER XXII. A GRITTY STATE OF THINGS COMES ON
-CHAPTER XXIII. THE [[motifs/dawn|DAWN]] AGAIN
-
-
-
-
-THE MYSTERY OF [[characters/edwin-drood|EDWIN DROOD]]
-
-[Illustration: Rochester [[settings/castle|castle]]]
-
-
-
-
-
+<div class="atom-reader" data-work="testi/dickens/atomized/the_mystery_of_edwin_drood" data-author="Dickens" data-workhref="works/the-mystery-of-edwin-drood-(dickens)" data-aliases="{&quot;the_mystery_of_edwin_drood&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="The Mystery of Edwin Drood — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="motif/dawn,motif/flowers,motif/lightning,motif/sleep,motif/soul,motif/well,motif/window,concept/self,setting/cathedral,setting/court,character/edwin_drood,character/phantom"></span>

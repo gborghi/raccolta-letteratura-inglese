@@ -8,47 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_emerald_of_catherine_the_great" data-author="Belloc" data-workhref="works/the-emerald-of-catherine-the-great-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="the_emerald_of_catherine_the_great" data-title="The Emerald of Catherine the Great" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-TO MAURICE BARING
-
-CHAPTER ONE
-
-CHAPTER TWO
-
-CHAPTER THREE
-
-CHAPTER FOUR
-
-CHAPTER FIVE
-
-CHAPTER SIX
-
-CHAPTER SEVEN
-
-CHAPTER EIGHT
-
-CHAPTER NINE
-
-CHAPTER TEN
-
-CHAPTER ELEVEN
-
-CHAPTER TWELVE
-
-CHAPTER THIRTEEN
-
-CHAPTER FOURTEEN
-
-CHAPTER FIFTEEN
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/the_emerald_of_catherine_the_great" data-author="Belloc" data-workhref="works/the-emerald-of-catherine-the-great-(belloc)" data-aliases="{&quot;the_emerald_of_catherine_the_great&quot;:&quot;chapter_01_sixteen&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_sixteen" data-title="The Emerald of Catherine the Great — Chapter 1: SIXTEEN" data-chapter="SIXTEEN" data-kind="chapter" data-tags="setting/russia"></span>

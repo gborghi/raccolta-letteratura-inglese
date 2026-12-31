@@ -30,7 +30,7 @@ tags:
 
 ## Testo / Text
 
-- [THE DEBATABLE CASE OF MRS. EMSLEY](/testi/conan_doyle/atomized/the_debatable_case_of_mrs_emsley#the_debatable_case_of_mrs_emsley)
+- [THE DEBATABLE CASE OF MRS. EMSLEY](/testi/conan_doyle/atomized/the_debatable_case_of_mrs_emsley#part--part_01)
 
 ## Parti / Parts
 

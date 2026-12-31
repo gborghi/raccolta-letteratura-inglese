@@ -28,7 +28,7 @@ tags:
 
 ## Testo / Text
 
-- [UNCOLLECTED SHORT STORIES](/testi/conan_doyle/atomized/uncollected_short_stories#uncollected_short_stories)
+- [UNCOLLECTED SHORT STORIES](/testi/conan_doyle/atomized/uncollected_short_stories#part--part_01)
 
 ## Parti / Parts
 

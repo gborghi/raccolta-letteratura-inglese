@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [Two_Kinds_of_Paradox](/testi/chesterton/atomized/two_kinds_of_paradox#two_kinds_of_paradox)
+- [Two_Kinds_of_Paradox](/testi/chesterton/atomized/two_kinds_of_paradox#part--part_01)
 
 ## Parti / Parts
 

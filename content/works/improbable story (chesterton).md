@@ -41,7 +41,7 @@ tags:
 
 ## Testo / Text
 
-- [improbable_story](/testi/chesterton/atomized/improbable_story#improbable_story)
+- [improbable_story](/testi/chesterton/atomized/improbable_story#part--part_01)
 
 ## Parti / Parts
 

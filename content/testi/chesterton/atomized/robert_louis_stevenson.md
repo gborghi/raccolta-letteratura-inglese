@@ -8,67 +8,10 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/robert_louis_stevenson" data-author="Chesterton" data-workhref="works/robert-louis-stevenson-(chesterton)"></div>
+<div class="atom-reader" data-work="testi/chesterton/atomized/robert_louis_stevenson" data-author="Chesterton" data-workhref="works/robert-louis-stevenson-(chesterton)" data-aliases="{&quot;robert_louis_stevenson&quot;:&quot;chapter_02--part_01&quot;,&quot;chapter_01&quot;:&quot;chapter_02--part_01&quot;}"></div>
 
 
-<span class="atom-split" data-atom="robert_louis_stevenson" data-title="Robert Louis Stevenson" data-chapter="" data-kind="intro"></span>
-
-
-ROBERT LOUIS STEVENSON BY G. K. CHESTERTON
-
-[[settings/new-york|NEW YORK]] DODD, MEAD & COMPANY 1928
-
-COPYRIGHT, 1928 By DODD, MEAD AND COMPANY, INC.
-
-PRINTED IN U. S. A.
-
-MANUFACTURED IN THE UNITED STATES OF [[settings/america|AMERICA]] BY THE VAIL-BALLOU PRESS,
-INC., BINGHAMTON, N. Y.
-
-CONTENTS
-
-
-
-
-<span class="atom-split" data-atom="chapter_01" data-title="Robert Louis Stevenson — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="form/literary_criticism,form/biography,setting/edinburgh,character/robert_louis_stevenson,character/skelt"></span>
-
-
-CHAPTER
-
-I "THE MYTH OF STEVENSON"
-II IN THE COUNTRY OF SKELT
-III YOUTH AND EDINBURGH
-IV THE REACTION TO ROMANCE
-V THE SCOTTISH STORIES
-VI THE STYLE OF STEVENSON
-VII EXPERIMENT AND RANGE
-VIII THE LIMITS OF A CRAFT
-IX THE PHILOSOPHY OF GESTURE
-X THE MORAL OF STEVENSON
-
-* * * *
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-CAPITOLO
-
-I "IL MITO DI STEVENSON"
-II NEL PAESE DI SKELT
-III GIOVINEZZA ED EDIMBURGO
-IV LA REAZIONE VERSO IL ROMANZESCO
-V I RACCONTI SCOZZESI
-VI LO STILE DI STEVENSON
-VII SPERIMENTAZIONE E VARIETÀ
-VIII I LIMITI DI UN MESTIERE
-IX LA FILOSOFIA DEL GESTO
-X LA MORALE DI STEVENSON
-
-* * * *
-
-
-
-<span class="atom-split" data-atom="chapter_02--part_01" data-title="Robert Louis Stevenson — Chapter 1 (part 1)" data-chapter="Chapter 02" data-kind="excerpt" data-tags="archetype/child,motif/love,motif/road,motif/time,motif/well,motif/winter,concept/beauty,concept/courage,concept/doubt,concept/fear,concept/freedom,concept/paradox,concept/truth,form/biography,form/sketch,form/tragedy,histref/america,setting/america,setting/mountains,character/michael"></span>
+<span class="atom-split" data-atom="chapter_02--part_01" data-title="Robert Louis Stevenson — Chapter 1 (part 1)" data-chapter="Chapter 02" data-kind="excerpt" data-tags="archetype/child,motif/love,motif/road,motif/time,motif/well,motif/winter,concept/beauty,concept/courage,concept/doubt,concept/fear,concept/freedom,concept/paradox,concept/truth,form/biography,form/sketch,form/tragedy,histref/america,setting/america,setting/mountains,character/michael,form/literary_criticism,setting/edinburgh,character/robert_louis_stevenson,character/skelt"></span>
 
 
 CHAPTER I

@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [Belinda](/testi/belloc/atomized/belinda#belinda)
+- [Belinda](/testi/belloc/atomized/belinda#part--part_01)
 
 ## Parti / Parts
 

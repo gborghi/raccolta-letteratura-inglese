@@ -38,7 +38,7 @@ tags:
 
 ## Testo / Text
 
-- [The Mystery of Marie Roget](/testi/poe/atomized/the_mystery_of_marie_roget#the_mystery_of_marie_roget)
+- [The Mystery of Marie Roget](/testi/poe/atomized/the_mystery_of_marie_roget#part--part_01)
 
 ## Parti / Parts
 

@@ -35,7 +35,7 @@ tags:
 
 ## Testo / Text
 
-- [Compulsory_Education](/testi/chesterton/atomized/compulsory_education#compulsory_education)
+- [Compulsory_Education](/testi/chesterton/atomized/compulsory_education#part--part_01)
 
 ## Parti / Parts
 

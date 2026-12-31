@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [Lambkin’s Remains](/testi/belloc/atomized/lambkins_remains#lambkins_remains)
+- [Lambkin’s Remains](/testi/belloc/atomized/lambkins_remains#part--part_01)
 
 ## Parti / Parts
 

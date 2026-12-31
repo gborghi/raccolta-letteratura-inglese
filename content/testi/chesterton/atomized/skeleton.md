@@ -8,28 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/skeleton" data-author="Chesterton" data-workhref="works/skeleton-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="skeleton" data-title="The Skeleton" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Lo Scheletro  
-
-Fringuello ciarliero e mosca d'[[motifs/water|acqua]]  
-Non son più lieti di me;  
-Qui tra i [[motifs/flowers|fiori]] giaccio  
-Ridendo eternamente.  
-No; non posso dirne il meglio;  
-Certo, amici, avrei dovuto immaginarlo:  
-La [[motifs/death|Morte]] era solo lo scherzo del buon [[archetypes/king|Re]],  
-Era nascosto con tanta cura.  
-
-G.K. CHESTERTON
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/skeleton" data-author="Chesterton" data-workhref="works/skeleton-(chesterton)" data-aliases="{&quot;skeleton&quot;:&quot;part--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="part--part_01" data-title="The Skeleton" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/king,motif/death,motif/flowers,motif/water"></span>

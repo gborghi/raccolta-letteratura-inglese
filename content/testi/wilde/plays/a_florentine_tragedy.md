@@ -8,17 +8,7 @@ tags:
   - author/Wilde
 ---
 
-<div class="atom-reader" data-work="testi/wilde/plays/a_florentine_tragedy" data-author="Wilde" data-workhref="works/a-florentine-tragedy-(wilde)"></div>
-
-
-<span class="atom-split" data-atom="a_florentine_tragedy" data-title="A Florentine Tragedy" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-# Una Tragedia fiorentina
-
+<div class="atom-reader" data-work="testi/wilde/plays/a_florentine_tragedy" data-author="Wilde" data-workhref="works/a-florentine-tragedy-(wilde)" data-aliases="{&quot;a_florentine_tragedy&quot;:&quot;act_1--scene_1--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="act_1--scene_1--part_01" data-title="A Florentine Tragedy — Act 1 [1]" data-chapter="part 01" data-kind="excerpt" data-tags="motif/garden,motif/moon,motif/night,motif/stars,concept/beauty,concept/honour,concept/loneliness,form/fragment,form/tragedy,form/translation,character/bianca,character/diana,character/guido_bardi,character/simone"></span>

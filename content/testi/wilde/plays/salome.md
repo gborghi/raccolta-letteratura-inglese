@@ -8,17 +8,7 @@ tags:
   - author/Wilde
 ---
 
-<div class="atom-reader" data-work="testi/wilde/plays/salome" data-author="Wilde" data-workhref="works/salome-(wilde)"></div>
-
-
-<span class="atom-split" data-atom="salome" data-title="Salome" data-chapter="" data-kind="intro"></span>
-
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-
-
+<div class="atom-reader" data-work="testi/wilde/plays/salome" data-author="Wilde" data-workhref="works/salome-(wilde)" data-aliases="{&quot;salome&quot;:&quot;act_1--scene_1--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="act_1--scene_1--part_01" data-title="Salome — Act 1 [1]" data-chapter="part 01" data-kind="excerpt" data-tags="archetype/prophet,archetype/shadow,motif/mirror,motif/moon,motif/night,motif/rose,character/herod_antipas,character/herodias,character/iokanaan,character/salome,character/young_syrian"></span>

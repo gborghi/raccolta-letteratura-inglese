@@ -8,26 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/theappoftyranny" data-author="Chesterton" data-workhref="works/theappoftyranny-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="theappoftyranny" data-title="The Appetite of Tyranny" data-chapter="" data-kind="intro"></span>
-
-
-
-Produced by Robert Shimmin, Piotr Przemyslaw Karwasz and PG Distributed
-
-Proofreaders
-
-THE APPETITE OF TYRANNY
-
-_Including Letters to an Old Garibaldian_
-
-_By_ G.K. CHESTERTON
-
-CONTENTS
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/theappoftyranny" data-author="Chesterton" data-workhref="works/theappoftyranny-(chesterton)" data-aliases="{&quot;theappoftyranny&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="TheAppOfTyranny — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="archetype/villain,motif/crown,motif/fire,motif/poison,motif/road,motif/time,motif/well,concept/doubt,concept/faith,concept/greed,concept/history,concept/hope,concept/madness,concept/truth,form/history,setting/germany,setting/italy,setting/russia,character/maria"></span>

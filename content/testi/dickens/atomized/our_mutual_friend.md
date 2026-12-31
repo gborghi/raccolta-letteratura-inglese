@@ -8,132 +8,10 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/our_mutual_friend" data-author="Dickens" data-workhref="works/our-mutual-friend-(dickens)"></div>
+<div class="atom-reader" data-work="testi/dickens/atomized/our_mutual_friend" data-author="Dickens" data-workhref="works/our-mutual-friend-(dickens)" data-aliases="{&quot;our_mutual_friend&quot;:&quot;chapter_05&quot;,&quot;chapter_01_the_cup_and_the_lip&quot;:&quot;chapter_05&quot;,&quot;chapter_02_birds_birds_of_a_feather&quot;:&quot;chapter_22&quot;,&quot;chapter_03_a_long_lane&quot;:&quot;chapter_39--part_01&quot;,&quot;chapter_04_a_turning&quot;:&quot;chapter_56--part_01&quot;}"></div>
 
 
-<span class="atom-split" data-atom="our_mutual_friend" data-title="Our Mutual Friend" data-chapter="" data-kind="intro"></span>
-
-
-OUR MUTUAL FRIEND
-
-Charles Dickens
-
-
-
-
-CONTENTS
-
-
-
-
-
-<span class="atom-split" data-atom="chapter_01_the_cup_and_the_lip" data-title="Our Mutual Friend — Book 1: THE CUP AND THE LIP" data-chapter="THE CUP AND THE LIP" data-kind="chapter" data-tags="motif/marriage"></span>
-
-
-Book the First—THE CUP AND THE LIP
-
-1. ON THE LOOK OUT
-2. THE MAN FROM SOMEWHERE
-3. ANOTHER MAN
-4. THE R. WILFER FAMILY
-5. BOFFIN’S BOWER
-6. CUT ADRIFT
-7. MR WEGG LOOKS AFTER HIMSELF
-8. MR BOFFIN IN CONSULTATION
-9. MR AND MRS BOFFIN IN CONSULTATION
-10. A [[motifs/marriage|MARRIAGE]] CONTRACT
-11. PODSNAPPERY
-12. THE SWEAT OF AN HONEST MAN’S BROW
-13. TRACKING THE BIRD OF PREY
-14. THE BIRD OF PREY BROUGHT DOWN
-15. TWO NEW SERVANTS
-16. MINDERS AND RE-MINDERS
-17. A DISMAL SWAMP
-
-
-
-
-<span class="atom-split" data-atom="chapter_02_birds_birds_of_a_feather" data-title="Our Mutual Friend — Book 2: BIRDS OF A FEATHER" data-chapter="Birds BIRDS OF A FEATHER" data-kind="chapter" data-tags="archetype/innocent,archetype/orphan,motif/birds,form/riddle"></span>
-
-
-Book the Second—[[motifs/birds|BIRDS]] OF A FEATHER
-
-1. OF AN EDUCATIONAL CHARACTER
-2. STILL EDUCATIONAL
-3. A PIECE OF WORK
-4. CUPID PROMPTED
-5. MERCURY PROMPTING
-6. A [[forms/riddle|RIDDLE]] WITHOUT AN ANSWER
-7. IN WHICH A FRIENDLY MOVE IS ORIGINATED
-8. IN WHICH AN [[archetypes/innocent|INNOCENT]] ELOPEMENT OCCURS
-9. IN WHICH THE [[archetypes/orphan|ORPHAN]] MAKES HIS WILL
-10. A SUCCESSOR
-11. SOME AFFAIRS OF THE HEART
-12. MORE [[motifs/birds|BIRDS]] OF PREY
-13. A SOLO AND A DUETT
-14. STRONG OF PURPOSE
-15. THE WHOLE CASE SO FAR
-16. AN ANNIVERSARY OCCASION
-
-
-
-
-<span class="atom-split" data-atom="chapter_03_a_long_lane" data-title="Our Mutual Friend — Book 3: A LONG LANE" data-chapter="A LONG LANE" data-kind="chapter" data-tags="motif/journey,character/chorus"></span>
-
-
-Book the Third—A LONG LANE
-
-1. LODGERS IN QUEER STREET
-2. A RESPECTED FRIEND IN A NEW ASPECT
-3. THE SAME RESPECTED FRIEND IN MORE ASPECTS THAN ONE
-4. A HAPPY RETURN OF THE DAY
-5. THE GOLDEN DUSTMAN FALLS INTO BAD COMPANY
-6. THE GOLDEN DUSTMAN FALLS INTO WORSE COMPANY
-7. THE FRIENDLY MOVE TAKES UP A STRONG POSITION
-8. THE END OF A LONG [[motifs/journey|JOURNEY]]
-9. SOMEBODY BECOMES THE SUBJECT OF A PREDICTION
-10. SCOUTS OUT
-11. IN THE DARK
-12. MEANING MISCHIEF
-13. GIVE A DOG A BAD NAME, AND HANG HIM
-14. MR WEGG PREPARES A GRINDSTONE FOR MR BOFFIN’S NOSE
-15. THE GOLDEN DUSTMAN AT HIS WORST
-16. THE FEAST OF THE THREE HOBGOBLINS
-17. A SOCIAL [[characters/chorus|CHORUS]]
-
-
-
-
-<span class="atom-split" data-atom="chapter_04_a_turning" data-title="Our Mutual Friend — Book 4: A TURNING" data-chapter="A TURNING" data-kind="chapter" data-tags="archetype/shadow,motif/dust,character/cain"></span>
-
-
-Book the Fourth—A TURNING
-
-1. SETTING TRAPS
-2. THE GOLDEN DUSTMAN RISES A LITTLE
-3. THE GOLDEN DUSTMAN SINKS AGAIN
-4. A RUNAWAY MATCH
-5. CONCERNING THE MENDICANT’S BRIDE
-6. A CRY FOR HELP
-7. BETTER TO BE ABEL THAN [[characters/cain|CAIN]]
-8. A FEW GRAINS OF PEPPER
-9. TWO PLACES VACATED
-10. THE DOLLS’ DRESSMAKER DISCOVERS A WORD
-11. EFFECT IS GIVEN TO THE DOLLS’ DRESSMAKER’S DISCOVERY
-12. THE PASSING [[archetypes/shadow|SHADOW]]
-13. SHOWING HOW THE GOLDEN DUSTMAN HELPED TO SCATTER [[motifs/dust|DUST]]
-14. CHECKMATE TO THE FRIENDLY MOVE
-15. WHAT WAS CAUGHT IN THE TRAPS THAT WERE SET
-16. PERSONS AND THINGS IN GENERAL
-17. THE VOICE OF SOCIETY
-
-
-POSTSCRIPT, IN LIEU OF PREFACE
-
-
-
-
-<span class="atom-split" data-atom="chapter_05" data-title="Our Mutual Friend — Chapter 1" data-chapter="Chapter 05" data-kind="chapter" data-tags="motif/autumn,motif/blood,motif/fire,motif/home,motif/river,motif/ship,motif/silence,motif/time,motif/water,motif/well,form/inscription,setting/london,setting/ship,character/bottom"></span>
+<span class="atom-split" data-atom="chapter_05" data-title="Our Mutual Friend — Chapter 1" data-chapter="Chapter 05" data-kind="chapter" data-tags="motif/autumn,motif/blood,motif/fire,motif/home,motif/river,motif/ship,motif/silence,motif/time,motif/water,motif/well,form/inscription,setting/london,setting/ship,character/bottom,motif/marriage"></span>
 
 
 BOOK THE FIRST — THE CUP AND THE LIP
@@ -10410,7 +10288,7 @@ he expects to find something.
 
 
 
-<span class="atom-split" data-atom="chapter_22" data-title="Our Mutual Friend — Chapter 1" data-chapter="Chapter 22" data-kind="chapter" data-tags="motif/birds"></span>
+<span class="atom-split" data-atom="chapter_22" data-title="Our Mutual Friend — Chapter 1" data-chapter="Chapter 22" data-kind="chapter" data-tags="motif/birds,archetype/innocent,archetype/orphan,form/riddle"></span>
 
 
 BOOK THE SECOND — [[motifs/birds|BIRDS]] OF A FEATHER
@@ -20608,7 +20486,7 @@ forehead still, and his head in a whirl.
 
 
 
-<span class="atom-split" data-atom="chapter_39--part_01" data-title="Our Mutual Friend — Chapter 1 (part 1)" data-chapter="Chapter 39" data-kind="excerpt" data-tags="motif/city,motif/clock,motif/desire,motif/fire,motif/grave,motif/night,motif/rose,motif/sleep,motif/snow,motif/time,motif/window,concept/fear,concept/history,form/history,setting/london"></span>
+<span class="atom-split" data-atom="chapter_39--part_01" data-title="Our Mutual Friend — Chapter 1 (part 1)" data-chapter="Chapter 39" data-kind="excerpt" data-tags="motif/city,motif/clock,motif/desire,motif/fire,motif/grave,motif/night,motif/rose,motif/sleep,motif/snow,motif/time,motif/window,concept/fear,concept/history,form/history,setting/london,motif/journey,character/chorus"></span>
 
 
 BOOK THE THIRD — A LONG LANE
@@ -30926,7 +30804,7 @@ way.
 
 
 
-<span class="atom-split" data-atom="chapter_56--part_01" data-title="Our Mutual Friend — Chapter 1 (part 1)" data-chapter="Chapter 56" data-kind="excerpt" data-tags="archetype/shadow,motif/leaves,motif/memory,motif/nature,motif/night,motif/river,motif/rose,motif/summer,motif/time,motif/water,motif/well,motif/wind,concept/nature,character/bradley_headstone,character/eugene_wrayburn"></span>
+<span class="atom-split" data-atom="chapter_56--part_01" data-title="Our Mutual Friend — Chapter 1 (part 1)" data-chapter="Chapter 56" data-kind="excerpt" data-tags="archetype/shadow,motif/leaves,motif/memory,motif/nature,motif/night,motif/river,motif/rose,motif/summer,motif/time,motif/water,motif/well,motif/wind,concept/nature,character/bradley_headstone,character/eugene_wrayburn,motif/dust,character/cain"></span>
 
 
 BOOK THE FOURTH — A TURNING

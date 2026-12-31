@@ -39,7 +39,7 @@ tags:
 
 ## Testo / Text
 
-- [christmas-games](/testi/chesterton/atomized/christmas-games#christmas-games)
+- [christmas-games](/testi/chesterton/atomized/christmas-games#part--part_01)
 
 ## Parti / Parts
 

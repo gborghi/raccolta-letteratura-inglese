@@ -38,7 +38,7 @@ tags:
 
 ## Testo / Text
 
-- [twelve-men](/testi/chesterton/atomized/twelve-men#twelve-men)
+- [twelve-men](/testi/chesterton/atomized/twelve-men#part--part_01)
 
 ## Parti / Parts
 

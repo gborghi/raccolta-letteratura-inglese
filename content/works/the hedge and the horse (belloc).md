@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [The Hedge and the Horse](/testi/belloc/atomized/the_hedge_and_the_horse#the_hedge_and_the_horse)
+- [The Hedge and the Horse](/testi/belloc/atomized/the_hedge_and_the_horse#story_01_m_h--part_01)
 
 ## Connections
 

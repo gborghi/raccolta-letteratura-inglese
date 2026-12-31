@@ -8,14 +8,7 @@ tags:
   - author/Whitman
 ---
 
-<div class="atom-reader" data-work="testi/whitman/atomized/025_starting_from_paumanok" data-author="Whitman" data-workhref="works/starting-from-paumanok-(whitman)"></div>
-
-
-<span class="atom-split" data-atom="025_starting_from_paumanok" data-title="Starting from Paumanok" data-chapter="" data-kind="intro"></span>
-
-
-
-
+<div class="atom-reader" data-work="testi/whitman/atomized/025_starting_from_paumanok" data-author="Whitman" data-workhref="works/starting-from-paumanok-(whitman)" data-aliases="{&quot;025_starting_from_paumanok&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="Starting from Paumanok — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="archetype/lover,motif/city,motif/dawn,motif/flowers,motif/home,motif/snow,motif/spring,motif/stars,motif/well"></span>

@@ -8,41 +8,7 @@ tags:
   - author/Conan_Doyle
 ---
 
-<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_war_in_south_africa" data-author="Conan Doyle" data-workhref="works/the-war-in-south-africa--its-cause-and-conduct-(conan-doyle)"></div>
-
-
-<span class="atom-split" data-atom="the_war_in_south_africa" data-title="The War in South Africa: Its Cause and Conduct" data-chapter="" data-kind="intro"></span>
-
-
-THE WAR IN [[settings/south-africa|SOUTH AFRICA]]
-ITS CAUSE AND CONDUCT
-BY
-A. CONAN DOYLE
-AUTHOR OF ‘THE GREAT BOER WAR’
-
-CONTENTS
-PREFACE
-CHAPTER I
-THE BOER PEOPLE
-CHAPTER II
-THE CAUSE OF QUARREL
-CHAPTER III
-THE NEGOTIATIONS
-CHAPTER IV
-SOME POINTS EXAMINED
-CHAPTER V
-THE NEGOTIATIONS FOR PEACE
-CHAPTER VI
-THE FARM-BURNING
-CHAPTER VII
-THE CONCENTRATION CAMPS
-CHAPTER VIII
-THE BRITISH SOLDIER IN [[settings/south-africa|SOUTH AFRICA]]
-CHAPTER IX
-FURTHER CHARGES AGAINST BRITISH TROOPS
-CHAPTER X
-THE OTHER SIDE OF THE QUESTION
-
+<div class="atom-reader" data-work="testi/conan_doyle/atomized/the_war_in_south_africa" data-author="Conan Doyle" data-workhref="works/the-war-in-south-africa--its-cause-and-conduct-(conan-doyle)" data-aliases="{&quot;the_war_in_south_africa&quot;:&quot;chapter_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01" data-title="THE WAR IN SOUTH AFRICA — Chapter 11" data-chapter="Chapter 01" data-kind="chapter" data-tags="concept/empire_and_imperialism,concept/nationalism_and_patriotism,concept/honour,concept/war_and_its_cost,form/nonfiction,histref/boer_war,setting/south_africa"></span>

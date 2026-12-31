@@ -40,7 +40,7 @@ tags:
 
 ## Testo / Text
 
-- [diabolist](/testi/chesterton/atomized/diabolist#diabolist)
+- [diabolist](/testi/chesterton/atomized/diabolist#part--part_01)
 
 ## Parti / Parts
 

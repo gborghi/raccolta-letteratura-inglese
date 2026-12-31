@@ -8,925 +8,16 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/the_path_to_rome" data-author="Belloc" data-workhref="works/the-path-to-rome-(belloc)"></div>
+<div class="atom-reader" data-work="testi/belloc/atomized/the_path_to_rome" data-author="Belloc" data-workhref="works/the-path-to-rome-(belloc)" data-aliases="{&quot;the_path_to_rome&quot;:&quot;story_58_praise_of_this_book&quot;,&quot;story_01_praise_of_this_book&quot;:&quot;story_58_praise_of_this_book&quot;,&quot;story_02_praise_of_this_book&quot;:&quot;story_58_praise_of_this_book&quot;,&quot;story_03_the_grand_climacteric&quot;:&quot;story_64_the_grand_climacteric&quot;,&quot;story_04_the_valley_of_the_moselle&quot;:&quot;story_66_the_valley_of_the_moselle&quot;,&quot;story_05_story_of_the_great_barrel&quot;:&quot;story_70_story_of_the_great_barrel&quot;,&quot;story_06_the_night_in_the_forest&quot;:&quot;story_73_the_night_in_the_forest&quot;,&quot;story_07_the_full_curse&quot;:&quot;story_76_the_full_curse&quot;,&quot;story_08_how_to_write_rhymes&quot;:&quot;story_79_how_to_write_rhymes&quot;,&quot;story_09_charmes&quot;:&quot;story_86_charmes&quot;,&quot;story_10_epinal_church&quot;:&quot;story_89_epinal_church&quot;,&quot;story_11_the_false&quot;:&quot;story_92_the_false&quot;,&quot;story_12_of_dormitory_trees&quot;:&quot;story_95_of_dormitory_trees&quot;,&quot;story_13_on_local_names&quot;:&quot;story_98_on_local_names&quot;,&quot;story_14_the_jews_in_the_hills&quot;:&quot;story_101_the_jews_in_the_hills&quot;,&quot;story_15_the_common_faith&quot;:&quot;story_105_the_common_faith&quot;,&quot;story_16_the_secluded_valley&quot;:&quot;story_108_the_secluded_valley&quot;,&quot;story_17_on_building_bridges&quot;:&quot;story_111_on_building_bridges&quot;,&quot;story_18_what_is_the_soul&quot;:&quot;story_115_what_is_the_soul&quot;,&quot;story_19_the_astounding_wine&quot;:&quot;story_120_the_astounding_wine&quot;,&quot;story_20_the_bent_windows&quot;:&quot;story_123_the_bent_windows&quot;,&quot;story_21_the_tempting_bridge&quot;:&quot;story_126_the_tempting_bridge&quot;,&quot;story_22_the_common_field&quot;:&quot;story_129_the_common_field&quot;,&quot;story_23_the_rude_peasants&quot;:&quot;story_132_the_rude_peasants&quot;,&quot;story_24_the_german&quot;:&quot;story_137_the_german&quot;,&quot;story_25_plays_without_words&quot;:&quot;story_140_plays_without_words&quot;,&quot;story_26_between_the_trees&quot;:&quot;story_143_between_the_trees&quot;,&quot;story_27_the_cliff&quot;:&quot;story_146_the_cliff&quot;,&quot;story_28_isolation&quot;:&quot;story_150_isolation&quot;,&quot;story_29_the_hungry_student_fails_to_appear&quot;:&quot;story_154_the_hungry_student_fails_to_appear&quot;,&quot;story_30_the_brienzer_grat_how_it_lies&quot;:&quot;story_157_the_brienzer_grat_how_it_lies&quot;,&quot;story_31_the_life_qualm&quot;:&quot;story_160_the_life_qualm&quot;,&quot;story_32_more_geography&quot;:&quot;story_164_more_geography&quot;,&quot;story_33_the_snow_blink&quot;:&quot;story_167_the_snow_blink&quot;,&quot;story_34_the_second_good_woman&quot;:&quot;story_171_the_second_good_woman&quot;,&quot;story_35_the_impassable_hills&quot;:&quot;story_173_the_impassable_hills&quot;,&quot;story_36_defeat&quot;:&quot;story_177_defeat&quot;,&quot;story_37_the_new_world&quot;:&quot;story_181_the_new_world&quot;,&quot;story_38_bodio&quot;:&quot;story_187_bodio&quot;,&quot;story_39_the_honest_man&quot;:&quot;story_194_the_honest_man&quot;,&quot;story_40_the_oracle&quot;:&quot;story_198_the_oracle&quot;,&quot;story_41_ordeal_of_the_candals&quot;:&quot;story_201_ordeal_of_the_candals&quot;,&quot;story_42_nothing_much&quot;:&quot;story_206_nothing_much&quot;,&quot;story_43_and_the_learned_man&quot;:&quot;story_209_and_the_learned_man&quot;,&quot;story_44_on_the_germans&quot;:&quot;story_211_on_the_germans&quot;,&quot;story_45_fugue&quot;:&quot;story_214_fugue&quot;,&quot;story_46_the_clouds&quot;:&quot;story_218_the_clouds&quot;,&quot;story_47_the_great_view&quot;:&quot;story_222_the_great_view&quot;,&quot;story_48_andiamo&quot;:&quot;story_227_andiamo&quot;,&quot;story_49_the_sun&quot;:&quot;story_234_the_sun&quot;,&quot;story_50_sillano&quot;:&quot;story_237_sillano&quot;,&quot;story_51_the_bridges_of_castel_nuovo&quot;:&quot;story_240_the_bridges_of_castel_nuovo&quot;,&quot;story_52_nothing_particular&quot;:&quot;story_245_nothing_particular&quot;,&quot;story_53_the_valley_like_a_wave&quot;:&quot;story_253_the_valley_like_a_wave&quot;,&quot;story_54_radicofani&quot;:&quot;story_256_radicofani&quot;,&quot;story_55_story_of_mr_hard&quot;:&quot;story_259_story_of_mr_hard&quot;,&quot;story_56_i_enter_viterbo&quot;:&quot;story_264_i_enter_viterbo&quot;,&quot;story_57_rome_calls_me&quot;:&quot;story_269_rome_calls_me&quot;}"></div>
 
 
-<span class="atom-split" data-atom="the_path_to_rome" data-title="The Path to Rome" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-
-
-
-<span class="atom-split" data-atom="story_01_praise_of_this_book" data-title="The Path to Rome — Praise Of This Book" data-chapter="Praise Of This Book" data-kind="story" data-tags="form/travel_writing"></span>
-
-
-PRAISE OF THIS BOOK
-PRAISE OF THIS BOOK
-PRAISE OF THIS BOOK
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Elogi per questo libro
-
-
-
-<span class="atom-split" data-atom="story_02_praise_of_this_book" data-title="The Path to Rome — Praise Of This Book" data-chapter="Praise Of This Book" data-kind="story" data-tags="form/travel_writing"></span>
-
-
-PRAISE OF THIS BOOK
-CHARACTER OF PROVERB-MAKER
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Elogi per questo libro  
-# Il carattere di colui che compone proverbi
-
-
-
-<span class="atom-split" data-atom="story_03_the_grand_climacteric" data-title="The Path to Rome — The Grand Climacteric" data-chapter="The Grand Climacteric" data-kind="story" data-tags="form/travel_writing"></span>
-
-
-THE GRAND CLIMACTERIC
-DIFFICULTY OF ENDING A BOOK
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il grande culmine  
-La difficoltà di concludere un libro
-
-
-
-<span class="atom-split" data-atom="story_04_the_valley_of_the_moselle" data-title="The Path to Rome — The Valley Of The Moselle" data-chapter="The Valley Of The Moselle" data-kind="story" data-tags="motif/river,concept/justice,form/travel_writing"></span>
-
-
-THE VALLEY OF THE MOSELLE
-THE FIRST GARRISON
-ON JUSTICE IN ARMIES
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La valle del Mosella  
-La prima guarnigione  
-Sulla giustizia nelle armate
-
-
-
-<span class="atom-split" data-atom="story_05_story_of_the_great_barrel" data-title="The Path to Rome — Story Of The Great Barrel" data-chapter="Story Of The Great Barrel" data-kind="story" data-tags="motif/wine_and_drink,form/travel_writing"></span>
-
-
-STORY OF THE GREAT BARREL
-THE LAKE OF THE MOSELLE
-THE COMING OF EVENING
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Storia del grande barile  
-Il lago della mosella  
-L’arrivo della sera
-
-
-
-<span class="atom-split" data-atom="story_06_the_night_in_the_forest" data-title="The Path to Rome — The Night In The Forest" data-chapter="The Night In The Forest" data-kind="story" data-tags="motif/night,form/travel_writing"></span>
-
-
-THE NIGHT IN THE FOREST
-THE UNHAPPY VILLAGE
-THE CRY FOR A BED
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La notte nella foresta  
-Il villaggio sfortunato  
-Il grido per un letto
-
-
-
-<span class="atom-split" data-atom="story_07_the_full_curse" data-title="The Path to Rome — The Full Curse" data-chapter="The Full Curse" data-kind="story" data-tags="motif/food_and_feasting,form/travel_writing"></span>
-
-
-THE FULL CURSE
-ON BREAKFASTS
-THE FURTHER VALLEY
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La maledizione totale sui colazioni… La valle più lontana
-
-
-
-<span class="atom-split" data-atom="story_08_how_to_write_rhymes" data-title="The Path to Rome — How To Write Rhymes" data-chapter="How To Write Rhymes" data-kind="story" data-tags="motif/prayer,form/travel_writing"></span>
-
-
-HOW TO WRITE RHYMES
-THE HEAT OF MORNING
-THE MORNING MASS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Come scrivere rime  
-Il calore del mattino  
-La messa mattutina
-
-
-
-<span class="atom-split" data-atom="story_09_charmes" data-title="The Path to Rome — Charmes" data-chapter="Charmes" data-kind="story" data-tags="concept/temptation,form/travel_writing"></span>
-
-
-CHARMES
-NATURE OF TEMPTING DEVILS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Incanti  
-La natura dei diavoli tentatori
-
-
-
-<span class="atom-split" data-atom="story_10_epinal_church" data-title="The Path to Rome — Epinal Church" data-chapter="Epinal Church" data-kind="story" data-tags="motif/river,form/travel_writing"></span>
-
-
-EPINAL CHURCH
-THE APPLE MAN
-THE LITTLE RUNNEL
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Chiesa di Epinal  
-L’uomo delle mele  
-Il piccolo Runnel
-
-
-
-<span class="atom-split" data-atom="story_11_the_false" data-title="The Path to Rome — The False" data-chapter="The False" data-kind="story" data-tags="form/travel_writing"></span>
-
-
-THE FALSE
-BATTERY
-THE GREAT VIEW
-APOLOGY FOR THE MIDDLE-CLASS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La falsa batteria  
-La grande vista  
-Scuse per la classe media
-
-
-
-<span class="atom-split" data-atom="story_12_of_dormitory_trees" data-title="The Path to Rome — Of Dormitory Trees" data-chapter="Of Dormitory Trees" data-kind="story" data-tags="motif/dawn"></span>
-
-
-OF DORMITORY TREES
-THE [[motifs/dawn|DAWN]]
-THE SPECIAL CHAPELS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-DEI ALBERI DEL DORMITORIO  
-[[motifs/dawn|ALBA]]  
-LE CHIESE SPECIALE
-
-
-
-<span class="atom-split" data-atom="story_13_on_local_names" data-title="The Path to Rome — On Local Names" data-chapter="On Local Names" data-kind="story" data-tags="motif/river,form/travel_writing"></span>
-
-
-ON LOCAL NAMES
-THE YOUTH OF RIVERS
-THE PIOUS WOMAN
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Nomi locali  
-La giovinezza dei fiumi  
-La donna pia
-
-
-
-<span class="atom-split" data-atom="story_14_the_jews_in_the_hills" data-title="The Path to Rome — The Jews In The Hills" data-chapter="The Jews In The Hills" data-kind="story" data-tags="motif/hill,form/travel_writing"></span>
-
-
-THE JEWS IN THE HILLS
-THE BALLON D’ALSACE
-THE INNER DARKNESS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Gli ebrei delle colline  
-# Il pallone d’Alsazia  
-# L’oscurità interiore
-
-
-
-<span class="atom-split" data-atom="story_15_the_common_faith" data-title="The Path to Rome — The Common Faith" data-chapter="The Common Faith" data-kind="story" data-tags="concept/faith"></span>
-
-
-THE COMMON [[concepts/faith|FAITH]]
-THE SINGLE BEVERAGE
-THE TRACK TO SWITZERLAND
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La comune [[concepts/faith|>fede]]  
-L’unico bevanda disponibile  
-Il sentiero per la Svizzera
-
-
-
-<span class="atom-split" data-atom="story_16_the_secluded_valley" data-title="The Path to Rome — The Secluded Valley" data-chapter="The Secluded Valley" data-kind="story" data-tags="form/travel_writing"></span>
-
-
-THE SECLUDED VALLEY
-THE MANY PRIESTS
-THE GREAT GARRISONS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La valle isolata  
-I molti sacerdoti  
-Le grandi guarnigioni
-
-
-
-<span class="atom-split" data-atom="story_17_on_building_bridges" data-title="The Path to Rome — On Building Bridges" data-chapter="On Building Bridges" data-kind="story" data-tags="concept/economics,form/travel_writing"></span>
-
-
-ON BUILDING BRIDGES
-THE SAD ECONOMISTS
-THE POWDER-MAGAZINE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Costruire ponti  
-Gli economisti tristi  
-Il magazzino di polvere
-
-
-
-<span class="atom-split" data-atom="story_18_what_is_the_soul" data-title="The Path to Rome — What Is The Soul?" data-chapter="What Is The Soul" data-kind="story" data-tags="motif/soul,motif/wine_and_drink,form/travel_writing"></span>
-
-
-WHAT IS THE SOUL?
-DISASTER OF THE WINE
-DE GERMANIA
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Che cos’è l’anima?  
-Disastro del vino  
-Dalla Germania
-
-
-
-<span class="atom-split" data-atom="story_19_the_astounding_wine" data-title="The Path to Rome — The Astounding Wine" data-chapter="The Astounding Wine" data-kind="story" data-tags="motif/wine_and_drink,concept/anarchism,form/travel_writing"></span>
-
-
-THE ASTOUNDING WINE
-THE ERRONEOUS ANARCHIST
-THE MOUNT TERRIBLE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il vino sorprendente  
-L’anarchista errato  
-La montagna terribile
-
-
-
-<span class="atom-split" data-atom="story_20_the_bent_windows" data-title="The Path to Rome — The Bent Windows" data-chapter="The Bent Windows" data-kind="story" data-tags="topos/the_open_road,motif/journey,motif/window,motif/river,form/travel_writing,setting/france"></span>
-
-
-THE BENT WINDOWS
-PRAISE OF WINDOWS
-GORGE OF THE DOUBS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Le finestre piegate  
-Lode delle finestre  
-Gorgo del dubbio
-
-
-
-<span class="atom-split" data-atom="story_21_the_tempting_bridge" data-title="The Path to Rome — The Tempting Bridge" data-chapter="The Tempting Bridge" data-kind="story" data-tags="topos/the_open_road,motif/journey,concept/temptation,concept/fear,form/travel_writing"></span>
-
-
-THE TEMPTING BRIDGE
-THE DREADFUL BRIDGE
-SAFETY BEYOND
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il ponte tentatore  
-Il ponte terribile  
-Sicurezza al di là…
-
-
-
-<span class="atom-split" data-atom="story_22_the_common_field" data-title="The Path to Rome — The Common Field" data-chapter="The Common Field" data-kind="story" data-tags="topos/the_open_road,motif/journey,concept/wonder_and_gratitude,form/travel_writing"></span>
-
-
-THE COMMON FIELD
-THE HUMAN TIDE
-THEORY OF BLESSINGS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il campo comune  
-# La marea umana  
-# Teoria delle benedizioni
-
-
-
-<span class="atom-split" data-atom="story_23_the_rude_peasants" data-title="The Path to Rome — The Rude Peasants" data-chapter="The Rude Peasants" data-kind="story" data-tags="concept/faith"></span>
-
-
-THE RUDE PEASANTS
-LITERAL VOW
-ON THE [[concepts/faith|FAITH]]
-ON STYLE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-I contadini rozzi  
-Un voto solenne  
-Sulla [[concepts/faith|>fede]]  
-Sullo stile.
-
-
-
-<span class="atom-split" data-atom="story_24_the_german" data-title="The Path to Rome — The German" data-chapter="The German" data-kind="story" data-tags="topos/the_open_road,motif/journey,concept/heresy_and_schism,form/travel_writing"></span>
-
-
-THE GERMAN
-HERETICS
-EVERYDAY LIFE, HORRORS THEREOF
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-I eretici tedeschi: la vita di tutti i giorni e i suoi orrori
-
-
-
-<span class="atom-split" data-atom="story_25_plays_without_words" data-title="The Path to Rome — Plays Without Words" data-chapter="Plays Without Words" data-kind="story" data-tags="topos/the_open_road,motif/journey,concept/providence,form/travel_writing"></span>
-
-
-PLAYS WITHOUT WORDS
-THE ACOLYTE OF RHEIMS
-THE MILLS OF GOD
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Giocchi senza parole  
-L’accolito di Reims  
-Le mulini di Dio
-
-
-
-<span class="atom-split" data-atom="story_26_between_the_trees" data-title="The Path to Rome — Between The Trees" data-chapter="Between The Trees" data-kind="story" data-tags="topos/the_sublime_in_nature,motif/journey,motif/tree,concept/the_sublime,form/travel_writing,setting/mountains"></span>
-
-
-BETWEEN THE TREES
-THE VISION OF THE ALPS
-THE ALPS, THEIR PICTURE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Tra gli alberi  
-La visione delle Alpi  
-Le Alpi, il loro ritratto
-
-
-
-<span class="atom-split" data-atom="story_27_the_cliff" data-title="The Path to Rome — The Cliff" data-chapter="The Cliff" data-kind="story" data-tags="topos/the_open_road,motif/journey,motif/inn_tavern,form/travel_writing,setting/inn,setting/mountains"></span>
-
-
-THE CLIFF
-THE REMOTE INN
-THE GOOD SAVAGES
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La scogliera  
-# L’ostello remoto  
-# I buoni selvaggi
-
-
-
-<span class="atom-split" data-atom="story_28_isolation" data-title="The Path to Rome — Isolation" data-chapter="Isolation" data-kind="story" data-tags="motif/journey,concept/solitude,concept/loneliness,concept/despair,form/travel_writing,setting/mountains"></span>
-
-
-ISOLATION
-DESOLATION
-A DAY WITHOUT SALT
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Isolamento  
-Desolazione  
-Un giorno senza sale
-
-
-
-<span class="atom-split" data-atom="story_29_the_hungry_student_fails_to_appear" data-title="The Path to Rome — The Hungry Student Fails To Appear" data-chapter="The Hungry Student Fails To Appear" data-kind="story" data-tags="topos/the_open_road,motif/journey,motif/horse,form/travel_writing"></span>
-
-
-THE HUNGRY STUDENT FAILS TO APPEAR
-STORY OF THE HORSE
-THE UPPER EMMEN
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Lo studente affamato non si presenta  
-Storia del cavallo  
-Gli Emmen più anziani
-
-
-
-<span class="atom-split" data-atom="story_30_the_brienzer_grat_how_it_lies" data-title="The Path to Rome — The Brienzer Grat, How It Lies" data-chapter="The Brienzer Grat How It Lies" data-kind="story" data-tags="motif/journey,motif/fog_and_smoke,form/travel_writing,setting/mountains"></span>
-
-
-THE BRIENZER GRAT, HOW IT LIES
-THE FOG
-THE HALT IN THE FOG
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il grat di Brienza, così com’è
-
-
-
-<span class="atom-split" data-atom="story_31_the_life_qualm" data-title="The Path to Rome — The Life-Qualm" data-chapter="The Life Qualm" data-kind="story" data-tags="topos/the_open_road,motif/journey,concept/doubt,form/travel_writing,setting/mountains"></span>
-
-
-THE LIFE-QUALM
-THE STEEP
-BAD GEOGRAPHY
-A DOUBTFUL MAP
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La tormenta della vita  
-Terreni accidentati, geografia ostile…  
-Una mappa incerta e pericolosa
-
-
-
-<span class="atom-split" data-atom="story_32_more_geography" data-title="The Path to Rome — More Geography" data-chapter="More Geography" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing,setting/mountains"></span>
-
-
-MORE GEOGRAPHY
-THE GRIMSEL BEGINS
-THE LOUD NOISE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Altre geografie: l’inizio di Grimsel… il rumore assordante
-
-
-
-<span class="atom-split" data-atom="story_33_the_snow_blink" data-title="The Path to Rome — The Snow Blink" data-chapter="The Snow Blink" data-kind="story" data-tags="motif/journey,motif/snow,form/travel_writing,setting/mountains"></span>
-
-
-THE SNOW BLINK
-HEAD OF THE PASS
-DIGRESSION
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il bagliore della neve  
-Punto di passaggio  
-Digressione
-
-
-
-<span class="atom-split" data-atom="story_34_the_second_good_woman" data-title="The Path to Rome — The Second Good Woman" data-chapter="The Second Good Woman" data-kind="story" data-tags="topos/the_open_road,motif/journey,concept/education,form/travel_writing"></span>
-
-
-THE SECOND GOOD WOMAN
-ON THE MANIA OF UNIVERSITIES
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La seconda donna virtuosa  
-sulla mania delle università
-
-
-
-<span class="atom-split" data-atom="story_35_the_impassable_hills" data-title="The Path to Rome — The Impassable Hills" data-chapter="The Impassable Hills" data-kind="story" data-tags="motif/journey,motif/snow,motif/storm,form/travel_writing,setting/mountains"></span>
-
-
-THE IMPASSABLE HILLS
-THE START
-ALL SNOW
-THE TOURMENTE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Le colline insuperabili  
-La partenza…  
-Tutto neve…  
-Il tormento…
-
-
-
-<span class="atom-split" data-atom="story_36_defeat" data-title="The Path to Rome — Defeat" data-chapter="Defeat" data-kind="story" data-tags="motif/journey,concept/despair,form/travel_writing,setting/mountains"></span>
-
-
-DEFEAT
-THE RETREAT
-THE SULLEN HOURS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Sconfitta  
-Il ritiro  
-Gli ore tristi
-
-
-
-<span class="atom-split" data-atom="story_37_the_new_world" data-title="The Path to Rome — The New World" data-chapter="The New World" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
-
-
-THE NEW WORLD
-THE MANY CHURCHES
-FAIDO
-8 FRANCS IO CENTIMES
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il Nuovo Mondo  
-Le molte chiese  
-Faido  
-8 franchi e 10 centesimi
-
-
-
-<span class="atom-split" data-atom="story_38_bodio" data-title="The Path to Rome — Bodio" data-chapter="Bodio" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
-
-
-BODIO
-LAKE MAJOR
-BELLINZONA
-THE PROUD STATIONER
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Corpo  
-Lago Maggiore  
-Bellinzona  
-Il fiero stanziale
-
-
-
-<span class="atom-split" data-atom="story_39_the_honest_man" data-title="The Path to Rome — The Honest Man" data-chapter="The Honest Man" data-kind="story" data-tags="topos/the_open_road,motif/journey,motif/dreams,form/travel_writing"></span>
-
-
-THE HONEST MAN
-THE DREAM
-THE WAGGON-BOATS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-L’uomo onesto  
-Il sogno  
-Le barche a vagoncino
-
-
-
-<span class="atom-split" data-atom="story_40_the_oracle" data-title="The Path to Rome — The Oracle" data-chapter="The Oracle" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing"></span>
-
-
-THE ORACLE
-THE ENGLISH OF IT
-ESTIMATE OF CONSULS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-L’Oracolo  
-La sua interpretazione inglese  
-Valutazione dei consoli
-
-
-
-<span class="atom-split" data-atom="story_41_ordeal_of_the_candals" data-title="The Path to Rome — Ordeal Of The Candals" data-chapter="Ordeal Of The Candals" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
-
-
-ORDEAL OF THE CANDALS
-LOMBARDY
-OLD LODI, ITS UGLY CHURCH
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Ordeal dei Candali  
-Lombardia – Old Lodi, la sua brutta chiesa
-
-
-
-<span class="atom-split" data-atom="story_42_nothing_much" data-title="The Path to Rome — Nothing Much" data-chapter="Nothing Much" data-kind="story" data-tags="motif/journey,motif/the_supernatural,form/travel_writing,character/satan"></span>
-
-
-NOTHING MUCH
-STORY OF CHARLES BLAKE
-STORY OF THE DEVIL
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-"Niente di che… Storia di Charles Blake… Storia del Diavolo"
-
-
-
-<span class="atom-split" data-atom="story_43_and_the_learned_man" data-title="The Path to Rome — And The Learned Man" data-chapter="And The Learned Man" data-kind="story" data-tags="motif/journey,motif/the_supernatural,concept/faith,form/travel_writing"></span>
-
-
-AND THE LEARNED MAN
-APPARITION OF ST CHARLES BORROMEO
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-L'apparizione di San Carlo Borromeo
-
-
-
-<span class="atom-split" data-atom="story_44_on_the_germans" data-title="The Path to Rome — On The Germans" data-chapter="On The Germans" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing"></span>
-
-
-ON THE GERMANS
-THE MOOR S HEAD
-ON PERFECT THINGS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-sui tedeschi  
-La testa del moor  
-Su cose perfette
-
-
-
-<span class="atom-split" data-atom="story_45_fugue" data-title="The Path to Rome — Fugue" data-chapter="Fugue" data-kind="story" data-tags="topos/the_open_road,motif/journey,motif/inn_tavern,form/travel_writing"></span>
-
-
-FUGUE
-UNIMPORTANT TOPOGRAPHY
-THE TAVERN BRAWL
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Fuga  
-Una topografia insignificante… La rissa nella taverna
-
-
-
-<span class="atom-split" data-atom="story_46_the_clouds" data-title="The Path to Rome — The Clouds" data-chapter="The Clouds" data-kind="story" data-tags="motif/journey,motif/river,concept/faith,form/travel_writing"></span>
-
-
-THE CLOUDS
-THE IMPASSABLE RIVER
-ST CHRISTOPHER
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Le nuvole  
-Il fiume inaccessibile  
-San Cristoforo
-
-
-
-<span class="atom-split" data-atom="story_47_the_great_view" data-title="The Path to Rome — The Great View" data-chapter="The Great View" data-kind="story" data-tags="topos/the_sublime_in_nature,motif/journey,form/travel_writing,setting/italy"></span>
-
-
-THE GREAT VIEW
-THE BILINGUAL MAYOR
-THE PEASANT
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La grande vista  
-Il sindaco bilingue  
-Il contadino
-
-
-
-<span class="atom-split" data-atom="story_48_andiamo" data-title="The Path to Rome — Andiamo" data-chapter="Andiamo" data-kind="story" data-tags="topos/the_open_road,motif/journey,motif/river,form/travel_writing,setting/italy"></span>
-
-
-ANDIAMO
-TIZZANO
-THE CROSSING OF THE ENZA
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Andiamo Tizzano: il attraversamento dell’Enza
-
-
-
-<span class="atom-split" data-atom="story_49_the_sun" data-title="The Path to Rome — The Sun!" data-chapter="The Sun" data-kind="story" data-tags="motif/journey,motif/sun,form/travel_writing,setting/italy,setting/mountains"></span>
-
-
-THE SUN!
-THE PASS INTO TUSCANY
-THE FURTHER SIDE
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Il Sole!  
-L’ingresso in Toscana  
-Il lato più lontano
-
-
-
-<span class="atom-split" data-atom="story_50_sillano" data-title="The Path to Rome — Sillano" data-chapter="Sillano" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
-
-
-SILLANO
-ON ANYTHING
-THE GARFAGNANA
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-"Sillano su qualsiasi cosa... la Garfagnana"
-
-
-
-<span class="atom-split" data-atom="story_51_the_bridges_of_castel_nuovo" data-title="The Path to Rome — The Bridges Of Castel-Nuovo" data-chapter="The Bridges Of Castel Nuovo" data-kind="story" data-tags="motif/journey,motif/food_and_feasting,form/travel_writing,setting/italy"></span>
-
-
-THE BRIDGES OF CASTEL-NUOVO
-THE BRIDGE-GOD
-THE BANQUET
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-I ponti di Castel-Nuovo  
-# Il dio dei ponti  
-# Il banchetto
-
-
-
-<span class="atom-split" data-atom="story_52_nothing_particular" data-title="The Path to Rome — Nothing Particular" data-chapter="Nothing Particular" data-kind="story" data-tags="motif/journey,concept/temptation,concept/sin_and_the_fall,form/travel_writing"></span>
-
-
-NOTHING PARTICULAR
-THE TEMPTATION
-THE FALL
-SAN QUIRICO
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-"Niente di particolare"
-
-
-
-<span class="atom-split" data-atom="story_53_the_valley_like_a_wave" data-title="The Path to Rome — The Valley Like A Wave" data-chapter="The Valley Like A Wave" data-kind="story" data-tags="motif/journey,motif/music_and_song,form/travel_writing,setting/italy"></span>
-
-
-THE VALLEY LIKE A WAVE
-THE SILHOUETTE
-THE HORN SONG
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-La valle come un’onda  
-La silhouette  
-Il canto del corno
-
-
-
-<span class="atom-split" data-atom="story_54_radicofani" data-title="The Path to Rome — Radicofani" data-chapter="Radicofani" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
-
-
-RADICOFANI
-SECOND FALL
-HOW TO WRITE
-STORY OF MR HARD
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Radicofani  
-Seconda caduta  
-Come scrivere la storia del signor Hard
-
-
-
-<span class="atom-split" data-atom="story_55_story_of_mr_hard" data-title="The Path to Rome — Story Of Mr Hard" data-chapter="Story Of Mr Hard" data-kind="story" data-tags="topos/the_open_road,motif/journey,form/travel_writing"></span>
-
-
-STORY OF MR HARD
-THE MIGHTY DRIVE
-THE GREAT WALLS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Storia del signor Hard: La potente spinta, le grandi mura
-
-
-
-<span class="atom-split" data-atom="story_56_i_enter_viterbo" data-title="The Path to Rome — I Enter Viterbo" data-chapter="I Enter Viterbo" data-kind="story" data-tags="form/travel_writing,setting/italy"></span>
-
-
-I ENTER VITERBO
-THE ARENA
-TOO MANY PEASANTS
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Entro in Viterbo  
-L’arena…  
-Troppi contadini…
-
-
-
-<span class="atom-split" data-atom="story_57_rome_calls_me" data-title="The Path to Rome — Rome Calls Me" data-chapter="Rome Calls Me" data-kind="story" data-tags="setting/mountains"></span>
-
-
-ROME CALLS ME
-CONTINUEZ
-LOUD AND FINAL SONG
-
-THE END AGAIN
+<span class="atom-split" data-atom="story_58_praise_of_this_book" data-title="The Path to Rome — Praise Of This Book" data-chapter="Praise Of This Book" data-kind="story" data-tags="concept/faith,form/travel_writing"></span>
 
 Frontispiece of the first edition
 
 ‘... and as to what may be in this book, do not feel timid nor hesitate to enter. There are more [[settings/mountains|mountains]] than mole-hills ...’
 
 ‘. .. AMORE ANTIQUI RITUS, ALTO SUB NUMINE ROMAE’
-
-
-<span class="qlang-split" data-lang="it"></span>
-
-Roma mi chiama  
-CANZONE LUNGA E FINALE
-
-La fine ancora una volta
-
-Frontespizio della prima edizione
-
-‘. E per quanto riguarda ciò che potrebbe esserci in questo libro, non sentitevi timidi né esitate ad entrarvi. Ci sono più [[settings/mountains|montagne]] di piccole colline, ’
-
-“Amori antichi e riti, sotto l’alto nome di Roma”
-
-
-
-<span class="atom-split" data-atom="story_58_praise_of_this_book" data-title="The Path to Rome — Praise Of This Book" data-chapter="Praise Of This Book" data-kind="story" data-tags="concept/faith"></span>
-
 
 PRAISE OF THIS BOOK
 
@@ -938,8 +29,13 @@ Moreover, saying my prayers there, I noticed behind the high altar a statue of O
 
 Then I went out of the church still having that Statue in my mind, and I walked again farther into the world, away from my native valley, and so ended some months after in a place whence I could fulfil my vow; and I started as you shall hear. All my other vows I broke one by one. For a faggot
 
-
 <span class="qlang-split" data-lang="it"></span>
+
+Frontespizio della prima edizione
+
+‘. E per quanto riguarda ciò che potrebbe esserci in questo libro, non sentitevi timidi né esitate ad entrarvi. Ci sono più [[settings/mountains|montagne]] di piccole colline, ’
+
+“Amori antichi e riti, sotto l’alto nome di Roma”
 
 Elogi per questo libro
 
@@ -950,8 +46,6 @@ Se vi chiedeste come sia stato scritto questo libro, è avvenuto proprio in ques
 Inoltre, mentre pregavo lì, notai dietro l’altare maggiore una statua della Madonna, così straordinaria e così diversa da tutto ciò che avevo mai visto prima; rappresentava perfettamente lo spirito della mia valle. Fui completamente sopraffatto da quella visione e feci voto di recarmi a Roma in pellegrinaggio per vedere tutta Europa, quella parte salvata dalla fede cristiana. Dissi: “Inizierò dal luogo dove ho servito in armi per i miei peccati; camminerò tutto il tragitto senza utilizzare alcun mezzo di trasporto a ruote; dormirò all’aperto e percorrerò trenta miglia al giorno; ascolterò la messa ogni mattina e parteciperò alla messa solenne in San Pietro nella festa di San Pietro e San Paolo.”
 
 Allora uscii dalla chiesa ancora con quell’immagine nella mente, e proseguii nel mio cammino verso il mondo esterno, lontano dalla mia valle natale. Alcuni mesi dopo mi trovai in un luogo dove potevo mantenere la mia promessa; ed ecco come iniziò tutto, come ascolterete presto. Tutte le altre mie promesse, invece, le infransi una dopo l’altra. Per un mucchio di legna.
-
-
 
 <span class="atom-split" data-atom="story_59_praise_of_this_book" data-title="The Path to Rome — Praise Of This Book" data-chapter="Praise Of This Book" data-kind="story" data-tags="archetype/pilgrim,concept/literary_criticism,concept/the_power_of_language,concept/wit,concept/paganism_and_classical_revival,form/travel_writing,histref/renaissance,character/apollo"></span>
 
@@ -1253,7 +347,7 @@ Conoscevo un uomo che scriveva sempre per primo la fine di un libro, quando la s
 
 
 
-<span class="atom-split" data-atom="story_66_the_valley_of_the_moselle" data-title="The Path to Rome — The Valley Of The Moselle" data-chapter="The Valley Of The Moselle" data-kind="story" data-tags="topos/the_open_road,archetype/pilgrim,motif/the_journey,motif/river,form/travel_writing,setting/france"></span>
+<span class="atom-split" data-atom="story_66_the_valley_of_the_moselle" data-title="The Path to Rome — The Valley Of The Moselle" data-chapter="The Valley Of The Moselle" data-kind="story" data-tags="topos/the_open_road,archetype/pilgrim,motif/the_journey,motif/river,form/travel_writing,setting/france,concept/justice"></span>
 
 
 THE VALLEY OF THE MOSELLE
@@ -1565,7 +659,7 @@ Attraversai il ponte, troppo stanco ormai per notare nulla, nemmeno le colline a
 
 
 
-<span class="atom-split" data-atom="story_76_the_full_curse" data-title="The Path to Rome — The Full Curse" data-chapter="The Full Curse" data-kind="story" data-tags="concept/faith"></span>
+<span class="atom-split" data-atom="story_76_the_full_curse" data-title="The Path to Rome — The Full Curse" data-chapter="The Full Curse" data-kind="story" data-tags="concept/faith,motif/food_and_feasting,form/travel_writing"></span>
 
 
 THE FULL CURSE
@@ -1661,7 +755,7 @@ Appena entrato a Flavigny, capii subito che quel luogo era ideale per scrivere u
 
 
 
-<span class="atom-split" data-atom="story_79_how_to_write_rhymes" data-title="The Path to Rome — How To Write Rhymes" data-chapter="How To Write Rhymes" data-kind="story" data-tags="concept/creativity,concept/literary_criticism,concept/the_power_of_language,concept/tradition,form/travel_writing,histref/puritanism,setting/france"></span>
+<span class="atom-split" data-atom="story_79_how_to_write_rhymes" data-title="The Path to Rome — How To Write Rhymes" data-chapter="How To Write Rhymes" data-kind="story" data-tags="concept/creativity,concept/literary_criticism,concept/the_power_of_language,concept/tradition,form/travel_writing,histref/puritanism,setting/france,motif/prayer"></span>
 
 
 HOW TO WRITE RHYMES
@@ -1925,7 +1019,7 @@ Prima sul sentiero di rimorchio, poi sulla strada, poi sull’erba, e infine di 
 
 
 
-<span class="atom-split" data-atom="story_86_charmes" data-title="The Path to Rome — Charmes" data-chapter="Charmes" data-kind="story" data-tags="setting/france"></span>
+<span class="atom-split" data-atom="story_86_charmes" data-title="The Path to Rome — Charmes" data-chapter="Charmes" data-kind="story" data-tags="setting/france,concept/temptation,form/travel_writing"></span>
 
 
 CHARMES
@@ -2041,7 +1135,7 @@ In tali città si incontrano tre tipi di persone completamente diversi. Prima di
 
 
 
-<span class="atom-split" data-atom="story_89_epinal_church" data-title="The Path to Rome — Epinal Church" data-chapter="Epinal Church" data-kind="story" data-tags="motif/ruins,concept/tradition,concept/history,form/travel_writing,histref/catholic_church,setting/a_cathedral"></span>
+<span class="atom-split" data-atom="story_89_epinal_church" data-title="The Path to Rome — Epinal Church" data-chapter="Epinal Church" data-kind="story" data-tags="motif/ruins,concept/tradition,concept/history,form/travel_writing,histref/catholic_church,setting/a_cathedral,motif/river"></span>
 
 
 EPINAL CHURCH
@@ -2165,7 +1259,7 @@ Fu un vecchio che viveva in una valle chiamata Curicante, nel Colorado, a insegn
 
 
 
-<span class="atom-split" data-atom="story_92_the_false" data-title="The Path to Rome — The False" data-chapter="The False" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_92_the_false" data-title="The Path to Rome — The False" data-chapter="The False" data-kind="story" data-tags="setting/mountains,form/travel_writing"></span>
 
 
 THE FALSE
@@ -2286,7 +1380,7 @@ Mi sono preso grande cura di pagare il mio bicchiere di vino bianco con una banc
 
 
 
-<span class="atom-split" data-atom="story_95_of_dormitory_trees" data-title="The Path to Rome — Of Dormitory Trees" data-chapter="Of Dormitory Trees" data-kind="story" data-tags="motif/wine_and_drink,motif/sleep,motif/tree,motif/moon,concept/the_body,form/travel_writing,setting/an_inn"></span>
+<span class="atom-split" data-atom="story_95_of_dormitory_trees" data-title="The Path to Rome — Of Dormitory Trees" data-chapter="Of Dormitory Trees" data-kind="story" data-tags="motif/wine_and_drink,motif/sleep,motif/tree,motif/moon,concept/the_body,form/travel_writing,setting/an_inn,motif/dawn"></span>
 
 
 OF DORMITORY TREES
@@ -2406,7 +1500,7 @@ Ancora una volta, qua e là sulle creste dei monti si trovavano cappelle solitar
 
 
 
-<span class="atom-split" data-atom="story_98_on_local_names" data-title="The Path to Rome — On Local Names" data-chapter="On Local Names" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_98_on_local_names" data-title="The Path to Rome — On Local Names" data-chapter="On Local Names" data-kind="story" data-tags="setting/mountains,motif/river,form/travel_writing"></span>
 
 
 ON LOCAL NAMES
@@ -2539,7 +1633,7 @@ Disse che ce n'erano sette.
 
 
 
-<span class="atom-split" data-atom="story_101_the_jews_in_the_hills" data-title="The Path to Rome — The Jews In The Hills" data-chapter="The Jews In The Hills" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_101_the_jews_in_the_hills" data-title="The Path to Rome — The Jews In The Hills" data-chapter="The Jews In The Hills" data-kind="story" data-tags="setting/mountains,motif/hill,form/travel_writing"></span>
 
 
 THE JEWS IN THE HILLS
@@ -2843,7 +1937,7 @@ Da Portrut, attraverso foreste, ripide pendici, aperti campi, sentieri per muli 
 
 
 
-<span class="atom-split" data-atom="story_108_the_secluded_valley" data-title="The Path to Rome — The Secluded Valley" data-chapter="The Secluded Valley" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_108_the_secluded_valley" data-title="The Path to Rome — The Secluded Valley" data-chapter="The Secluded Valley" data-kind="story" data-tags="setting/mountains,form/travel_writing"></span>
 
 
 THE SECLUDED VALLEY
@@ -2971,7 +2065,7 @@ Era vero abbastanza, e spiegava molte cose. Ma non spiegava come – visto che s
 
 
 
-<span class="atom-split" data-atom="story_111_on_building_bridges" data-title="The Path to Rome — On Building Bridges" data-chapter="On Building Bridges" data-kind="story" data-tags="motif/wine_and_drink,motif/lion,motif/river,form/travel_writing,setting/france"></span>
+<span class="atom-split" data-atom="story_111_on_building_bridges" data-title="The Path to Rome — On Building Bridges" data-chapter="On Building Bridges" data-kind="story" data-tags="motif/wine_and_drink,motif/lion,motif/river,form/travel_writing,setting/france,concept/economics"></span>
 
 
 ON BUILDING BRIDGES
@@ -3143,7 +2237,7 @@ La valle paludosa conservava il suo carattere originale anche dopo che avevo las
 
 
 
-<span class="atom-split" data-atom="story_115_what_is_the_soul" data-title="The Path to Rome — What Is The Soul?" data-chapter="What Is The Soul" data-kind="story" data-tags="motif/the_soul,concept/self_and_soul,concept/the_body,concept/asceticism,concept/immortality_of_soul,concept/imagination,form/travel_writing,character/milton"></span>
+<span class="atom-split" data-atom="story_115_what_is_the_soul" data-title="The Path to Rome — What Is The Soul?" data-chapter="What Is The Soul" data-kind="story" data-tags="motif/the_soul,concept/self_and_soul,concept/the_body,concept/asceticism,concept/immortality_of_soul,concept/imagination,form/travel_writing,character/milton,motif/soul,motif/wine_and_drink"></span>
 
 
 WHAT IS THE SOUL?
@@ -3347,7 +2441,7 @@ Lo spirito tedesco è davvero un miracolo. Lì si trovava Porrentruy: un ingress
 
 
 
-<span class="atom-split" data-atom="story_120_the_astounding_wine" data-title="The Path to Rome — The Astounding Wine" data-chapter="The Astounding Wine" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_120_the_astounding_wine" data-title="The Path to Rome — The Astounding Wine" data-chapter="The Astounding Wine" data-kind="story" data-tags="setting/mountains,motif/wine_and_drink,concept/anarchism,form/travel_writing"></span>
 
 
 THE ASTOUNDING WINE
@@ -3463,7 +2557,7 @@ Quando ero quasi arrivato in cima, mi voltai indietro per godermi un’ultima oc
 
 
 
-<span class="atom-split" data-atom="story_123_the_bent_windows" data-title="The Path to Rome — The Bent Windows" data-chapter="The Bent Windows" data-kind="story" data-tags="motif/the_window,motif/eyes_and_sight,concept/wit,form/travel_writing,histref/the_crusades,setting/the_mountains"></span>
+<span class="atom-split" data-atom="story_123_the_bent_windows" data-title="The Path to Rome — The Bent Windows" data-chapter="The Bent Windows" data-kind="story" data-tags="motif/the_window,motif/eyes_and_sight,concept/wit,form/travel_writing,histref/the_crusades,setting/the_mountains,topos/the_open_road,motif/journey,motif/window,motif/river,setting/france"></span>
 
 
 THE BENT WINDOWS
@@ -3571,7 +2665,7 @@ Sulla mappa, la piccola “A” bianca indica la posizione del ponte ferroviario
 
 
 
-<span class="atom-split" data-atom="story_126_the_tempting_bridge" data-title="The Path to Rome — The Tempting Bridge" data-chapter="The Tempting Bridge" data-kind="story" data-tags="topos/temptation,concept/terror_and_horror,concept/the_supernatural,form/travel_writing,histref/roman_history,setting/the_mountains"></span>
+<span class="atom-split" data-atom="story_126_the_tempting_bridge" data-title="The Path to Rome — The Tempting Bridge" data-chapter="The Tempting Bridge" data-kind="story" data-tags="topos/temptation,concept/terror_and_horror,concept/the_supernatural,form/travel_writing,histref/roman_history,setting/the_mountains,topos/the_open_road,motif/journey,concept/temptation,concept/fear"></span>
 
 
 THE TEMPTING BRIDGE
@@ -3675,7 +2769,7 @@ Ma quando ci provai, non fu affatto facile. La vegetazione cresceva tra le rocce
 
 
 
-<span class="atom-split" data-atom="story_129_the_common_field" data-title="The Path to Rome — The Common Field" data-chapter="The Common Field" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_129_the_common_field" data-title="The Path to Rome — The Common Field" data-chapter="The Common Field" data-kind="story" data-tags="setting/mountains,topos/the_open_road,motif/journey,concept/wonder_and_gratitude,form/travel_writing"></span>
 
 
 THE COMMON FIELD
@@ -4039,7 +3133,7 @@ Oh, per un uomo che sapesse scrivere in inglese semplice, chiaro e sincero. Oh, 
 
 
 
-<span class="atom-split" data-atom="story_137_the_german" data-title="The Path to Rome — The German" data-chapter="The German" data-kind="story" data-tags="motif/road,motif/music_and_song,motif/bells,motif/dew,concept/heresy_and_schism,concept/faith,form/travel_writing,histref/catholic_church"></span>
+<span class="atom-split" data-atom="story_137_the_german" data-title="The Path to Rome — The German" data-chapter="The German" data-kind="story" data-tags="motif/road,motif/music_and_song,motif/bells,motif/dew,concept/heresy_and_schism,concept/faith,form/travel_writing,histref/catholic_church,topos/the_open_road,motif/journey"></span>
 
 
 THE GERMAN
@@ -4227,7 +3321,7 @@ AUTORE: Infatti, sì.
 
 
 
-<span class="atom-split" data-atom="story_140_plays_without_words" data-title="The Path to Rome — Plays Without Words" data-chapter="Plays Without Words" data-kind="story" data-tags="motif/wordplay,motif/road,concept/literary_criticism,concept/wit,form/satire"></span>
+<span class="atom-split" data-atom="story_140_plays_without_words" data-title="The Path to Rome — Plays Without Words" data-chapter="Plays Without Words" data-kind="story" data-tags="motif/wordplay,motif/road,concept/literary_criticism,concept/wit,form/satire,topos/the_open_road,motif/journey,concept/providence,form/travel_writing"></span>
 
 
 PLAYS WITHOUT WORDS
@@ -4375,7 +3469,7 @@ Poi uscii nella luce del sole; attraversando l’acqua che scorreva, mi misi al 
 
 
 
-<span class="atom-split" data-atom="story_143_between_the_trees" data-title="The Path to Rome — Between The Trees" data-chapter="Between The Trees" data-kind="story" data-tags="topos/sublime_in_nature,motif/tree,motif/journey,concept/revelation,concept/wonder,form/travel_writing,setting/mountains"></span>
+<span class="atom-split" data-atom="story_143_between_the_trees" data-title="The Path to Rome — Between The Trees" data-chapter="Between The Trees" data-kind="story" data-tags="topos/sublime_in_nature,motif/tree,motif/journey,concept/revelation,concept/wonder,form/travel_writing,setting/mountains,topos/the_sublime_in_nature,concept/the_sublime"></span>
 
 
 BETWEEN THE TREES
@@ -4495,7 +3589,7 @@ Allora direte: “Se provo tutte queste cose, perché le ritraggo e le metto nel
 
 
 
-<span class="atom-split" data-atom="story_146_the_cliff" data-title="The Path to Rome — The Cliff" data-chapter="The Cliff" data-kind="story" data-tags="topos/sublime_in_nature,motif/river,motif/journey,form/travel_writing,setting/mountains"></span>
+<span class="atom-split" data-atom="story_146_the_cliff" data-title="The Path to Rome — The Cliff" data-chapter="The Cliff" data-kind="story" data-tags="topos/sublime_in_nature,motif/river,motif/journey,form/travel_writing,setting/mountains,topos/the_open_road,motif/inn_tavern,setting/inn"></span>
 
 
 THE CLIFF
@@ -4627,7 +3721,7 @@ Dalla mia finestra vedevo che i tetti si abbassavano molto; vedevo un melo contr
 
 
 
-<span class="atom-split" data-atom="story_150_isolation" data-title="The Path to Rome — Isolation" data-chapter="Isolation" data-kind="story" data-tags="setting/italy"></span>
+<span class="atom-split" data-atom="story_150_isolation" data-title="The Path to Rome — Isolation" data-chapter="Isolation" data-kind="story" data-tags="setting/italy,motif/journey,concept/solitude,concept/loneliness,concept/despair,form/travel_writing,setting/mountains"></span>
 
 
 ISOLATION
@@ -4787,7 +3881,7 @@ AUTORE: Queste due condizioni mi permettono di farlo. Prima di tutto, perché sc
 
 
 
-<span class="atom-split" data-atom="story_154_the_hungry_student_fails_to_appear" data-title="The Path to Rome — The Hungry Student Fails To Appear" data-chapter="The Hungry Student Fails To Appear" data-kind="story" data-tags="motif/journey,setting/italy"></span>
+<span class="atom-split" data-atom="story_154_the_hungry_student_fails_to_appear" data-title="The Path to Rome — The Hungry Student Fails To Appear" data-chapter="The Hungry Student Fails To Appear" data-kind="story" data-tags="motif/journey,setting/italy,topos/the_open_road,motif/horse,form/travel_writing"></span>
 
 
 THE HUNGRY STUDENT FAILS TO APPEAR
@@ -4911,7 +4005,7 @@ La strada smise di essere una strada e assunse l’aspetto di un sentiero califo
 
 
 
-<span class="atom-split" data-atom="story_157_the_brienzer_grat_how_it_lies" data-title="The Path to Rome — The Brienzer Grat, How It Lies" data-chapter="The Brienzer Grat How It Lies" data-kind="story" data-tags="motif/dawn"></span>
+<span class="atom-split" data-atom="story_157_the_brienzer_grat_how_it_lies" data-title="The Path to Rome — The Brienzer Grat, How It Lies" data-chapter="The Brienzer Grat How It Lies" data-kind="story" data-tags="motif/dawn,motif/journey,motif/fog_and_smoke,form/travel_writing,setting/mountains"></span>
 
 
 THE BRIENZER GRAT, HOW IT LIES
@@ -5019,7 +4113,7 @@ Il mio “punto di riferimento” non era affatto un luogo di sosta, ma rapprese
 
 
 
-<span class="atom-split" data-atom="story_160_the_life_qualm" data-title="The Path to Rome — The Life-Qualm" data-chapter="The Life Qualm" data-kind="story" data-tags="topos/sublime_in_nature,motif/silence,concept/the_sublime,concept/fear,concept/solitude,concept/eternity,form/travel_writing,setting/mountains"></span>
+<span class="atom-split" data-atom="story_160_the_life_qualm" data-title="The Path to Rome — The Life-Qualm" data-chapter="The Life Qualm" data-kind="story" data-tags="topos/sublime_in_nature,motif/silence,concept/the_sublime,concept/fear,concept/solitude,concept/eternity,form/travel_writing,setting/mountains,topos/the_open_road,motif/journey,concept/doubt"></span>
 
 
 THE LIFE-QUALM
@@ -5151,7 +4245,7 @@ Dall’altra parte, D è la valle della Toccia, E quella della Maggia…
 
 
 
-<span class="atom-split" data-atom="story_164_more_geography" data-title="The Path to Rome — More Geography" data-chapter="More Geography" data-kind="story" data-tags="setting/italy"></span>
+<span class="atom-split" data-atom="story_164_more_geography" data-title="The Path to Rome — More Geography" data-chapter="More Geography" data-kind="story" data-tags="setting/italy,topos/the_open_road,motif/journey,form/travel_writing,setting/mountains"></span>
 
 
 MORE GEOGRAPHY
@@ -5263,7 +4357,7 @@ Le mie scarpe da montagna, su cui avevo giurato di camminare fino a Roma, erano 
 
 
 
-<span class="atom-split" data-atom="story_167_the_snow_blink" data-title="The Path to Rome — The Snow Blink" data-chapter="The Snow Blink" data-kind="story" data-tags="motif/road,motif/snow,motif/food_and_feasting,motif/wine_and_drink,concept/endurance,form/travel_writing,histref/calvinism,setting/mountains"></span>
+<span class="atom-split" data-atom="story_167_the_snow_blink" data-title="The Path to Rome — The Snow Blink" data-chapter="The Snow Blink" data-kind="story" data-tags="motif/road,motif/snow,motif/food_and_feasting,motif/wine_and_drink,concept/endurance,form/travel_writing,histref/calvinism,setting/mountains,motif/journey"></span>
 
 
 THE SNOW BLINK
@@ -5415,7 +4509,7 @@ Scalai a fatica la montagna: qui, sul versante sud del passo, non c'era né neve
 
 
 
-<span class="atom-split" data-atom="story_171_the_second_good_woman" data-title="The Path to Rome — The Second Good Woman" data-chapter="The Second Good Woman" data-kind="story" data-tags="motif/inn_tavern,motif/road,motif/eyes_and_sight,motif/river,concept/virtue,concept/hospitality,form/travel_writing"></span>
+<span class="atom-split" data-atom="story_171_the_second_good_woman" data-title="The Path to Rome — The Second Good Woman" data-chapter="The Second Good Woman" data-kind="story" data-tags="motif/inn_tavern,motif/road,motif/eyes_and_sight,motif/river,concept/virtue,concept/hospitality,form/travel_writing,topos/the_open_road,motif/journey,concept/education"></span>
 
 
 THE SECOND GOOD WOMAN
@@ -5499,7 +4593,7 @@ In quel momento fece un gran clamore, dicendo che era pazzia, e mi supplicò di 
 
 
 
-<span class="atom-split" data-atom="story_173_the_impassable_hills" data-title="The Path to Rome — The Impassable Hills" data-chapter="The Impassable Hills" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_173_the_impassable_hills" data-title="The Path to Rome — The Impassable Hills" data-chapter="The Impassable Hills" data-kind="story" data-tags="setting/mountains,motif/journey,motif/snow,motif/storm,form/travel_writing"></span>
 
 
 THE IMPASSABLE HILLS
@@ -5623,7 +4717,7 @@ Erano passati circa venti minuti da quando ci stavamo arrampicando su quella par
 
 
 
-<span class="atom-split" data-atom="story_177_defeat" data-title="The Path to Rome — Defeat" data-chapter="Defeat" data-kind="story" data-tags="setting/italy,setting/mountains"></span>
+<span class="atom-split" data-atom="story_177_defeat" data-title="The Path to Rome — Defeat" data-chapter="Defeat" data-kind="story" data-tags="setting/italy,setting/mountains,motif/journey,concept/despair,form/travel_writing"></span>
 
 
 DEFEAT
@@ -5803,7 +4897,7 @@ Alzai lo sguardo verso la scura gola nella quale avrei dovuto scendere se avessi
 
 
 
-<span class="atom-split" data-atom="story_181_the_new_world" data-title="The Path to Rome — The New World" data-chapter="The New World" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_181_the_new_world" data-title="The Path to Rome — The New World" data-chapter="The New World" data-kind="story" data-tags="setting/mountains,topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
 
 
 THE NEW WORLD
@@ -6043,7 +5137,7 @@ Beh, per non dilungarmi troppo, ho dovuto affrontare marce forzate. Con otto fra
 
 
 
-<span class="atom-split" data-atom="story_187_bodio" data-title="The Path to Rome — Bodio" data-chapter="Bodio" data-kind="story" data-tags="setting/italy"></span>
+<span class="atom-split" data-atom="story_187_bodio" data-title="The Path to Rome — Bodio" data-chapter="Bodio" data-kind="story" data-tags="setting/italy,topos/the_open_road,motif/journey,form/travel_writing"></span>
 
 
 BODIO
@@ -6303,7 +5397,7 @@ Entrai dritto nel cortile e vi trovai un uomo dal viso marrone e raggrinzito, co
 
 
 
-<span class="atom-split" data-atom="story_194_the_honest_man" data-title="The Path to Rome — The Honest Man" data-chapter="The Honest Man" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_194_the_honest_man" data-title="The Path to Rome — The Honest Man" data-chapter="The Honest Man" data-kind="story" data-tags="setting/mountains,topos/the_open_road,motif/journey,motif/dreams,form/travel_writing"></span>
 
 
 THE HONEST MAN
@@ -6459,7 +5553,7 @@ Potreste pensare che sia una cosa banale, ma di certo era un presagio. Uno degli
 
 
 
-<span class="atom-split" data-atom="story_198_the_oracle" data-title="The Path to Rome — The Oracle" data-chapter="The Oracle" data-kind="story" data-tags="archetype/prophetess_seer,concept/superstition_and_omen,concept/paganism_and_classical_revival,form/travel_writing,histref/ancient_greece,character/apollo"></span>
+<span class="atom-split" data-atom="story_198_the_oracle" data-title="The Path to Rome — The Oracle" data-chapter="The Oracle" data-kind="story" data-tags="archetype/prophetess_seer,concept/superstition_and_omen,concept/paganism_and_classical_revival,form/travel_writing,histref/ancient_greece,character/apollo,topos/the_open_road,motif/journey"></span>
 
 
 THE ORACLE
@@ -6623,7 +5717,7 @@ Entrai nel fresco della cattedrale per sedermi nella sua bella oscurità e rifle
 
 
 
-<span class="atom-split" data-atom="story_201_ordeal_of_the_candals" data-title="The Path to Rome — Ordeal Of The Candals" data-chapter="Ordeal Of The Candals" data-kind="story" data-tags="archetype/pilgrim"></span>
+<span class="atom-split" data-atom="story_201_ordeal_of_the_candals" data-title="The Path to Rome — Ordeal Of The Candals" data-chapter="Ordeal Of The Candals" data-kind="story" data-tags="archetype/pilgrim,topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
 
 
 ORDEAL OF THE CANDALS
@@ -6811,7 +5905,7 @@ Questi “sentieri secondari” della mappa si rivelarono nella realtà essere o
 
 
 
-<span class="atom-split" data-atom="story_206_nothing_much" data-title="The Path to Rome — Nothing Much" data-chapter="Nothing Much" data-kind="story" data-tags="topos/the_open_road,archetype/pilgrim,motif/road,motif/rain,motif/inn_tavern,form/travel_writing,setting/italy"></span>
+<span class="atom-split" data-atom="story_206_nothing_much" data-title="The Path to Rome — Nothing Much" data-chapter="Nothing Much" data-kind="story" data-tags="topos/the_open_road,archetype/pilgrim,motif/road,motif/rain,motif/inn_tavern,form/travel_writing,setting/italy,motif/journey,motif/the_supernatural,character/satan"></span>
 
 
 NOTHING MUCH
@@ -7007,7 +6101,7 @@ Quella sera, verso le undici e mezza, il Diavolo venne a prendere lo Studioso e 
 
 
 
-<span class="atom-split" data-atom="story_209_and_the_learned_man" data-title="The Path to Rome — And The Learned Man" data-chapter="And The Learned Man" data-kind="story" data-tags="concept/good_vs_evil,concept/deception,form/short_story,form/satire,character/satan"></span>
+<span class="atom-split" data-atom="story_209_and_the_learned_man" data-title="The Path to Rome — And The Learned Man" data-chapter="And The Learned Man" data-kind="story" data-tags="concept/good_vs_evil,concept/deception,form/short_story,form/satire,character/satan,motif/journey,motif/the_supernatural,concept/faith,form/travel_writing"></span>
 
 
 AND THE LEARNED MAN
@@ -7135,7 +6229,7 @@ Quindi il Dottore fu salvato, ma solo a malapena: dovette infatti trascorrere ci
 
 
 
-<span class="atom-split" data-atom="story_211_on_the_germans" data-title="The Path to Rome — On The Germans" data-chapter="On The Germans" data-kind="story" data-tags="topos/theatrum_mundi,motif/river,concept/nationalism_and_patriotism,form/travel_writing,histref/kaiser_wilhelm_ii,setting/italy"></span>
+<span class="atom-split" data-atom="story_211_on_the_germans" data-title="The Path to Rome — On The Germans" data-chapter="On The Germans" data-kind="story" data-tags="topos/theatrum_mundi,motif/river,concept/nationalism_and_patriotism,form/travel_writing,histref/kaiser_wilhelm_ii,setting/italy,topos/the_open_road,motif/journey"></span>
 
 
 ON THE GERMANS
@@ -7255,7 +6349,7 @@ Per chi, circondato dal rumore, può godersi la lettura del “Misantropo” o, 
 
 
 
-<span class="atom-split" data-atom="story_214_fugue" data-title="The Path to Rome — Fugue" data-chapter="Fugue" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_214_fugue" data-title="The Path to Rome — Fugue" data-chapter="Fugue" data-kind="story" data-tags="setting/mountains,topos/the_open_road,motif/journey,motif/inn_tavern,form/travel_writing"></span>
 
 
 FUGUE
@@ -7399,7 +6493,7 @@ Mi misi davanti al vino; bevemmo insieme. Mostrai loro il mio libro, e quando la
 
 
 
-<span class="atom-split" data-atom="story_218_the_clouds" data-title="The Path to Rome — The Clouds" data-chapter="The Clouds" data-kind="story" data-tags="topos/the_sublime_in_nature,motif/sun,motif/sleep,concept/the_sublime,concept/wonder,concept/faith,form/travel_writing"></span>
+<span class="atom-split" data-atom="story_218_the_clouds" data-title="The Path to Rome — The Clouds" data-chapter="The Clouds" data-kind="story" data-tags="topos/the_sublime_in_nature,motif/sun,motif/sleep,concept/the_sublime,concept/wonder,concept/faith,form/travel_writing,motif/journey,motif/river"></span>
 
 
 THE CLOUDS
@@ -7595,7 +6689,7 @@ Allora, lasciata la strada principale che conduce a Pontremoli e infine a Spezzi
 
 
 
-<span class="atom-split" data-atom="story_222_the_great_view" data-title="The Path to Rome — The Great View" data-chapter="The Great View" data-kind="story" data-tags="motif/journey"></span>
+<span class="atom-split" data-atom="story_222_the_great_view" data-title="The Path to Rome — The Great View" data-chapter="The Great View" data-kind="story" data-tags="motif/journey,topos/the_sublime_in_nature,form/travel_writing,setting/italy"></span>
 
 
 THE GREAT VIEW
@@ -7863,7 +6957,7 @@ Anche il mulino, il dio di quella valle, doveva procedere con cautela; il giovan
 
 
 
-<span class="atom-split" data-atom="story_227_andiamo" data-title="The Path to Rome — Andiamo" data-chapter="Andiamo" data-kind="story" data-tags="histref/catholic_church"></span>
+<span class="atom-split" data-atom="story_227_andiamo" data-title="The Path to Rome — Andiamo" data-chapter="Andiamo" data-kind="story" data-tags="histref/catholic_church,topos/the_open_road,motif/journey,motif/river,form/travel_writing,setting/italy"></span>
 
 
 ANDIAMO
@@ -8168,7 +7262,7 @@ E questa lunga e terribile attesa. Pensavo fosse la cosa peggiore quando si è s
 
 
 
-<span class="atom-split" data-atom="story_234_the_sun" data-title="The Path to Rome — The Sun!" data-chapter="The Sun" data-kind="story" data-tags="topos/night_journey,motif/night,motif/dawn,motif/sun,concept/despair,concept/hope,concept/endurance,form/travel_writing"></span>
+<span class="atom-split" data-atom="story_234_the_sun" data-title="The Path to Rome — The Sun!" data-chapter="The Sun" data-kind="story" data-tags="topos/night_journey,motif/night,motif/dawn,motif/sun,concept/despair,concept/hope,concept/endurance,form/travel_writing,motif/journey,setting/italy,setting/mountains"></span>
 
 
 THE SUN!
@@ -8284,7 +7378,7 @@ Poi, più silenzioso nella mia mente a causa del loro influsso, scesi lungo le s
 
 
 
-<span class="atom-split" data-atom="story_237_sillano" data-title="The Path to Rome — Sillano" data-chapter="Sillano" data-kind="story" data-tags="setting/mountains"></span>
+<span class="atom-split" data-atom="story_237_sillano" data-title="The Path to Rome — Sillano" data-chapter="Sillano" data-kind="story" data-tags="setting/mountains,topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
 
 
 SILLANO
@@ -8404,7 +7498,7 @@ Non che non ci fossero vecchie torri tra i boschi scoscesi degli Appennini, né 
 
 
 
-<span class="atom-split" data-atom="story_240_the_bridges_of_castel_nuovo" data-title="The Path to Rome — The Bridges Of Castel-Nuovo" data-chapter="The Bridges Of Castel Nuovo" data-kind="story" data-tags="motif/sun,motif/river,form/travel_writing,setting/italy"></span>
+<span class="atom-split" data-atom="story_240_the_bridges_of_castel_nuovo" data-title="The Path to Rome — The Bridges Of Castel-Nuovo" data-chapter="The Bridges Of Castel Nuovo" data-kind="story" data-tags="motif/sun,motif/river,form/travel_writing,setting/italy,motif/journey,motif/food_and_feasting"></span>
 
 
 THE BRIDGES OF CASTEL-NUOVO
@@ -8616,7 +7710,7 @@ Il mio percorso passava sotto il versante di quella montagna: da lì i lucchesi 
 
 
 
-<span class="atom-split" data-atom="story_245_nothing_particular" data-title="The Path to Rome — Nothing Particular" data-chapter="Nothing Particular" data-kind="story" data-tags="topos/the_open_road,archetype/pilgrim,motif/night,concept/providence,concept/rationalism,form/travel_writing,histref/catholic_church,setting/italy"></span>
+<span class="atom-split" data-atom="story_245_nothing_particular" data-title="The Path to Rome — Nothing Particular" data-chapter="Nothing Particular" data-kind="story" data-tags="topos/the_open_road,archetype/pilgrim,motif/night,concept/providence,concept/rationalism,form/travel_writing,histref/catholic_church,setting/italy,motif/journey,concept/temptation,concept/sin_and_the_fall"></span>
 
 
 NOTHING PARTICULAR
@@ -8964,7 +8058,7 @@ La frescura, arrivata improvvisamente, aveva qualcosa di magico: tutto sembrava 
 
 
 
-<span class="atom-split" data-atom="story_253_the_valley_like_a_wave" data-title="The Path to Rome — The Valley Like A Wave" data-chapter="The Valley Like A Wave" data-kind="story" data-tags="topos/the_sublime_in_nature,motif/sea,motif/ruins,motif/the_castle,form/travel_writing,setting/italy"></span>
+<span class="atom-split" data-atom="story_253_the_valley_like_a_wave" data-title="The Path to Rome — The Valley Like A Wave" data-chapter="The Valley Like A Wave" data-kind="story" data-tags="topos/the_sublime_in_nature,motif/sea,motif/ruins,motif/the_castle,form/travel_writing,setting/italy,motif/journey,motif/music_and_song"></span>
 
 
 THE VALLEY LIKE A WAVE
@@ -9072,7 +8166,7 @@ Ti saluto, cornuto cornuto; ti auguro buona fortuna dal Signore!
 
 
 
-<span class="atom-split" data-atom="story_256_radicofani" data-title="The Path to Rome — Radicofani" data-chapter="Radicofani" data-kind="story" data-tags="motif/dawn"></span>
+<span class="atom-split" data-atom="story_256_radicofani" data-title="The Path to Rome — Radicofani" data-chapter="Radicofani" data-kind="story" data-tags="motif/dawn,topos/the_open_road,motif/journey,form/travel_writing,setting/italy"></span>
 
 
 RADICOFANI
@@ -9216,7 +8310,7 @@ Quest’uomo, di nome Hard, all’età di cinquantaquattro anni si ritirò dall�
 
 
 
-<span class="atom-split" data-atom="story_259_story_of_mr_hard" data-title="The Path to Rome — Story Of Mr Hard" data-chapter="Story Of Mr Hard" data-kind="story" data-tags="histref/catholic_church"></span>
+<span class="atom-split" data-atom="story_259_story_of_mr_hard" data-title="The Path to Rome — Story Of Mr Hard" data-chapter="Story Of Mr Hard" data-kind="story" data-tags="histref/catholic_church,topos/the_open_road,motif/journey,form/travel_writing"></span>
 
 
 STORY OF MR HARD
@@ -9456,7 +8550,7 @@ Quando mi avvicinai a Viterbo, vidi per prima cosa un muro straordinario, perpen
 
 
 
-<span class="atom-split" data-atom="story_264_i_enter_viterbo" data-title="The Path to Rome — I Enter Viterbo" data-chapter="I Enter Viterbo" data-kind="story" data-tags="setting/italy"></span>
+<span class="atom-split" data-atom="story_264_i_enter_viterbo" data-title="The Path to Rome — I Enter Viterbo" data-chapter="I Enter Viterbo" data-kind="story" data-tags="setting/italy,form/travel_writing"></span>
 
 
 I ENTER VITERBO
@@ -9668,7 +8762,7 @@ Con qualche difficoltà riuscii a far capire al padrone che volevo dormire fino 
 
 
 
-<span class="atom-split" data-atom="story_269_rome_calls_me" data-title="The Path to Rome — Rome Calls Me" data-chapter="Rome Calls Me" data-kind="story" data-tags="topos/the_quest,archetype/pilgrim,motif/dawn,motif/road,concept/revelation,form/travel_writing,setting/italy"></span>
+<span class="atom-split" data-atom="story_269_rome_calls_me" data-title="The Path to Rome — Rome Calls Me" data-chapter="Rome Calls Me" data-kind="story" data-tags="topos/the_quest,archetype/pilgrim,motif/dawn,motif/road,concept/revelation,form/travel_writing,setting/italy,setting/mountains"></span>
 
 
 ROME CALLS ME

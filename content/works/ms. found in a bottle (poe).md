@@ -37,7 +37,7 @@ tags:
 
 ## Testo / Text
 
-- [Ms. Found in a Bottle](/testi/poe/atomized/ms_found_in_a_bottle#ms_found_in_a_bottle)
+- [Ms. Found in a Bottle](/testi/poe/atomized/ms_found_in_a_bottle#part--part_01)
 
 ## Parti / Parts
 

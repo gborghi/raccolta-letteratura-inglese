@@ -24,7 +24,7 @@ tags:
 
 ## Testo / Text
 
-- [The Colloquy of Monos and Una](/testi/poe/atomized/the_colloquy_of_monos_and_una#the_colloquy_of_monos_and_una)
+- [The Colloquy of Monos and Una](/testi/poe/atomized/the_colloquy_of_monos_and_una#part--part_01)
 
 ## Parti / Parts
 

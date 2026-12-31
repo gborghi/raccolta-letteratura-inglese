@@ -36,7 +36,7 @@ tags:
 
 ## Testo / Text
 
-- [The Assignation](/testi/poe/atomized/the_assignation#the_assignation)
+- [The Assignation](/testi/poe/atomized/the_assignation#part--part_01)
 
 ## Parti / Parts
 

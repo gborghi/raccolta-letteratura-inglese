@@ -222,7 +222,18 @@ function build(reader: HTMLElement) {
 
   const order = atoms.filter((a) => !isStubAtom(a)).map((a) => a.id)
   const byId = new Map(atoms.map((a) => [a.id, a]))
+  // Old links to removed contents/title-only parts are stored on the reader.
+  let legacyAliases: Record<string, string> = {}
+  try {
+    legacyAliases = JSON.parse(reader.dataset.aliases || "{}")
+  } catch {
+    legacyAliases = {}
+  }
   function resolveHash(raw: string): string {
+    if (Object.prototype.hasOwnProperty.call(legacyAliases, raw)) {
+      const target = legacyAliases[raw]
+      if (byId.has(target)) raw = target
+    }
     // Every link the site emits (work pages, Brani, excerpts, the reader's own TOC and
     // prev/next arrows) uses the atom id, i.e. the folder number. Folder numbers are
     // often offset from the literary chapter number by a preface, so an exact atom id
@@ -417,7 +428,13 @@ function build(reader: HTMLElement) {
   function render(id: string) {
     const a = byId.get(id) || atoms[0]
     shownId = a.id
-    let nodes = lang === "it" && a.it.length ? a.it : a.en
+    const hasContent = (ns: Node[]) =>
+      ns.some((n) => (n.textContent || "").trim() ||
+        (n.nodeType === Node.ELEMENT_NODE &&
+          ((n as HTMLElement).matches("img,svg,iframe,audio,video") ||
+            (n as HTMLElement).querySelector("img,svg,iframe,audio,video"))))
+    let nodes = lang === "it" && hasContent(a.it) ? a.it : a.en
+    if (!hasContent(nodes) && hasContent(a.it)) nodes = a.it
     pane.replaceChildren(...nodes.map((n) => n))
     if (lang === "it" && !a.it.length && anyIt) {
       pane.append(el("p", "ar-notr", "— traduzione non disponibile per questa sezione —"))
@@ -524,12 +541,15 @@ function build(reader: HTMLElement) {
     const a = (e.target as HTMLElement).closest?.('a[href^="#"]') as HTMLAnchorElement | null
     if (!a || !reader.contains(a)) return
     const id = decodeURIComponent(a.getAttribute("href")!.slice(1))
-    if (byId.has(id)) {
+    if (byId.has(id) || Object.prototype.hasOwnProperty.call(legacyAliases, id)) {
       e.preventDefault()
       go(id, true)
     }
   })
   window.addEventListener("popstate", () => go(current(), false))
+  window.addEventListener("hashchange", () => {
+    if (reader.isConnected) go(current(), false)
+  })
   document.addEventListener("keydown", (e) => {
     if ((e.target as HTMLElement).matches?.("input,textarea")) return
     if (e.key === "ArrowRight") {

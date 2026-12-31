@@ -29,7 +29,7 @@ tags:
 
 ## Testo / Text
 
-- [The Angel of the Odd](/testi/poe/atomized/the_angel_of_the_odd#the_angel_of_the_odd)
+- [The Angel of the Odd](/testi/poe/atomized/the_angel_of_the_odd#part--part_01)
 
 ## Parti / Parts
 

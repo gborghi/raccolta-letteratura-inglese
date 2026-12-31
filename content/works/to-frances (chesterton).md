@@ -51,7 +51,7 @@ tags:
 
 ## Testo / Text
 
-- [To Frances](/testi/chesterton/atomized/to_frances#to_frances)
+- [To Frances](/testi/chesterton/atomized/to_frances#part--part_01)
 
 ## Parti / Parts
 

@@ -8,31 +8,7 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/danton_a_study" data-author="Belloc" data-workhref="works/danton--a-study-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="danton_a_study" data-title="Danton: A Study" data-chapter="" data-kind="intro"></span>
-
-
-CONTENTS
-
-PREFACE
-
-CHAPTER I. THE REVOLUTION
-
-CHAPTER II. THE YOUTH OF DANTON
-
-CHAPTER III. DANTON AT THE CORDELIERS
-
-CHAPTER IV. THE FALL OF THE MONARCHY
-
-CHAPTER V. THE REPUBLIC August 10, 1792 — April 5, 1793
-
-CHAPTER VI. THE TERROR
-
-CHAPTER VII. THE DEATH OF DANTON
-
-
+<div class="atom-reader" data-work="testi/belloc/atomized/danton_a_study" data-author="Belloc" data-workhref="works/danton--a-study-(belloc)" data-aliases="{&quot;danton_a_study&quot;:&quot;chapter_01_robespierre--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_robespierre--part_01" data-title="Danton: A Study — Chapter 8: ROBESPIERRE (part 1)" data-chapter="ROBESPIERRE" data-kind="excerpt" data-tags="character/robespierre"></span>

@@ -8,20 +8,14 @@ tags:
   - author/Belloc
 ---
 
-<div class="atom-reader" data-work="testi/belloc/atomized/robespierre" data-author="Belloc" data-workhref="works/robespierre-(belloc)"></div>
-
-
-<span class="atom-split" data-atom="robespierre" data-title="Robespierre" data-chapter="" data-kind="intro"></span>
-
-
-TO
-
-THE LORD BASIL TEMPLE BLACKWOOD
-
+<div class="atom-reader" data-work="testi/belloc/atomized/robespierre" data-author="Belloc" data-workhref="works/robespierre-(belloc)" data-aliases="{&quot;robespierre&quot;:&quot;chapter_01_preface_to_the_second_impressi--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_preface_to_the_second_impressi--part_01" data-title="Robespierre — Chapter 0: PREFACE TO THE SECOND IMPRESSION (part 1)" data-chapter="PREFACE TO THE SECOND IMPRESSI" data-kind="excerpt"></span>
 
+TO
+
+THE LORD BASIL TEMPLE BLACKWOOD
 
 CHAPTER 0. PREFACE TO THE SECOND IMPRESSION
 
@@ -32,7 +26,6 @@ What I should warn my readers against is a certain appreciation which though unu
 final circumstances in his life in a fashion almost contrary to the truth. "The Robespierre which the average educated man—not only abroad but in Robespierre’s own country—carries in his mind is a fanatic, indifferent to human suffering so that his political ideals be attained: the Conductor of the Terror, put to death under a wave of public reaction against that atrocity, and by his fall necessarily bringing the Terror to an end., The Robespierre which you discover if you will read fully the documents at your disposal, and in particular the great mass collected and referred to in the ill-judged but wonderfully painstaking monograph of Hamel, is quite different. He is indeed a fanatic, almost insanely removed from reality and regarding himself in the void —so that he conjures himself up as a sort of deity. But he was not the creator of the Terror; and was certainly not its conductor. He fell, not because he pushed the Terror to an extreme, but on the contrary, because he desired to modify it or at any rate to play the master over those who were the real framers of that policy, those who had set it up with a definite and practical object in view and who resented his interference. The Terror was an instrument of martial law: an instrument devised for the purpose of winning, in the face of apparently inevitable defeat, the great struggle upon so many fronts which the Revolution was conducting under arms.; If one man more than another was its conductor, that man was Carnot. The story of Robespierre, and particularly of his end, is briefly this: The man had come to be regarded as the incarnation of the Mountain, that is, of the intense Republicans. The simple imagination of the populace, seeing in him the obvious and unquestioned chief of the moment, ascribed all to him, and particularly the abnor-
 
 mal tyranny which during Robespierre’s last two years was imposed by the Committee of Public Safety. Robespierre, thus finding himself an idol, lacked just that measure of courage or (what is strange in a fanatic) of sincerity, which would have permitted a confession of the illusion. Contrariwise, he fed upon this illusion of the populace; it satisfied him beyond measure; it was secretly, therefore, that he intervened to save individuals and to modify the régime in force. His real action remained unknown; and therefore, when he fell, his fall became (for all external and uninformed observers) the fall not only of his democratic ideal but of the Terror which was supposed to enforce it. The paradox to which I have alluded was complete; the man was killed for trying to do the opposite of the very thing which he was popularly supposed to be doing, and his death and removal largely achieved what he would have desired to achieve himself. He would not, indeed, have desired the social reaction which took place; but the end of the Terror would have been consonant with his ideas. Another attitude towards him, rather characteristic of English opinion after it had fallen under the influence of Taine, must, I think, be corrected. Robespierre was not a small man, nor were his talents inconspicuous. He had real eloquence, though in a style which it is difficult or impossible to appreciate in foreign translation or even in the modern air. This seems to me quite indisputable, not only from the public effect which he produced upon every audience, but from the text of the speeches. The religious discourses especially have a noble frame; they are at an excellent level of dignity in the speaker carrying persuasion to the hearer. Moreover the style is exact; chiselled in a hard material—
-
 
 <span class="qlang-split" data-lang="it"></span>
 
@@ -45,8 +38,6 @@ circostanze finali della sua vita in una foggia quasi contraria alla verità. Il
 nia anormale che durante gli ultimi due anni di Robespierre fu imposta dal Comitato di Salute Pubblica. Robespierre, trovandosi così un idolo, mancò proprio di quella misura di coraggio o (ciò che è strano in un fanatico) di sincerità, che avrebbe permesso una confessione dell’illusione. Al contrario, si nutrì di questa illusione del popolo; essa lo soddisfaceva oltre misura; fu dunque in segreto che intervenne a salvare individui e a modificare il regime in vigore. La sua azione reale rimase ignota; e perciò, quando cadde, la sua caduta divenne (per tutti gli osservatori esterni e non informati) la caduta non soltanto del suo ideale democratico, ma del Terrore che si supponeva lo imponesse. Il paradosso cui ho alluso era completo; l’uomo fu ucciso per aver tentato di fare il contrario di quella stessa cosa che popolarmente si supponeva stesse facendo, e la sua morte e la sua rimozione conseguirono in gran parte ciò che egli avrebbe desiderato conseguire egli stesso. Non avrebbe, invero, desiderato la reazione sociale che ebbe luogo; ma la fine del Terrore sarebbe stata consona alle sue idee. Un altro atteggiamento verso di lui, piuttosto caratteristico dell’opinione inglese dopo che essa era caduta sotto l’influenza di Taine, deve, credo, essere corretto. Robespierre non era un uomo piccolo, né i suoi talenti erano oscuri. Aveva vera eloquenza, sebbene in uno stile che è difficile o impossibile apprezzare in traduzione straniera o anche nell’aria moderna. Questo mi pare del tutto indiscutibile, non soltanto dall’effetto pubblico che produceva su ogni uditorio, ma dal testo dei discorsi. I discorsi religiosi soprattutto hanno una nobile intelaiatura; stanno a un eccellente livello di dignità nell’oratore che porta persuasione all’ascoltatore. Inoltre lo stile è esatto; cesellato in una materia dura —
 
 la quale ultima qualità è quasi la condizione necessaria dell’eccellenza in ogni forma d’arte letteraria. Era sottile, ma non era superficiale. Robespierre non era un capo, perché non aveva sufficiente virilità né ampiezza; ma era un portavoce, un definitore e un espositore di dottrina, con tanta forza propulsiva di convinzione e tanto talento che si usa quasi — con esitazione — la parola «genio»; — ma non la si usa. Non costruì: eppure se qualcuno si darà la pena di raccogliere dalle cose che disse una dozzina delle frasi più forti e più esatte, le troverà di singolare valore storico. Mi si lasci citarne una in chiusura: la quale ha una profonda applicazione agli affari del nostro tempo. Fu Robespierre a dire: che se mai l’uomo dovesse giungere a negare Dio, l’iniziativa procederebbe non dai poveri ma dai ricchi. Guardate il mondo intorno a voi oggi, e osservate la profondità di quella verità. H. B. Kings Land, Shipley, Horsham. Gennaio 1927.
-
-
 
 <span class="atom-split" data-atom="chapter_01_preface_to_the_second_impressi--part_02" data-title="Robespierre — Chapter 0: PREFACE TO THE SECOND IMPRESSION (part 2)" data-chapter="PREFACE TO THE SECOND IMPRESSI" data-kind="excerpt"></span>
 

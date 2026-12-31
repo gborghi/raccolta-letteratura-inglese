@@ -8,26 +8,7 @@ tags:
   - author/Dickens
 ---
 
-<div class="atom-reader" data-work="testi/dickens/atomized/little_dorrit" data-author="Dickens" data-workhref="works/little-dorrit-(dickens)"></div>
-
-
-<span class="atom-split" data-atom="little_dorrit" data-title="Little Dorrit" data-chapter="" data-kind="intro"></span>
-
-
-LITTLE DORRIT
-
-By Charles Dickens
-
-
-
-
-CONTENTS
-
-
-Preface to the 1857 Edition
-
-
-
+<div class="atom-reader" data-work="testi/dickens/atomized/little_dorrit" data-author="Dickens" data-workhref="works/little-dorrit-(dickens)" data-aliases="{&quot;little_dorrit&quot;:&quot;chapter_01_poverty_poverty&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01_poverty_poverty" data-title="Little Dorrit — Book 1: POVERTY" data-chapter="Poverty POVERTY" data-kind="chapter" data-tags="archetype/child,archetype/lover,archetype/orphan,archetype/shadow,motif/home,concept/poverty,character/mr_merdle,character/mr_pancks"></span>

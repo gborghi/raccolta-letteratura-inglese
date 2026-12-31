@@ -369,7 +369,7 @@ Da quando te ne sei andato, facciamo giorni molto freddi. Penso che tu possa sen
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="topos/memento_mori,motif/flowers,motif/memory,concept/memory,concept/grief_and_loss,concept/death,concept/immortality,form/lyric,form/elegy,form/letter,cluster/child,cluster/orphan"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_1" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="topos/memento_mori,motif/flowers,motif/memory,concept/memory,concept/grief_and_loss,concept/death,concept/immortality,form/lyric,form/elegy,form/letter,cluster/child,cluster/orphan"></span>
 
 
 The following lines, sent with [[motifs/flowers|flowers]], have almost as quaint and “seventeenth century” a flavor as the now famous quatrain beginning,—
@@ -545,7 +545,7 @@ Se ti senti in grado, scrivi qualche parola; se no, ricorda che dimenticare è u
 
 
 
-<span class="atom-split" data-atom="s_maria_whitney" data-title="To Miss Maria Whitney" data-chapter="" data-kind="intro" data-tags="motif/flowers,concept/friendship,concept/forgiveness,concept/grief_and_loss,form/letter,cluster/child,cluster/orphan"></span>
+<span class="atom-split" data-atom="s_maria_whitney_copy_1" data-title="To Miss Maria Whitney" data-chapter="" data-kind="intro" data-tags="motif/flowers,concept/friendship,concept/forgiveness,concept/grief_and_loss,form/letter,cluster/child,cluster/orphan"></span>
 
 
 Intrusiveness of [[motifs/flowers|flowers]] is brooked by even troubled hearts.
@@ -565,7 +565,7 @@ Che questi atti molestatori possano avvenire con la stessa tenerezza.
 
 
 
-<span class="atom-split" data-atom="s_maria_whitney" data-title="To Miss Maria Whitney" data-chapter="" data-kind="intro" data-tags="motif/flowers,concept/death,concept/memory,concept/immortality,form/lyric,form/letter,cluster/child,cluster/orphan"></span>
+<span class="atom-split" data-atom="s_maria_whitney_copy_2" data-title="To Miss Maria Whitney" data-chapter="" data-kind="intro" data-tags="motif/flowers,concept/death,concept/memory,concept/immortality,form/lyric,form/letter,cluster/child,cluster/orphan"></span>
 
 
 The face in evanescence lain Is more distinct than ours, And ours, considered for its sake, As capsules are for [[motifs/flowers|flowers]].
@@ -617,7 +617,7 @@ Nessuna scala ha bisogno dell’uccello per permettergli di dispiegare le ali; n
 
 
 
-<span class="atom-split" data-atom="s_maria_whitney" data-title="To Miss Maria Whitney" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/stars,motif/wind,motif/bells,concept/friendship,concept/faith,concept/memory,concept/grief_and_loss,form/letter,histref/the_bible,cluster/child,cluster/orphan"></span>
+<span class="atom-split" data-atom="s_maria_whitney_copy_3" data-title="To Miss Maria Whitney" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/stars,motif/wind,motif/bells,concept/friendship,concept/faith,concept/memory,concept/grief_and_loss,form/letter,histref/the_bible,cluster/child,cluster/orphan"></span>
 
 
 DEAR FRIEND,—You are like [[characters/god|God]]. We pray to Him, and he answers “No.” Then we pray to Him to rescind the “no,” and He don't answer at all, yet “Seek and ye shall find” is the boon of [[concepts/faith|faith]].
@@ -781,7 +781,7 @@ Sono sicuro che vi siate ricordati che quel padre era “diventato come dei bamb
 
 
 
-<span class="atom-split" data-atom="_edward_tuckerman" data-title="To Mrs. Edward Tuckerman" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/water,concept/friendship,concept/joy,form/letter,cluster/child,cluster/orphan"></span>
+<span class="atom-split" data-atom="_edward_tuckerman_copy_1" data-title="To Mrs. Edward Tuckerman" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/water,concept/friendship,concept/joy,form/letter,cluster/child,cluster/orphan"></span>
 
 
 To the Same, sent with yellow [[motifs/flowers|flowers]] when the country was drenched in [[motifs/rain|rain]]

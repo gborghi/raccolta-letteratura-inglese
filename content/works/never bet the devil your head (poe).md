@@ -29,7 +29,7 @@ tags:
 
 ## Testo / Text
 
-- [Never Bet the Devil your Head](/testi/poe/atomized/never_bet_the_devil_your_head#never_bet_the_devil_your_head)
+- [Never Bet the Devil your Head](/testi/poe/atomized/never_bet_the_devil_your_head#part--part_01)
 
 ## Parti / Parts
 

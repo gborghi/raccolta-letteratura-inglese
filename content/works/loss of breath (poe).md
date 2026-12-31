@@ -28,7 +28,7 @@ tags:
 
 ## Testo / Text
 
-- [Loss of Breath](/testi/poe/atomized/loss_of_breath#loss_of_breath)
+- [Loss of Breath](/testi/poe/atomized/loss_of_breath#part--part_01)
 
 ## Parti / Parts
 

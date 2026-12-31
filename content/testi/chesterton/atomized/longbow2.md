@@ -8,33 +8,7 @@ tags:
   - author/Chesterton
 ---
 
-<div class="atom-reader" data-work="testi/chesterton/atomized/longbow2" data-author="Chesterton" data-workhref="works/longbow2-(chesterton)"></div>
-
-
-<span class="atom-split" data-atom="longbow2" data-title="Tales of the Long Bow" data-chapter="" data-kind="intro"></span>
-
-
-Tales of the Long Bow
-
-by G. K. Chesterton
-
-First published 1925 by Cassell and Company, Ltd.
-
-Electronic Edition 1993 by Jim Henry III, Jim.Henry@pobox.com,
-http://www.pobox.com/~Jim.Henry/etext/
-
-Contents
-
-I.    The Unpresentable Appearance of Colonel Crane
-II.   The Improbable Success of Mr. Owen Hood
-III.  The Unobtrusive Traffic of Captain Pierce
-IV.   The Elusive Companion of Parson White
-V.    The Exclusive Luxury of Enoch Oates
-VI.   The Unthinkable Theory of Professor Green
-VII.  The Unprecedented Architecture of Commander Blair
-VIII. The Ultimate Ultimatum of the League of the Long Bow
-
-
+<div class="atom-reader" data-work="testi/chesterton/atomized/longbow2" data-author="Chesterton" data-workhref="works/longbow2-(chesterton)" data-aliases="{&quot;longbow2&quot;:&quot;chapter_01--part_01&quot;}"></div>
 
 
 <span class="atom-split" data-atom="chapter_01--part_01" data-title="Tales of the Long Bow — Chapter 1 (part 1)" data-chapter="Chapter 01" data-kind="excerpt" data-tags="motif/birds,motif/clock,motif/flowers,motif/garden,motif/moon,motif/road,motif/soul,motif/time,motif/well,concept/history,concept/hope,concept/survival,form/epigram,form/essay,form/history,setting/court,character/queen,character/sunday"></span>

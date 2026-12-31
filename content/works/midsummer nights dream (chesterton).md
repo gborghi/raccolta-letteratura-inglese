@@ -44,7 +44,7 @@ tags:
 
 ## Testo / Text
 
-- [midsummer nights dream](/testi/chesterton/atomized/midsummer_nights_dream#midsummer_nights_dream)
+- [midsummer nights dream](/testi/chesterton/atomized/midsummer_nights_dream#part--part_01)
 
 ## Parti / Parts
 

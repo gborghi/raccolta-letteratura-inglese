@@ -35,7 +35,7 @@ tags:
 
 ## Testo / Text
 
-- [Introduction to ‘Essays in Literature and History’](/testi/belloc/atomized/introduction_to_essays_in_literature_and_history#introduction_to_essays_in_literature_and_history)
+- [Introduction to ‘Essays in Literature and History’](/testi/belloc/atomized/introduction_to_essays_in_literature_and_history#part--part_01)
 
 ## Parti / Parts
 

@@ -64,7 +64,7 @@ Pubblicato in “Poems, First Series”.
 
 
 
-<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/fire,motif/white_and_red,motif/light_and_dark,concept/suffering,concept/endurance,concept/pain,concept/regeneration,form/lyric,form/letter,cluster/sun,cluster/light_and_dark,cluster/fire"></span>
+<span class="atom-split" data-atom="samuel_bowlers_and_mrs_bowles_copy_1" data-title="To Mr. Samuel Bowlers and Mrs. Bowles" data-chapter="" data-kind="intro" data-tags="motif/fire,motif/white_and_red,motif/light_and_dark,concept/suffering,concept/endurance,concept/pain,concept/regeneration,form/lyric,form/letter,cluster/sun,cluster/light_and_dark,cluster/fire"></span>
 
 
 The zeros taught us phosphorus— We learned to like the [[motifs/fire|fire]] By playing glaciers when a boy, And tinder guessed by power

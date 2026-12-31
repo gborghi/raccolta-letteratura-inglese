@@ -32,7 +32,7 @@ tags:
 
 ## Testo / Text
 
-- [ILN-1930-04-19](/testi/chesterton/atomized/iln-1930-04-19#iln-1930-04-19)
+- [ILN-1930-04-19](/testi/chesterton/atomized/iln-1930-04-19#part--part_01)
 
 ## Parti / Parts
 
