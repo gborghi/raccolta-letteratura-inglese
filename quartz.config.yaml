@@ -308,15 +308,9 @@ layout:
     content: {}
     folder:
       exclude:
-        - reader-mode
         - tag-list
-      positions:
-        right: []
     tag:
       exclude:
-        - reader-mode
         - tag-list
-      positions:
-        right: []
     canvas: {}
     bases: {}

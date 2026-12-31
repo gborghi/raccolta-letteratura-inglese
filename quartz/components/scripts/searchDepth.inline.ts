@@ -437,6 +437,88 @@ function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
   return out
 }
 
+
+// Ordered text for tiers that only ship a vocabulary (Fast, Standard, phones).
+// Per-work files are fetched only for the works already matched by content words.
+const workTexts = new Map<string, string>()
+let pageTexts: Record<string, string> = {}
+let pageTextsLoaded = false
+
+async function loadPageTexts(): Promise<void> {
+  if (pageTextsLoaded) return
+  pageTextsLoaded = true
+  const j = await fetchJson("search-pages.json")
+  if (j && typeof j === "object") pageTexts = j
+}
+
+async function loadWorkText(work: string): Promise<string> {
+  if (workTexts.has(work)) return workTexts.get(work) || ""
+  try {
+    const r = await fetch(`${basePath()}/static/wt/${work.split("/").join("__")}.txt`)
+    const txt = r.ok ? await r.text() : ""
+    workTexts.set(work, txt)
+    return txt
+  } catch {
+    workTexts.set(work, "")
+    return ""
+  }
+}
+
+function phraseOf(q: string): string {
+  return normText(q.replace(/[«»"“”]/g, " "))
+}
+
+function orderedTextOf(d: Doc): string {
+  if (fullText.size) {
+    const ft = fullText.get(d.slug)
+    if (ft) return ft
+    if (!d.slug.includes("#")) {
+      const wk = workKey(d.slug)
+      const joined = workTexts.get(wk)
+      if (joined) return joined
+      // deep tier: join atom texts of this work if they were loaded
+      let acc = ""
+      for (const [k, v] of fullText) {
+        if (k === wk || k.startsWith(wk + "#")) acc += " " + v
+      }
+      if (acc) return acc
+    }
+  }
+  const wk = workKey(d.slug)
+  if (workTexts.has(wk)) return workTexts.get(wk) || ""
+  return pageTexts[d.slug] || pageTexts[d.slug.split("#")[0]] || ""
+}
+
+async function refinePhrase(q: string, hits: Doc[]): Promise<Doc[]> {
+  const phrase = phraseOf(q)
+  if (!phrase || phrase.split(" ").length < 2 || !hits.length) return hits
+  const quoted = /["“”«»]/.test(q)
+  const needFetch = !(activeStop >= 2 && fullText.size)
+  if (needFetch) {
+    await loadPageTexts()
+    const works = [...new Set(hits.map((d) => workKey(d.slug)).filter((w) => w.startsWith("testi/")))]
+    const queue = works.filter((w) => !workTexts.has(w))
+    const workers = Array.from({ length: Math.min(6, queue.length) }, async () => {
+      while (queue.length) {
+        const w = queue.shift()
+        if (w) await loadWorkText(w)
+      }
+    })
+    await Promise.all(workers)
+  }
+  const scored = hits.map((d, i) => {
+    const text = orderedTextOf(d)
+    const hay = " " + normText(`${d.title || ""} ${d.content || ""}`) + " " + text + " "
+    const hit = text ? hay.includes(" " + phrase + " ") : false
+    return { d, i, hit, known: !!text }
+  })
+  const anyPhrase = scored.some((x) => x.hit)
+  let kept = scored
+  if (quoted && anyPhrase) kept = scored.filter((x) => x.hit || !x.known)
+  kept.sort((a, b) => Number(b.hit) - Number(a.hit) || a.i - b.i)
+  return kept.map((x) => x.d)
+}
+
 function hitHref(d: Doc): string {
   return `${basePath()}/${d.slug}`.replace(/([^:])\/\/+/g, "$1/")
 }
@@ -480,6 +562,7 @@ function ensureUI(): void {
   const paginationContainer = modal.querySelector(".sd-pagination") as HTMLElement
   const wrap = modal.querySelector(".sd-slider-wrap") as HTMLElement
   let defaultOp: BoolOp = "or"
+  let phraseSeq = 0
   const boolBtns = modal.querySelectorAll(".sd-bool-btn") as NodeListOf<HTMLButtonElement>
   const paintBool = () => {
     const parsed = parseBooleanQuery(input.value, defaultOp)
@@ -582,6 +665,20 @@ function ensureUI(): void {
       return
     }
     currentHits = search(input.value, defaultOp)
+    const phraseQ = input.value
+    const phraseOp = defaultOp
+    const seq = ++phraseSeq
+    if (phraseOf(phraseQ).split(" ").length >= 2) {
+      void refinePhrase(phraseQ, currentHits).then((refined) => {
+        if (seq !== phraseSeq || input.value !== phraseQ || defaultOp !== phraseOp) return
+        currentHits = refined
+        paintHits()
+      })
+    }
+    paintHits()
+  }
+
+  const paintHits = () => {
     const totalPages = Math.max(1, Math.ceil(currentHits.length / RESULTS_PER_PAGE))
     const start = currentPage * RESULTS_PER_PAGE
     const pageHits = currentHits.slice(start, start + RESULTS_PER_PAGE)

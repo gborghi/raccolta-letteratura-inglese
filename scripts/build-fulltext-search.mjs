@@ -143,6 +143,50 @@ function main() {
   const nb = writeBuckets("search-full", full)
   const nw = writeBuckets("search-words", words)
   fs.writeFileSync(path.join(OUT, "search-authors.json"), JSON.stringify(authors))
+
+  // Per-work ordered text, fetched on demand by Fast/Standard and by phones.
+  // Those tiers only have a word vocabulary, which cannot verify a phrase.
+  // One file per reading work keeps a phrase search from downloading the whole corpus.
+  const wtDir = path.join(OUT, "wt")
+  fs.mkdirSync(wtDir, { recursive: true })
+  const groups = new Map()
+  const hashed = new Set([...atoms.keys()].filter((k) => k.includes("#")).map((k) => k.split("#")[0]))
+  for (const [k, [en, it]] of atoms) {
+    const work = k.split("#")[0]
+    if (!k.includes("#") && hashed.has(work)) continue
+    if (!groups.has(work)) groups.set(work, [])
+    groups.get(work).push(normalize(en + " " + it))
+  }
+  let wtBytes = 0
+  let wtMax = 0
+  for (const [work, parts] of groups) {
+    const text = parts.join(" ")
+    const name = work.split("/").join("__") + ".txt"
+    const bytes = Buffer.byteLength(text)
+    if (bytes > 25 * 1024 * 1024) throw new Error(name + " exceeds 25 MiB")
+    fs.writeFileSync(path.join(wtDir, name), text)
+    wtBytes += bytes
+    if (bytes > wtMax) wtMax = bytes
+  }
+  // Short non-work pages (concepts, motifs, ...) so a phrase can be checked there too.
+  const pages = {}
+  const walkPages = (dir) => {
+    for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+      const fp = path.join(dir, ent.name)
+      if (ent.isDirectory()) {
+        if (ent.name === "testi" || ent.name === "works" || ent.name === "tags") continue
+        walkPages(fp)
+      } else if (ent.name.endsWith(".md") && !ent.name.endsWith(".it.md")) {
+        const slug = path.relative(CONTENT, fp).split(path.sep).join("/").slice(0, -3)
+        const md = fs.readFileSync(fp, "utf8")
+        const body = md.startsWith("---") ? md.slice(md.indexOf("\n---", 3) + 4) : md
+        pages[slug] = normalize(plain(body))
+      }
+    }
+  }
+  walkPages(CONTENT)
+  fs.writeFileSync(path.join(OUT, "search-pages.json"), JSON.stringify(pages))
+  console.log("build-fulltext-search: work texts " + groups.size + " files, " + (wtBytes / 1e6).toFixed(1) + "MB, max " + (wtMax / 1e6).toFixed(2) + "MB; pages " + Object.keys(pages).length)
   fs.writeFileSync(path.join(OUT, "search-alias.json"), JSON.stringify(alias))
   console.log("build-fulltext-search: atoms " + Object.keys(full).length + " in " + nb + " buckets; works " + Object.keys(words).length + " in " + nw + " buckets; authors " + Object.keys(authors).length)
 }

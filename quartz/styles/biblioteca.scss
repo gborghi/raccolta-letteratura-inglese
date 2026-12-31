@@ -1138,3 +1138,26 @@ html .page-listing .section > .axis-tags {
 html .page-listing .section > ul.tags {
   display: none !important;
 }
+
+// Long tag titles such as concept/critique_of_progress must wrap on a phone.
+html h1.article-title {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+// Works/excerpts pagination: rounded buttons, not sharp squares.
+html .lt-pager button,
+html .cw-pager button,
+html .paged-btn {
+  border-radius: var(--bc-radius-sm) !important;
+}
+
+// Tag and folder pages keep the graph in the right column on desktop.
+// On a phone the same compact "Mostra grafo" control used elsewhere is enough;
+// the right column is not shown there, so park the graph with the navigation.
+@media (max-width: 799px) {
+  html body[data-slug^="tags/"] .graph,
+  html body[data-slug^="tags/"] .sidebar.right {
+    display: block;
+  }
+}
