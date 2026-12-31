@@ -223,24 +223,38 @@ function build(reader: HTMLElement) {
   const order = atoms.filter((a) => !isStubAtom(a)).map((a) => a.id)
   const byId = new Map(atoms.map((a) => [a.id, a]))
   function resolveHash(raw: string): string {
-    const m = raw.match(/^chapter_0*(\d+)$/)
-    if (m) {
-      const n = Number(m[1])
-      const hit = order.find((id) => {
-        const a = byId.get(id)
-        return a ? literaryChapter(a) === n : false
-      })
-      if (hit) return hit
+    // Every link the site emits (work pages, Brani, excerpts, the reader's own TOC and
+    // prev/next arrows) uses the atom id, i.e. the folder number. Folder numbers are
+    // often offset from the literary chapter number by a preface, so an exact atom id
+    // must win: re-reading "#chapter_4" as "literary Chapter 4" made the arrows skip a
+    // chapter or land on the same part again (e.g. Dorian Gray).
+    const exact = byId.get(raw)
+    if (exact && !isStubAtom(exact)) return raw
+    // A part divider / CONTENTS stub: continue to the next real reading unit.
+    if (exact) {
+      const at = atoms.indexOf(exact)
+      for (let j = at + 1; j < atoms.length; j++) {
+        if (!isStubAtom(atoms[j])) return atoms[j].id
+      }
+    } else {
+      // Legacy links that name the literary chapter ("#chapter_N" with no such atom):
+      // open the first real unit whose title is Chapter N.
+      const m = raw.match(/^chapter_0*(\d+)$/)
+      if (m) {
+        const n = Number(m[1])
+        const hit = order.find((id) => {
+          const a = byId.get(id)
+          return a ? literaryChapter(a) === n : false
+        })
+        if (hit) return hit
+      }
     }
-    if (byId.has(raw) && !isStubAtom(byId.get(raw)!)) return raw
-    if (!byId.has(raw) || isStubAtom(byId.get(raw)!)) {
-      const leaf = order.find((o) => o.startsWith(`${raw}--`))
-      if (leaf) return leaf
-      if (order.includes(raw)) return raw
-      return order[0]
-    }
-    return raw
+    // Chapter-level id of a work split into parts: open its first part.
+    const leaf = order.find((o) => o.startsWith(raw + "--"))
+    if (leaf) return leaf
+    return order[0]
   }
+
   let lang: "en" | "it" = anyIt && localStorage.getItem(LANG_KEY) === "it" ? "it" : "en"
 
   // per-atom "Capitoli correlati" (#17): keyed by workSlug#atomId. Loaded async; a
@@ -319,37 +333,75 @@ function build(reader: HTMLElement) {
     return order.indexOf(a.id) - order.indexOf(b.id)
   })
   const tocList = el("ul", "ar-toc-list")
-  let curChap: string | null = null
-  let curUl: HTMLUListElement | null = null
+  // Collect entries first, grouped by chapter/part heading, then render:
+  // a heading is kept only when it groups two or more links; a heading with a
+  // single link under it is merged with that link into one entry.
+  type TocLeaf = { id: string; label: string }
+  type TocGroup = { heading: string | null; leaves: TocLeaf[] }
+  const groups: TocGroup[] = []
+  let curGroup: TocGroup | null = null
   for (const a of tocAtoms) {
     if (isStubAtom(a)) continue
     const label = a.kind === "intro" ? a.title || "Start" : a.title
     if (a.kind === "intro" || !displayChapter(a)) {
-      const li = el("li", "ar-toc-top")
-      const link = el("a", "ar-toc-link", label)
-      link.href = `#${a.id}`
-      link.dataset.id = a.id
-      li.append(link)
-      tocList.append(li)
-      curChap = null
-      curUl = null
+      groups.push({ heading: null, leaves: [{ id: a.id, label }] })
+      curGroup = null
       continue
     }
     const chapName = displayChapter(a)
-    if (chapName !== curChap) {
-      curChap = chapName
-      const li = el("li", "ar-toc-chap")
-      li.append(el("span", "ar-toc-chaplabel", chapName))
-      curUl = el("ul")
-      li.append(curUl)
-      tocList.append(li)
+    if (!curGroup || curGroup.heading !== chapName) {
+      curGroup = { heading: chapName, leaves: [] }
+      groups.push(curGroup)
     }
+    curGroup.leaves.push({ id: a.id, label: leafLabel(a) || a.id })
+  }
+  const addLink = (parent: HTMLElement, leaf: TocLeaf, text: string) => {
     const li = el("li")
-    const link = el("a", "ar-toc-link", leafLabel(a) || a.id)
-    link.href = `#${a.id}`
-    link.dataset.id = a.id
+    const link = el("a", "ar-toc-link", text)
+    link.href = "#" + leaf.id
+    link.dataset.id = leaf.id
     li.append(link)
-    curUl?.append(li)
+    parent.append(li)
+  }
+  for (const g of groups) {
+    if (g.heading === null) {
+      const leaf = g.leaves[0]
+      const li = el("li", "ar-toc-top")
+      const link = el("a", "ar-toc-link", leaf.label)
+      link.href = "#" + leaf.id
+      link.dataset.id = leaf.id
+      li.append(link)
+      tocList.append(li)
+      continue
+    }
+    if (g.leaves.length === 1) {
+      // Merge heading + its only link into one entry.
+      const leaf = g.leaves[0]
+      const norm = (x: string) => x.trim().toLowerCase().replace(/[\s.]+$/, "")
+      const same = norm(leaf.label) === norm(g.heading)
+      // A lone "Part N" leaf under a named heading keeps the heading's name.
+      const genericLeaf = /^(?:part|parte)\s+\d+$/i.test(leaf.label.trim())
+      const li = el("li", "ar-toc-single")
+      const link = el("a", "ar-toc-link", same || genericLeaf ? g.heading : leaf.label)
+      link.href = "#" + leaf.id
+      link.dataset.id = leaf.id
+      if (!same) link.title = g.heading
+      li.append(link)
+      tocList.append(li)
+      continue
+    }
+    const li = el("li", "ar-toc-chap")
+    li.append(el("span", "ar-toc-chaplabel", g.heading))
+    const ul = el("ul")
+    li.append(ul)
+    // A child that merely repeats its heading (e.g. "Part 1" under "Part 1")
+    // is relabelled by its position in the group so the name appears once.
+    const norm = (x: string) => x.trim().toLowerCase().replace(/[\s.]+$/, "")
+    g.leaves.forEach((leaf, i) => {
+      const dup = norm(leaf.label) === norm(g.heading!)
+      addLink(ul, leaf, dup ? 'part ' + (i + 1) : leaf.label)
+    })
+    tocList.append(li)
   }
   toc.append(tocList)
 

@@ -27,41 +27,42 @@ configuration:
     # Renaming these slots to match intuition would drop a family from the Google Fonts fetch.
     typography:
       title:
-        name: Libre Caslon Display
-        weights: [400]
-      header:
-        name: Cabin
-        weights: [500, 600, 700]
-      body:
-        name: Libre Caslon Text
+        name: Libre Baskerville
         weights: [400, 700]
+        includeItalic: true
+      header:
+        name: Nunito Sans
+        weights: [400, 500, 600, 700]
+      body:
+        name: Lora
+        weights: [400, 500, 600, 700]
         includeItalic: true
       code:
         name: IBM Plex Mono
         weights: [400, 500, 600]
     colors:
       lightMode:
-        light: "#faf5ec"
-        lightgray: "#dcd0bc"
-        gray: "#8a8070"
-        darkgray: "#4b4339"
-        dark: "#241f1a"
+        light: "#efe4cc"
+        lightgray: "#d4c29f"
+        gray: "#69563f"
+        darkgray: "#403324"
+        dark: "#302619"
         # was #c9785b: 2.9:1 on cream, below the 4.5:1 minimum for body text. This reads as
         # the same terracotta and measures 5.4:1.
-        secondary: "#a4482f"
-        tertiary: "#4c6150"
-        highlight: rgba(164, 72, 47, 0.1)
-        textHighlight: "#e8b88c88"
+        secondary: "#2d5b42"
+        tertiary: "#8a4d28"
+        highlight: rgba(45, 91, 66, 0.12)
+        textHighlight: "#c58b3888"
       darkMode:
-        light: "#1b1815"
-        lightgray: "#3a352d"
-        gray: "#8f8474"
-        darkgray: "#ded4c4"
-        dark: "#f4ece0"
-        secondary: "#dc8f70"
-        tertiary: "#8fa88d"
-        highlight: rgba(220, 143, 112, 0.12)
-        textHighlight: "#c9785b88"
+        light: "#1f1a14"
+        lightgray: "#4d4030"
+        gray: "#bda98a"
+        darkgray: "#e8dcc6"
+        dark: "#f6ecd9"
+        secondary: "#8fc4a3"
+        tertiary: "#e0a070"
+        highlight: rgba(143, 196, 163, 0.14)
+        textHighlight: "#d9a24f88"
 plugins:
   # ---- transformers ----
   - source: github:quartz-community/created-modified-date
