@@ -142,6 +142,20 @@ function main() {
   for (const [k, set] of workWords) words[k] = [...set].sort().join(" ")
   const nb = writeBuckets("search-full", full)
   const nw = writeBuckets("search-words", words)
+  // Concept, character and similar pages have no author of their own.
+  // Attach the authors of the works listed on that page, so every result can show an author.
+  const conceptsPath = fs.existsSync(path.join(OUT, "concepts.json")) ? path.join(OUT, "concepts.json") : path.join("quartz", "static", "concepts.json")
+  if (fs.existsSync(conceptsPath)) {
+    const concepts = JSON.parse(fs.readFileSync(conceptsPath, "utf8"))
+    for (const [slug, rec] of Object.entries(concepts)) {
+      const names = []
+      for (const href of rec.works || []) {
+        const a = authors[href]
+        if (a && !names.includes(a)) names.push(a)
+      }
+      if (names.length) authors[slug] = names.join(", ")
+    }
+  }
   fs.writeFileSync(path.join(OUT, "search-authors.json"), JSON.stringify(authors))
 
   // Per-work ordered text, fetched on demand by Fast/Standard and by phones.
