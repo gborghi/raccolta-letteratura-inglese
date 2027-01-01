@@ -21,13 +21,16 @@ import {
   stopHint,
   authorForDoc,
   parseBooleanQuery,
-  queryTerms,
   docMatchesBool,
   intersectIds,
   unionIds,
+  splitFieldFilters,
+  matchesFieldFilters,
+  rankSearchHits,
+  searchContentWords,
   type BoolOp,
 } from "./searchDepth"
-import { semanticSupported, ensureSemantic, semanticSearch, semanticDevice, type SemHit } from "./semantic"
+import { semanticSupported, ensureSemantic, semanticSearch, semanticNeighbors, semanticDevice, type SemHit } from "./semantic"
 
 // Paginated results: show up to RESULTS_PER_PAGE on screen, with prev/next controls.
 // FlexSearch's built-in order for a common term returns whatever it resolves first — with
@@ -39,6 +42,29 @@ const CANDIDATE_LIMIT = 250
 // setDepth). Do it in batches with a yield between them so the build never blocks the tab.
 const BUILD_CHUNK = 400
 const RESULTS_PER_PAGE = 20
+type RankView = { rank: number; label: string }
+const rankView = new Map<string, RankView>()
+
+function collapseRanked(ranked: { item: Doc; label: string }[], filterField = ""): Doc[] {
+  const out: Doc[] = []
+  const usedSection = new Set<string>()
+  const labels = new Map<string, string>()
+  for (const r of ranked) {
+    const k = sectionKey(r.item.slug)
+    if (usedSection.has(k)) continue
+    usedSection.add(k)
+    out.push(r.item)
+    labels.set(r.item.id, r.label === "filter" && filterField ? filterField : r.label)
+  }
+  rankView.clear()
+  out.forEach((d, i) => rankView.set(d.id, { rank: i + 1, label: labels.get(d.id) || "words" }))
+  return out
+}
+
+function requireAllWords(parsed: ReturnType<typeof parseBooleanQuery>, text: string): boolean {
+  if (!text.trim()) return false
+  return parsed.explicit ? parsed.clauses.length <= 1 : searchContentWords(text).length >= 2
+}
 
 const store = new Map<string, Doc>() // every doc ever fetched, accumulated across tiers
 let index: any = null // the ACTIVE FlexSearch index that search() queries
@@ -173,44 +199,6 @@ async function setDepth(target: number, onSwap?: () => void): Promise<void> {
   }
 }
 
-// Count non-overlapping occurrences of `needle` in `hay` (both already lower-cased).
-function countOcc(hay: string, needle: string): number {
-  if (!needle) return 0
-  let n = 0
-  let i = hay.indexOf(needle)
-  while (i !== -1) {
-    n++
-    i = hay.indexOf(needle, i + needle.length)
-  }
-  return n
-}
-
-// Relevance score for a candidate against the query tokens. A title hit dominates; in the
-// body, a term that RECURS scores higher — the stored content is a prose snippet PLUS the
-// doc's top tf-idf terms, so a word central to a short entry (a sonnet whose theme *is*
-// "disgrace") appears in both halves and outscores an incidental mention in a long chapter.
-// Returns -1 for a doc that matches no token so it can be dropped (keeps OR-recall, but
-// only over things that actually matched).
-function scoreDoc(d: Doc, tokens: string[]): number {
-  const title = (d.title || "").toLowerCase()
-  const content = (d.content || "").toLowerCase()
-  let score = 0
-  let matched = false
-  for (const tk of tokens) {
-    const tHits = countOcc(title, tk)
-    const cHits = countOcc(content, tk)
-    if (tHits) {
-      score += 100 + tHits * 10 // title match dominates
-      matched = true
-    }
-    if (cHits) {
-      score += cHits * 10 // body prominence (snippet + tf-idf terms => recurrence)
-      matched = true
-    }
-  }
-  return matched ? score : -1
-}
-
 // Collapse the multi-part splits of ONE section ("chapter_04…--part_01..07") to a single
 // result, so a query doesn't waste the whole page on near-identical fragments of the same
 // chapter. Distinct chapters and distinct sonnets (no "--part" suffix) stay separate.
@@ -339,40 +327,43 @@ function extraOf(d: Doc): { text: string; ordered: boolean } {
 }
 
 function searchLegacy(q: string, defaultOp: BoolOp = "or"): Doc[] {
-  const parsed = parseBooleanQuery(q, defaultOp)
-  if (!index || !parsed.clauses.length) return []
-  const tokens = queryTerms(parsed)
-  const clausePools = parsed.clauses.map((cl) => intersectIds(cl.terms.map((t) => idsForTerm(t.v))))
-  const pool = unionIds(clausePools)
-  const ranked = pool
+  const split = splitFieldFilters(q)
+  const parsed = parseBooleanQuery(split.text, defaultOp)
+  if (!index || (!parsed.clauses.length && !split.filters.length)) return []
+  const pool = parsed.clauses.length
+    ? unionIds(parsed.clauses.map((cl) => intersectIds(cl.terms.map((t) => idsForTerm(t.v)))))
+    : [...store.keys()]
+  const cands = pool
     .map((id) => store.get(id))
-    .filter(Boolean)
-    .map((d) => ({ d: d as Doc, s: scoreDoc(d as Doc, tokens) }))
-    .filter((x) => x.s >= 0 && docMatchesBool(x.d, parsed))
-    .sort((a, b) => b.s - a.s)
-  const out: Doc[] = []
-  const usedSection = new Set<string>()
-  for (const { d } of ranked) {
-    const k = sectionKey(d.slug)
-    if (usedSection.has(k)) continue
-    usedSection.add(k)
-    out.push(d)
-  }
-  return out
+    .filter((d): d is Doc => !!d)
+    .filter((d) => !split.filters.length || matchesFieldFilters(d, split.filters, authorOf(d)))
+    .filter((d) => !parsed.clauses.length || docMatchesBool(d, parsed))
+    .map((d) => ({ ...d, body: d.content, ordered: false }))
+  return collapseRanked(
+    rankSearchHits(cands, split.text, { requireAll: requireAllWords(parsed, split.text) }),
+    split.filters[0]?.field || "",
+  )
 }
 
 
 function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
   if (!workWords.size && !fullText.size) return searchLegacy(q, defaultOp)
-  const parsed = parseBooleanQuery(q, defaultOp)
-  if (!parsed.clauses.length) return []
+  const split = splitFieldFilters(q)
+  const parsed = parseBooleanQuery(split.text, defaultOp)
+  if (!parsed.clauses.length && !split.filters.length) return []
   const docs = docsForStop(Math.max(activeStop, 0))
-  const ranked: { d: Doc; s: number }[] = []
+  const cands: Array<Doc & { body: string; ordered: boolean }> = []
   const rawTerms = parsed.clauses.flatMap((c) => c.terms)
   const quoted = rawTerms.filter((t) => t.exact)
+  const filterOnly = !split.text.trim()
 
   for (const d of docs) {
+    if (split.filters.length && !matchesFieldFilters(d, split.filters, authorOf(d))) continue
     const extra = extraOf(d)
+    if (filterOnly) {
+      cands.push({ ...d, body: extra.text, ordered: extra.ordered })
+      continue
+    }
     const hay = normText(`${d.title || ""} ${d.content || ""} ${(d.tags || []).join(" ")}`) + " " + extra.text
     const padded = " " + hay + " "
 
@@ -390,11 +381,7 @@ function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
     let ok = false
     if (parsed.explicit || quoted.length) {
       ok = parsed.clauses.some((cl) => cl.terms.every((term) => termOk(term)))
-      // quoted phrase on a vocabulary-only tier: all content words must be present
       if (quoted.length && !extra.ordered) {
-        // Deep/Max have the full text of atoms: a work-level doc without its own
-        // full text must not pass a quoted phrase just because the words occur
-        // somewhere in the work vocabulary.
         if (activeStop >= 2 && fullText.size) ok = quoted.every((term) => padded.includes(" " + normText(term.v) + " "))
         else ok = quoted.every((term) => contentWords(term.v).every((w) => hasWord(hay, w)))
       } else if (quoted.length && extra.ordered) {
@@ -404,37 +391,15 @@ function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
       const words = contentWords(rawTerms.map((t) => t.v).join(" "))
       if (!words.length) continue
       const hits = words.filter((w) => hasWord(hay, w)).length
-      // Two or more content words are treated as a phrase-like AND, even when the
-      // OR button is the default, so "Democracy of the Dead" is not buried under
-      // thousands of hits for "the". Explicit OR (|) still matches any term.
       ok = words.length >= 2 || defaultOp === "and" ? hits === words.length : hits > 0
     }
     if (!ok) continue
-
-    let score = 0
-    const phrase = normText(quoted.length ? quoted.map((t) => t.v).join(" ") : q.replace(/[«»"“”]/g, " "))
-    if (phrase && extra.ordered && padded.includes(" " + phrase + " ")) score += 100000
-    else if (phrase && padded.includes(" " + phrase + " ")) score += 50000
-    const words = contentWords(rawTerms.map((t) => t.v).join(" "))
-    const hits = words.filter((w) => hasWord(hay, w)).length
-    if (words.length && hits === words.length) score += 10000
-    score += hits * 100
-    const title = normText(d.title || "")
-    for (const w of words) if (hasWord(title, w)) score += 40
-    // prefer the chapter that actually contains the phrase over the work shell
-    if (d.slug.includes("#")) score += 5
-    ranked.push({ d, s: score })
+    cands.push({ ...d, body: extra.text, ordered: extra.ordered })
   }
-  ranked.sort((a, b) => b.s - a.s)
-  const out: Doc[] = []
-  const usedSection = new Set<string>()
-  for (const { d } of ranked) {
-    const k = sectionKey(d.slug)
-    if (usedSection.has(k)) continue
-    usedSection.add(k)
-    out.push(d)
-  }
-  return out
+  return collapseRanked(
+    rankSearchHits(cands, split.text, { requireAll: requireAllWords(parsed, split.text) }),
+    split.filters[0]?.field || "",
+  )
 }
 
 
@@ -489,10 +454,13 @@ function orderedTextOf(d: Doc): string {
   return pageTexts[d.slug] || pageTexts[d.slug.split("#")[0]] || ""
 }
 
-async function refinePhrase(q: string, hits: Doc[]): Promise<Doc[]> {
-  const phrase = phraseOf(q)
-  if (!phrase || phrase.split(" ").length < 2 || !hits.length) return hits
-  const quoted = /["“”«»]/.test(q)
+async function refinePhrase(q: string, hits: Doc[]): Promise<{ item: Doc; label: string }[]> {
+  const split = splitFieldFilters(q)
+  const phrase = phraseOf(split.text)
+  if (!phrase || phrase.split(" ").length < 2 || !hits.length) {
+    return hits.map((d) => ({ item: d, label: rankView.get(d.id)?.label || "words" }))
+  }
+  const quoted = /["“”«»]/.test(split.text)
   const needFetch = !(activeStop >= 2 && fullText.size)
   if (needFetch) {
     await loadPageTexts()
@@ -506,17 +474,11 @@ async function refinePhrase(q: string, hits: Doc[]): Promise<Doc[]> {
     })
     await Promise.all(workers)
   }
-  const scored = hits.map((d, i) => {
+  const cands = hits.map((d) => {
     const text = orderedTextOf(d)
-    const hay = " " + normText(`${d.title || ""} ${d.content || ""}`) + " " + text + " "
-    const hit = text ? hay.includes(" " + phrase + " ") : false
-    return { d, i, hit, known: !!text }
+    return { ...d, body: text, ordered: !!text }
   })
-  const anyPhrase = scored.some((x) => x.hit)
-  let kept = scored
-  if (quoted && anyPhrase) kept = scored.filter((x) => x.hit || !x.known)
-  kept.sort((a, b) => Number(b.hit) - Number(a.hit) || a.i - b.i)
-  return kept.map((x) => x.d)
+  return rankSearchHits(cands, split.text, { requireAll: true, dropBelowPhrase: quoted })
 }
 
 function hitHref(d: Doc): string {
@@ -546,7 +508,7 @@ function ensureUI(): void {
   modal.dataset.persist = ""
   modal.innerHTML = `
     <div class="sd-inner" role="dialog" aria-modal="true" aria-label="Search">
-      <input class="sd-input" type="text" placeholder="Search…  &quot;phrase&quot;  &amp;  |  ( )" aria-label="Search" autocomplete="off" />
+      <input class="sd-input" type="text" placeholder="Search…  &quot;phrase&quot;  author=belloc  &amp;  |" aria-label="Search" autocomplete="off" />
       <div class="sd-slider-wrap"></div>
       <div class="sd-bool" role="group" aria-label="Match all or any words">
         <button type="button" class="sd-bool-btn active" data-op="or">OR</button>
@@ -556,6 +518,49 @@ function ensureUI(): void {
       <div class="sd-pagination"></div>
     </div>`
   document.body.appendChild(modal)
+
+  const nearModal = document.createElement("div")
+  nearModal.className = "sd-near-modal"
+  nearModal.dataset.persist = ""
+  nearModal.innerHTML = `
+    <div class="sd-near-panel" role="dialog" aria-modal="true" aria-label="Semantic neighbours">
+      <div class="sd-near-head">
+        <strong class="sd-near-title"></strong>
+        <button type="button" class="sd-near-close">Close</button>
+      </div>
+      <div class="sd-near-body"></div>
+    </div>`
+  document.body.appendChild(nearModal)
+  const nearTitle = nearModal.querySelector(".sd-near-title") as HTMLElement
+  const nearBody = nearModal.querySelector(".sd-near-body") as HTMLElement
+  const closeNear = () => nearModal.classList.remove("active")
+  nearModal.querySelector(".sd-near-close")?.addEventListener("click", closeNear)
+  nearModal.addEventListener("click", (e) => {
+    if (e.target === nearModal) closeNear()
+  })
+  const openNear = async (id: string, title: string) => {
+    nearModal.classList.add("active")
+    nearTitle.textContent = title ? `Near ${title}` : "Near this result"
+    nearBody.innerHTML = `<p class="sd-sem-err">Loading neighbours…</p>`
+    try {
+      const hits = await semanticNeighbors(id, 12)
+      if (!nearModal.classList.contains("active")) return
+      if (!hits.length) {
+        nearBody.innerHTML = `<p class="sd-sem-err">No semantic neighbours for this page.</p>`
+        return
+      }
+      nearBody.innerHTML = `<ul class="sd-results">${hits
+        .map((h, i) => {
+          const author = authorOf({ id: h.id, slug: h.id, title: h.title, content: "", tags: [], links: [] })
+          const line = h.kind === 2 ? `<span class="sd-hit-line">${esc(h.speaker)}: “${esc(h.snippet)}${h.snippet.length >= 140 ? "…" : ""}”</span>` : ""
+          return `<li class="sd-row"><span class="sd-rank">${i + 1} · ${h.score.toFixed(2)}</span><a class="sd-hit" href="${esc(semHref(h.id))}"><span class="sd-hit-title">${esc(h.title || h.id)}</span>${author ? `<span class="sd-hit-author">by ${esc(author)}</span>` : ""}${line}</a></li>`
+        })
+        .join("")}</ul>`
+    } catch (e) {
+      console.error("semantic neighbours", e)
+      nearBody.innerHTML = `<p class="sd-sem-err">Semantic index unavailable.</p>`
+    }
+  }
 
   const input = modal.querySelector(".sd-input") as HTMLInputElement
   const resultsContainer = modal.querySelector(".sd-results-container") as HTMLElement
@@ -641,12 +646,13 @@ function ensureUI(): void {
     const pageHits = uniq.slice(start, start + RESULTS_PER_PAGE)
     currentHits = uniq as any
     resultsContainer.innerHTML = `<ul class="sd-results" role="listbox">${pageHits
-      .map((h) => {
+      .map((h, i) => {
         const author = authorOf({ id: h.id, slug: h.id, title: h.title, content: "", tags: [], links: [] })
         const line = h.kind === 2 ? `<span class="sd-hit-line">${esc(h.speaker)}: “${esc(h.snippet)}${h.snippet.length >= 140 ? "…" : ""}”</span>` : ""
-        return `<li role="option"><a class="sd-hit" href="${esc(semHref(h.id))}"><span class="sd-hit-title">${esc(
+        const rank = `${start + i + 1} · ${h.score.toFixed(2)}`
+        return `<li class="sd-row" role="option"><span class="sd-rank">${esc(rank)}</span><a class="sd-hit" href="${esc(semHref(h.id))}"><span class="sd-hit-title">${esc(
           h.title || h.id,
-        )}</span>${author ? `<span class="sd-hit-author">by ${esc(author)}</span>` : ""}${line}</a></li>`
+        )}</span>${author ? `<span class="sd-hit-author">by ${esc(author)}</span>` : ""}${line}</a><button type="button" class="sd-near" data-id="${esc(h.id)}" data-title="${esc(h.title || h.id)}">near</button></li>`
       })
       .join("")}</ul>`
     paginationContainer.innerHTML = `
@@ -668,10 +674,11 @@ function ensureUI(): void {
     const phraseQ = input.value
     const phraseOp = defaultOp
     const seq = ++phraseSeq
-    if (phraseOf(phraseQ).split(" ").length >= 2) {
-      void refinePhrase(phraseQ, currentHits).then((refined) => {
+    if (phraseOf(splitFieldFilters(phraseQ).text).split(" ").length >= 2) {
+      void refinePhrase(phraseQ, currentHits).then((ranked) => {
         if (seq !== phraseSeq || input.value !== phraseQ || defaultOp !== phraseOp) return
-        currentHits = refined
+        const field = splitFieldFilters(phraseQ).filters[0]?.field || ""
+        currentHits = collapseRanked(ranked, field)
         paintHits()
       })
     }
@@ -685,11 +692,13 @@ function ensureUI(): void {
 
     // Render the current page as a standard results list, each hit with its author.
     resultsContainer.innerHTML = `<ul class="sd-results" role="listbox">${pageHits
-      .map((d) => {
+      .map((d, i) => {
         const author = authorOf(d)
-        return `<li role="option"><a class="sd-hit" href="${esc(hitHref(d))}"><span class="sd-hit-title">${esc(
+        const view = rankView.get(d.id)
+        const rank = view ? `${view.rank} · ${view.label}` : `${start + i + 1}`
+        return `<li class="sd-row" role="option"><span class="sd-rank">${esc(rank)}</span><a class="sd-hit" href="${esc(hitHref(d))}"><span class="sd-hit-title">${esc(
           d.title || d.slug,
-        )}</span>${author ? `<span class="sd-hit-author">by ${esc(author)}</span>` : ""}</a></li>`
+        )}</span>${author ? `<span class="sd-hit-author">by ${esc(author)}</span>` : ""}</a><button type="button" class="sd-near" data-id="${esc(d.slug)}" data-title="${esc(d.title || d.slug)}">near</button></li>`
       })
       .join("")}</ul>`
 
@@ -764,15 +773,34 @@ function ensureUI(): void {
   const close = () => {
     modal.classList.remove("active")
     document.documentElement.style.overflow = ""
+    closeNear()
   }
+  nearBody.addEventListener("click", (e) => {
+    if ((e.target as HTMLElement).closest("a")) close()
+  })
 
   btn.addEventListener("click", open)
   modal.addEventListener("click", (e) => {
     if (e.target === modal) close()
   })
-  resultsContainer.addEventListener("click", close) // navigate then dismiss
+  resultsContainer.addEventListener("click", (e) => {
+    const btn = (e.target as HTMLElement).closest(".sd-near") as HTMLElement | null
+    if (btn) {
+      e.preventDefault()
+      e.stopPropagation()
+      void openNear(btn.dataset.id || "", btn.dataset.title || "")
+      return
+    }
+    close()
+  })
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") close()
+    if (e.key === "Escape") {
+      if (nearModal.classList.contains("active")) {
+        closeNear()
+        return
+      }
+      close()
+    }
     if (
       e.key === "/" &&
       !modal.classList.contains("active") &&

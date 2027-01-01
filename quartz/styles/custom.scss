@@ -1271,6 +1271,77 @@ ul.tags {
   font-size: 0.85em;
   margin-left: 0.4em;
 }
+.sd-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+.sd-rank {
+  flex: 0 0 5.4rem;
+  padding-top: 0.62rem;
+  font-size: 0.72rem;
+  line-height: 1.2;
+  color: var(--darkgray);
+  font-variant-numeric: tabular-nums;
+}
+.sd-row .sd-hit {
+  flex: 1;
+  min-width: 0;
+}
+.sd-near {
+  flex: 0 0 auto;
+  margin-top: 0.42rem;
+  padding: 0.12rem 0.4rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--darkgray);
+  font: inherit;
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+.sd-near:hover {
+  border-color: var(--darkgray);
+  color: var(--dark);
+}
+.sd-near-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  padding: 12vh 1rem 1rem;
+  background: color-mix(in srgb, var(--dark) 32%, transparent);
+}
+.sd-near-modal.active {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.sd-near-panel {
+  box-sizing: border-box;
+  width: min(640px, 100%);
+  max-height: 70vh;
+  overflow: auto;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.28);
+  padding: 1rem;
+}
+.sd-near-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+}
+.sd-near-close {
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--dark);
+  font: inherit;
+  cursor: pointer;
+}
 .sd-pagination {
   display: flex;
   justify-content: space-between;

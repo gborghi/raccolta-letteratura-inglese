@@ -13,6 +13,9 @@ import {
   queryTerms,
   intersectIds,
   unionIds,
+  splitFieldFilters,
+  matchesFieldFilters,
+  rankSearchHits,
 } from "./searchDepth"
 
 test("entryToDoc maps compact keys", () => {
@@ -144,4 +147,80 @@ test("quoted phrases are exact; quoted word is not a substring", () => {
 test("intersectIds / unionIds", () => {
   assert.deepEqual(intersectIds([["a", "b", "c"], ["b", "c", "d"]]), ["b", "c"])
   assert.deepEqual(unionIds([["a", "b"], ["b", "c"]]), ["a", "b", "c"])
+})
+
+const hit = (
+  slug: string,
+  title: string,
+  content: string,
+  body = "",
+  ordered = false,
+  tags: string[] = [],
+) => ({ id: slug, slug, title, content, tags, body, ordered })
+
+test("splitFieldFilters pulls author= out of the boolean query", () => {
+  const s = splitFieldFilters("democracy of the dead AND author=belloc")
+  assert.deepEqual(s.filters, [{ field: "author", value: "belloc" }])
+  assert.equal(s.text, "democracy of the dead")
+  const leading = splitFieldFilters('author="Conan Doyle" AND sea')
+  assert.equal(leading.text, "sea")
+  assert.equal(leading.filters[0].value, "Conan Doyle")
+  const kept = splitFieldFilters("sea AND author=belloc OR shore")
+  assert.equal(kept.text, "sea OR shore")
+  assert.equal(kept.filters[0].field, "author")
+})
+
+test("matchesFieldFilters: author= uses the tag, the slug, or the display name", () => {
+  const atom = { slug: "testi/belloc/atomized/orthodoxy#chapter_04", tags: [] as string[] }
+  assert.equal(matchesFieldFilters(atom, [{ field: "author", value: "belloc" }]), true)
+  assert.equal(matchesFieldFilters(atom, [{ field: "author", value: "chesterton" }]), false)
+  const tagged = { slug: "concepts/democracy", tags: ["author/belloc"] }
+  assert.equal(matchesFieldFilters(tagged, [{ field: "author", value: "Belloc" }], "Hilaire Belloc"), true)
+  assert.equal(
+    matchesFieldFilters(
+      { slug: "testi/conan_doyle/atomized/x", tags: [] },
+      [{ field: "author", value: "conan doyle" }],
+    ),
+    true,
+  )
+  assert.equal(
+    matchesFieldFilters({ slug: "x", tags: ["cluster/court"] }, [{ field: "tag", value: "court" }]),
+    true,
+  )
+  assert.equal(
+    matchesFieldFilters({ slug: "x", tags: ["cluster/court"] }, [{ field: "cluster", value: "court" }]),
+    true,
+  )
+})
+
+test("rankSearchHits: exact phrase before separated words, whole word only", () => {
+  const ranked = rankSearchHits(
+    [
+      hit("separate", "A novel", "democracy and the dead", "democracy and the dead", true),
+      hit("phrase", "A novel", "democracy of the dead", "democracy of the dead", true),
+      hit("substring", "Season", "season", "season", true),
+    ],
+    "democracy of the dead",
+  )
+  assert.equal(ranked[0].item.slug, "phrase")
+  assert.equal(ranked[0].label, "phrase")
+  assert.equal(ranked.some((r) => r.item.slug === "substring"), false)
+})
+
+test("rankSearchHits: a short atom outranks and hides its parent work", () => {
+  const work = "testi/belloc/atomized/orthodoxy"
+  const ranked = rankSearchHits(
+    [
+      hit(work, "Orthodoxy", "democracy of the dead", "democracy of the dead ".repeat(40), true),
+      hit(work + "#chapter_04", "Chapter 4", "democracy of the dead", "democracy of the dead", true),
+      hit(work + "#chapter_08", "Chapter 8", "democracy of the dead " + "filler ".repeat(30), "democracy of the dead " + "filler ".repeat(30), true),
+    ],
+    "democracy of the dead",
+  )
+  assert.deepEqual(
+    ranked.map((r) => r.item.slug),
+    [work + "#chapter_04", work + "#chapter_08"],
+  )
+  assert.equal(ranked[0].rank, 1)
+  assert.equal(ranked[1].rank, 2)
 })

@@ -14,6 +14,8 @@
 // Each inline script is bundled separately, so the loaded model + index live on `window`
 // and are shared by every caller on the page.
 
+import { topNeighborRows } from "./neighbors"
+
 export const TJS_URL = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.1"
 export const MODEL_ID = "onnx-community/embeddinggemma-2-ONNX"
 
@@ -26,6 +28,7 @@ type SemState = {
   embed?: (q: string) => Promise<Float32Array>
   device?: string
   loading?: Promise<void>
+  indexLoading?: Promise<void>
   qcache: Map<string, Float32Array>
 }
 
@@ -111,6 +114,18 @@ async function loadModel(st: SemState, onStatus?: (s: string) => void) {
   }
 }
 
+export function ensureSemanticIndex(): Promise<void> {
+  const st = S()
+  if (st.meta && st.vec) return Promise.resolve()
+  if (!st.indexLoading) {
+    st.indexLoading = loadIndex(st).catch((e) => {
+      st.indexLoading = undefined
+      throw e
+    })
+  }
+  return st.indexLoading
+}
+
 // Load index + model once per page (shared across bundles). onStatus gets progress text.
 export function ensureSemantic(onStatus?: (s: string) => void): Promise<void> {
   const st = S()
@@ -118,7 +133,7 @@ export function ensureSemantic(onStatus?: (s: string) => void): Promise<void> {
   if (!st.loading) {
     st.loading = (async () => {
       onStatus?.("Loading semantic index…")
-      await loadIndex(st)
+      await ensureSemanticIndex()
       onStatus?.("Loading EmbeddingGemma 2…")
       await loadModel(st, onStatus)
       onStatus?.("")
@@ -167,6 +182,54 @@ export async function semanticSearch(q: string, k = 200, accept?: (id: string) =
   })
 }
 
+function sourceRow(ids: string[], rows: SemRow[], id: string): number {
+  let best = -1
+  let bestKind = 99
+  const prefer = (kind: number) => (kind === 0 ? 0 : kind === 1 ? 1 : 2)
+  for (let r = 0; r < rows.length; r++) {
+    if (ids[rows[r][0]] !== id) continue
+    const pref = prefer(rows[r][1])
+    if (best < 0 || pref < bestKind) {
+      best = r
+      bestKind = pref
+    }
+  }
+  if (best >= 0) return best
+  const base = id.split("#")[0]
+  for (let r = 0; r < rows.length; r++) if (ids[rows[r][0]] === base && rows[r][1] === 1) return r
+  for (let r = 0; r < rows.length; r++) if (ids[rows[r][0]] === base) return r
+  return -1
+}
+
+// Neighbours of one result, from the precomputed vectors. Does not load the model.
+export async function semanticNeighbors(id: string, k = 12): Promise<SemHit[]> {
+  await ensureSemanticIndex()
+  const st = S()
+  const { rows, ids, dim } = st.meta!
+  const source = sourceRow(ids, rows, id)
+  if (source < 0 || !st.vec) return []
+  const sourceId = ids[rows[source][0]]
+  const sourceFrag = (sourceId.split("#")[1] || "").replace(/--part_\d+$/, "")
+  const nearest = topNeighborRows(st.vec, dim, source, Math.max(k * 4, k), (row) => {
+    const rid = ids[rows[row][0]]
+    if (rid === sourceId) return true
+    if (!sourceFrag) return false
+    const frag = (rid.split("#")[1] || "").replace(/--part_\d+$/, "")
+    return rid.split("#")[0] === sourceId.split("#")[0] && frag === sourceFrag
+  })
+  const seen = new Set<string>()
+  const out: SemHit[] = []
+  for (const n of nearest) {
+    const [ii, kind, title, speaker, snippet] = rows[n.row]
+    const hid = ids[ii]
+    if (seen.has(hid)) continue
+    seen.add(hid)
+    out.push({ id: hid, score: n.score, kind, title, speaker, snippet })
+    if (out.length >= k) break
+  }
+  return out
+}
+
 // Normalise an href/slug to the corpus id form ("a/b#c", no leading slash/./, no .html).
 export function normId(h: string | undefined): string {
   return String(h || "")
@@ -181,10 +244,7 @@ export async function semanticScoreMap(q: string, k = 3000): Promise<Map<string,
   const put = (key: string, s: number) => {
     if (!m.has(key) || m.get(key)! < s) m.set(key, s)
   }
-  for (const h of hits) {
-    put(h.id, h.score)
-    put(h.id.split("#")[0], h.score)
-  }
+  for (const h of hits) put(h.id, h.score)
   return m
 }
 

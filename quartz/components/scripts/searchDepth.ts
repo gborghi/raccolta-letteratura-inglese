@@ -342,3 +342,268 @@ export function unionIds(lists: string[][]): string[] {
   }
   return out
 }
+
+export type FieldFilter = { field: string; value: string }
+
+function isQuoteChar(c: string): boolean {
+  return c === '"' || c === "\u201c" || c === "\u201d" || c === "\u00ab" || c === "\u00bb"
+}
+
+function closingQuote(open: string): string {
+  if (open === "\u201c") return "\u201d"
+  if (open === "\u00ab" || open === "\u00bb") return "\u00bb"
+  return open
+}
+
+function readFieldFilter(s: string, i: number): { filter: FieldFilter; end: number } | null {
+  let j = i
+  if (!/[A-Za-z_]/.test(s[j] || "")) return null
+  while (j < s.length && /[A-Za-z0-9_]/.test(s[j])) j++
+  if (j === i || s[j] !== "=") return null
+  const field = s.slice(i, j).toLowerCase()
+  j++
+  if (j < s.length && isQuoteChar(s[j])) {
+    const close = closingQuote(s[j])
+    j++
+    let k = j
+    while (k < s.length && s[k] !== close && s[k] !== '"') k++
+    return { filter: { field, value: s.slice(j, k) }, end: k < s.length ? k + 1 : k }
+  }
+  let k = j
+  while (k < s.length && !/\s/.test(s[k]) && s[k] !== "(" && s[k] !== ")" && s[k] !== "&" && s[k] !== "|") k++
+  if (k === j) return null
+  return { filter: { field, value: s.slice(j, k) }, end: k }
+}
+
+function eatTrailingConnector(out: string): { text: string; ate: boolean } {
+  const m = out.match(/^(.*\S)?\s+(?:AND|OR|&&|\|\|)\s*$/)
+  if (m) return { text: m[1] ? m[1] + " " : "", ate: true }
+  const sym = out.match(/^(.*\S)?\s*[&|]+\s*$/)
+  if (sym && /[&|]/.test(out.slice((sym[1] || "").length))) return { text: sym[1] ? sym[1] + " " : "", ate: true }
+  return { text: out, ate: false }
+}
+
+function skipFollowingConnector(s: string, i: number): number {
+  const m = s.slice(i).match(/^\s+(?:AND|OR|&&|\|\|)\b\s*|^\s*[&|]+\s*/)
+  return m ? i + m[0].length : i
+}
+
+// Field filters are global constraints, not search words.
+// `democracy of the dead AND author=belloc` keeps the phrase and the author filter.
+export function splitFieldFilters(raw: string): { text: string; filters: FieldFilter[] } {
+  const s = String(raw || "")
+  const filters: FieldFilter[] = []
+  let out = ""
+  let i = 0
+  while (i < s.length) {
+    const c = s[i]
+    if (isQuoteChar(c)) {
+      const close = closingQuote(c)
+      let j = i + 1
+      while (j < s.length && s[j] !== close && s[j] !== '"') j++
+      out += s.slice(i, j < s.length ? j + 1 : j)
+      i = j < s.length ? j + 1 : j
+      continue
+    }
+    const atToken = i === 0 || /[\s()&|]/.test(s[i - 1])
+    if (atToken) {
+      const found = readFieldFilter(s, i)
+      if (found) {
+        filters.push(found.filter)
+        const eaten = eatTrailingConnector(out)
+        out = eaten.text
+        i = found.end
+        if (!eaten.ate) i = skipFollowingConnector(s, i)
+        continue
+      }
+    }
+    out += c
+    i++
+  }
+  return { text: out.replace(/\s+/g, " ").trim(), filters }
+}
+
+export function normKey(s: string): string {
+  return String(s || "")
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/\p{M}+/gu, "")
+    .replace(/[_-]+/g, " ")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+}
+
+function authorKeys(d: { slug: string; tags?: string[] }, authorName: string): string[] {
+  const keys: string[] = []
+  for (const t of d.tags || []) {
+    if (t.toLowerCase().startsWith("author/")) keys.push(normKey(t.slice("author/".length)))
+  }
+  const seg = String(d.slug || "").split("#")[0].split("/")
+  if (seg[0] === "testi" && seg[1]) keys.push(normKey(seg[1]))
+  if (authorName) keys.push(normKey(authorName))
+  return keys
+}
+
+function keyHas(keys: string[], value: string): boolean {
+  const v = normKey(value)
+  if (!v) return true
+  const need = v.split(" ")
+  return keys.some((k) => {
+    if (k === v) return true
+    const have = k.split(" ")
+    return need.every((t) => have.includes(t))
+  })
+}
+
+function tagMatches(tags: string[], value: string): boolean {
+  const v = value.toLowerCase().replace(/^#/, "")
+  const nv = normKey(v)
+  return tags.some((t) => {
+    const tl = t.toLowerCase()
+    if (tl === v || tl.endsWith("/" + v)) return true
+    const last = tl.split("/").pop() || ""
+    return normKey(last) === nv || normKey(tl) === nv
+  })
+}
+
+export function matchesFieldFilters(
+  d: { slug: string; tags?: string[] },
+  filters: FieldFilter[],
+  authorName = "",
+): boolean {
+  if (!filters.length) return true
+  const tags = d.tags || []
+  return filters.every((f) => {
+    if (f.field === "author") return keyHas(authorKeys(d, authorName), f.value)
+    if (f.field === "tag") return tagMatches(tags, f.value)
+    const want = normKey(`${f.field} ${f.value}`)
+    return tags.some((t) => normKey(t.replace(/\//g, " ")) === want || t.toLowerCase() === `${f.field}/${f.value}`.toLowerCase())
+  })
+}
+
+const RANK_STOP = new Set(
+  (
+    "the a an and or but if then of to in on at by for with from as is are was were be been being this that these those it its he she we they them his her their our your my me him us not no nor so too very can will would should could may might must do does did have has had " +
+    "il lo la i gli le un uno una di a da in con su per tra fra del dello della dei degli delle al allo alla ai agli alle dal dalla nel nella sul sulla e ed o che chi cui non si ci vi mi ti " +
+    "sono era essere stato come anche piu più ma se"
+  ).split(/\s+/),
+)
+
+export function normSearchText(s: string): string {
+  return String(s || "")
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/\p{M}+/gu, "")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim()
+}
+
+export function searchContentWords(phrase: string): string[] {
+  const toks = normSearchText(phrase).split(" ").filter(Boolean)
+  const kept = toks.filter((w) => w.length >= 3 && !RANK_STOP.has(w))
+  return kept.length ? kept : toks
+}
+
+function paddedText(s: string): string {
+  const n = normSearchText(s)
+  return n ? " " + n + " " : " "
+}
+
+export type RankItem = {
+  id: string
+  slug: string
+  title: string
+  content: string
+  tags?: string[]
+  body?: string
+  ordered?: boolean
+}
+
+export type RankLabel = "phrase" | "words" | "partial" | "filter"
+
+export type Ranked<T> = {
+  item: T
+  rank: number
+  label: RankLabel
+  tier: number
+  score: number
+}
+
+// Exact phrase, then every exact word, then a partial. A short atom comes before the
+// work it belongs to; if the atom already matched at least as well, the work shell drops.
+export function rankSearchHits<T extends RankItem>(
+  items: T[],
+  queryText: string,
+  opts?: { requireAll?: boolean; dropBelowPhrase?: boolean },
+): Ranked<T>[] {
+  const phrase = normSearchText(String(queryText || "").replace(/[«»"“”]/g, " "))
+  const phraseWords = phrase ? phrase.split(" ").filter(Boolean) : []
+  const words = searchContentWords(queryText)
+  const requireAll = opts?.requireAll ?? words.length >= 2
+  const hasPhrase = phraseWords.length >= 2
+  const phrasePad = hasPhrase ? " " + phrase + " " : ""
+
+  type Scored = { item: T; tier: number; titleHits: number; length: number; known: boolean }
+  const scored: Scored[] = []
+  for (const item of items) {
+    const title = paddedText(item.title)
+    const content = paddedText(item.content)
+    const tags = paddedText((item.tags || []).join(" "))
+    const bodyRaw = item.body || ""
+    const body = item.ordered && bodyRaw ? paddedText(bodyRaw) : ""
+    const all = title + content + tags + (bodyRaw ? paddedText(bodyRaw) : "")
+    const phraseHit =
+      !!phrasePad &&
+      (title.includes(phrasePad) || content.includes(phrasePad) || (!!body && body.includes(phrasePad)))
+    const hits = words.filter((w) => all.includes(" " + w + " ")).length
+    const allWords = words.length > 0 && hits === words.length
+    let tier = 0
+    if (!words.length && !hasPhrase) tier = 0
+    else if (phraseHit) tier = 3
+    else if (allWords) tier = 2
+    else if (hits > 0 && !requireAll) tier = 1
+    else continue
+    const titleHits = words.filter((w) => title.includes(" " + w + " ")).length
+    const length = Math.max(1, (item.ordered && bodyRaw ? bodyRaw.length : item.content.length) || 1)
+    scored.push({ item, tier, titleHits, length, known: !!(item.ordered && bodyRaw) })
+  }
+
+  let pool = scored
+  if (opts?.dropBelowPhrase && pool.some((x) => x.tier >= 3)) {
+    pool = pool.filter((x) => x.tier >= 3 || !x.known)
+  }
+
+  const bestAtom = new Map<string, number>()
+  for (const x of pool) {
+    if (!x.item.slug.includes("#")) continue
+    const base = x.item.slug.split("#")[0]
+    bestAtom.set(base, Math.max(bestAtom.get(base) ?? -1, x.tier))
+  }
+  const kept = pool.filter((x) => {
+    if (x.item.slug.includes("#")) return true
+    const atomTier = bestAtom.get(x.item.slug)
+    return atomTier === undefined || atomTier < x.tier
+  })
+
+  kept.sort(
+    (a, b) =>
+      b.tier - a.tier ||
+      Number(b.item.slug.includes("#")) - Number(a.item.slug.includes("#")) ||
+      (a.item.slug.includes("#") && b.item.slug.includes("#") ? a.length - b.length : 0) ||
+      b.titleHits - a.titleHits ||
+      a.item.slug.localeCompare(b.item.slug),
+  )
+
+  return kept.map((x, i) => ({
+    item: x.item,
+    rank: i + 1,
+    label: (x.tier >= 3 ? "phrase" : x.tier === 2 ? "words" : x.tier === 1 ? "partial" : "filter") as RankLabel,
+    tier: x.tier,
+    score:
+      x.tier * 1000 +
+      (x.item.slug.includes("#") ? 100 : 0) +
+      x.titleHits * 10 +
+      Math.max(0, 40 - Math.floor(x.length / 500)),
+  }))
+}
