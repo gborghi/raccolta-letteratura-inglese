@@ -16,7 +16,7 @@ I STOOD TIP-TOE UPON A LITTLE HILL · ON RECEIVING A CURIOUS SHELL, AND A COPY O
 
 
 
-<span class="atom-split" data-atom="000_i_stood_tip-toe_upon_a_little_hill" data-title="I STOOD TIP-TOE UPON A LITTLE HILL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="000_i_stood_tip-toe_upon_a_little_hill" data-title="I STOOD TIP-TOE UPON A LITTLE HILL" data-chapter="" data-kind="intro" data-tags="motif/hill,concept/pride,motif/leaves,motif/silence,motif/flowers,motif/bees,motif/wind,motif/summer,motif/spring,motif/bells,character/apollo,concept/nature"></span>
 
 
 I stood tip-toe upon a little [[motifs/hill|hill]],  
@@ -275,7 +275,7 @@ My wand’ring spirit must no further soar. —
 
 
 
-<span class="atom-split" data-atom="004_on_receiving_a_curious_shell_and_a_copy_of_verses_from_the_same_ladies" data-title="ON RECEIVING A CURIOUS SHELL, AND A COPY OF VERSES, FROM THE SAME LADIES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="004_on_receiving_a_curious_shell_and_a_copy_of_verses_from_the_same_ladies" data-title="ON RECEIVING A CURIOUS SHELL, AND A COPY OF VERSES, FROM THE SAME LADIES" data-chapter="" data-kind="intro" data-tags="motif/spring,motif/crown,motif/pain,archetype/king,character/oberon,character/titania,motif/tears,motif/rose"></span>
 
 
 Hast thou from the caves of Golconda, a gem  
@@ -338,7 +338,7 @@ I too have my blisses, which richly abound
 
 
 
-<span class="atom-split" data-atom="010_to_my_brother_george" data-title="TO MY BROTHER GEORGE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="010_to_my_brother_george" data-title="TO MY BROTHER GEORGE" data-chapter="" data-kind="intro" data-tags="motif/seasons,motif/lightning,motif/stars,character/apollo,concept/beauty,motif/love,motif/time,motif/water,motif/flowers,motif/well,motif/rose,motif/moon"></span>
 
 
 Full many a dreary hour have I past,  
@@ -492,7 +492,7 @@ August, 1816.
 
 
 
-<span class="atom-split" data-atom="025_addressed_to_the_same" data-title="ADDRESSED TO THE SAME" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="025_addressed_to_the_same" data-title="ADDRESSED TO THE SAME" data-chapter="" data-kind="intro" data-tags="motif/rose,motif/spring,concept/freedom"></span>
 
 
 Great spirits now on earth are sojourning;  
@@ -513,7 +513,7 @@ Of mighty workings? —  —  —  —  —  —
 
 
 
-<span class="atom-split" data-atom="029_sleep_and_poetry" data-title="SLEEP AND POETRY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="029_sleep_and_poetry" data-title="SLEEP AND POETRY" data-chapter="" data-kind="intro" data-tags="motif/sleep,motif/wind,motif/summer,motif/rose,character/cordelia,concept/beauty,motif/secrets,motif/crown,motif/prayer,motif/death,character/apollo,motif/leaves"></span>
 
 
 “As I lay in my bed slepe full unmete  
@@ -981,7 +981,7 @@ Were heard of none beside the mournful robins.
 
 
 
-<span class="atom-split" data-atom="068_the_poet_-_a_fragment" data-title="The Poet - A Fragment" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="068_the_poet_-_a_fragment" data-title="The Poet - A Fragment" data-chapter="" data-kind="intro" data-tags="archetype/king,motif/lion"></span>
 
 
 Where’s the Poet? show him! show him,  
@@ -1003,7 +1003,7 @@ On his ear like mother tongue.
 
 
 
-<span class="atom-split" data-atom="070_the_castle_builder_-_fragments_of_a_dialogue" data-title="The Castle Builder - Fragments of a Dialogue" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="070_the_castle_builder_-_fragments_of_a_dialogue" data-title="The Castle Builder - Fragments of a Dialogue" data-chapter="" data-kind="intro" data-tags="setting/castle,motif/garden,motif/clock,motif/noon,character/monks,setting/court,motif/frost,motif/moon,motif/night,motif/well,motif/love,character/venus"></span>
 
 
 [[settings/castle|CASTLE]] BUILDER In short, convince you that however wise  
@@ -1090,7 +1090,7 @@ And I must sit to supper with my friar.
 
 
 
-<span class="atom-split" data-atom="077_a_draught_of_sunshine" data-title="A Draught of Sunshine" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="077_a_draught_of_sunshine" data-title="A Draught of Sunshine" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/pain,motif/hill,character/apollo,motif/soul,concept/body,motif/leaves,concept/fear,archetype/child,concept/madness"></span>
 
 
 Hence Burgundy, Claret, and Port,  
@@ -1142,7 +1142,7 @@ More unalarm’d!
 
 
 
-<span class="atom-split" data-atom="078_sonnet_to_the_nile" data-title="Sonnet to the Nile" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="078_sonnet_to_the_nile" data-title="Sonnet to the Nile" data-chapter="" data-kind="intro" data-tags="motif/moon,setting/mountains,motif/desert,character/nurse,concept/honour"></span>
 
 
 Son of the old [[motifs/moon|moon]]-[[settings/mountains|mountains]] African!  
@@ -1164,7 +1164,7 @@ And to the sea as happily dost haste.
 
 
 
-<span class="atom-split" data-atom="094_epistle_to_john_hamilton_reynolds" data-title="Epistle to John Hamilton Reynolds" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="094_epistle_to_john_hamilton_reynolds" data-title="Epistle to John Hamilton Reynolds" data-chapter="" data-kind="intro" data-tags="motif/night,character/witch,character/brutus,motif/well,character/mermaid,motif/flowers,concept/pride,form/hymn,setting/castle,setting/mountains,motif/love,motif/summer"></span>
 
 
 Dear Reynolds! as last [[motifs/night|night]] I lay in bed,  
@@ -1314,7 +1314,7 @@ Rich in the simple worship of a day.
 
 
 
-<span class="atom-split" data-atom="125_la_belle_dame_sans_merci" data-title="La Belle Dame Sans Merci" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="125_la_belle_dame_sans_merci" data-title="La Belle Dame Sans Merci" data-chapter="" data-kind="intro" data-tags="motif/birds,motif/rose,archetype/child,motif/love,motif/hill,motif/death,motif/sleep,concept/mercy"></span>
 
 
 ORIGINAL VERSION  

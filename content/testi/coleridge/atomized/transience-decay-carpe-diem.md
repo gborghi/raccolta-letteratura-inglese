@@ -16,7 +16,7 @@ QUAE NOCENT DOCENT · ON BALA HILL · IMITATIONS: AD LYRAM · AD LYRAM. · TO LE
 
 
 
-<span class="atom-split" data-atom="006_quae_nocent_docent" data-title="QUAE NOCENT DOCENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="006_quae_nocent_docent" data-title="QUAE NOCENT DOCENT" data-chapter="" data-kind="intro" data-tags="character/christ,motif/soul,motif/time,motif/love,motif/tears"></span>
 
 
 IN [[characters/christ|CHRIST]]’S HOSPITAL BOOK  
@@ -68,7 +68,7 @@ ma la saggia Esperienza viene solo con gli anni.
 
 
 
-<span class="atom-split" data-atom="052_on_bala_hill" data-title="ON BALA HILL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="052_on_bala_hill" data-title="ON BALA HILL" data-chapter="" data-kind="intro" data-tags="motif/journey,motif/leaves,motif/home"></span>
 
 
 With many a weary step at length I gain  
@@ -108,7 +108,7 @@ e piacevole è la via che sta dinanzi.
 
 
 
-<span class="atom-split" data-atom="056_imitations_ad_lyram" data-title="IMITATIONS: AD LYRAM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="056_imitations_ad_lyram" data-title="IMITATIONS: AD LYRAM" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/wind"></span>
 
 
 (CASIMIR, BOOK II. ODE 3)  
@@ -194,7 +194,7 @@ Titolo] [[works/song-(poe)|Song]]. [Nota. Imitata da Casimiro.] MS. E.
 
 
 
-<span class="atom-split" data-atom="058_to_lesbia" data-title="TO LESBIA" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="058_to_lesbia" data-title="TO LESBIA" data-chapter="" data-kind="intro" data-tags="motif/love,concept/fear,motif/sleep,motif/night"></span>
 
 
 Vivamus, mea Lesbia, atque amemus.  
@@ -246,7 +246,7 @@ che non potranno mai più essere mie!
 
 
 
-<span class="atom-split" data-atom="071_the_faded_flower" data-title="THE FADED FLOWER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="071_the_faded_flower" data-title="THE FADED FLOWER" data-chapter="" data-kind="intro" data-tags="motif/decay,concept/melancholy,concept/pride,motif/love,concept/truth"></span>
 
 
 Ungrateful he, who pluck’d thee from thy stalk,  
@@ -286,7 +286,7 @@ gustò le sue dolcezze primaverili, ma gustò per distruggere!’
 
 
 
-<span class="atom-split" data-atom="113_ver_perpetuum" data-title="VER PERPETUUM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="113_ver_perpetuum" data-title="VER PERPETUUM" data-chapter="" data-kind="intro" data-tags="form/fragment,motif/insects,concept/hope,motif/spring,motif/flowers"></span>
 
 
 [[forms/fragment|FRAGMENT]] FROM AN UNPUBLISHED POEM.  
@@ -320,7 +320,7 @@ riparati da quelle nubi e nutriti da quegli acquazzoni!   10
 
 
 
-<span class="atom-split" data-atom="114_on_observing_a_blossom_on_the_first_of_february_1796" data-title="ON OBSERVING A BLOSSOM ON THE FIRST OF FEBRUARY 1796" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="114_on_observing_a_blossom_on_the_first_of_february_1796" data-title="ON OBSERVING A BLOSSOM ON THE FIRST OF FEBRUARY 1796" data-chapter="" data-kind="intro" data-tags="motif/cave,concept/hope,concept/self"></span>
 
 
 Sweet flower! that peeping from thy russet stem  
@@ -384,7 +384,7 @@ suonate con destrezza su uno strumento dal tono soave.
 
 
 
-<span class="atom-split" data-atom="115_to_a_primrose" data-title="TO A PRIMROSE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="115_to_a_primrose" data-title="TO A PRIMROSE" data-chapter="" data-kind="intro" data-tags="motif/spring,motif/winter,concept/hope,motif/tears"></span>
 
 
 THE FIRST SEEN IN THE SEASON  
@@ -444,7 +444,7 @@ le gioie in piena fioritura e lo sgargiante fiore del Piacere.   20
 
 
 
-<span class="atom-split" data-atom="254_from_zapolya" data-title="FROM ZAPOLYA" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="254_from_zapolya" data-title="FROM ZAPOLYA" data-chapter="" data-kind="intro" data-tags="motif/rose,motif/fire,motif/love,motif/dreams"></span>
 
 
 A Sunny shaft did I behold,  
@@ -488,7 +488,7 @@ Oggi! oggi!’
 
 
 
-<span class="atom-split" data-atom="258_limbo" data-title="LIMBO" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="258_limbo" data-title="LIMBO" data-chapter="" data-kind="intro" data-tags="motif/ghosts,motif/cross,motif/poison,concept/nature,character/monks,motif/time,motif/night,concept/sublime,motif/moon,concept/fear"></span>
 
 
 The sole true Something — This! In Limbo’s Den  
@@ -576,7 +576,7 @@ una [[concepts/fear|paura]] — uno stato futuro; — è Negazione positiva!
 
 
 
-<span class="atom-split" data-atom="259_the_knights_tomb" data-title="THE KNIGHT’S TOMB" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="259_the_knights_tomb" data-title="THE KNIGHT’S TOMB" data-chapter="" data-kind="intro" data-tags="motif/grave,character/arthur,motif/spring,motif/summer,motif/leaves,motif/winter,motif/dust,motif/soul"></span>
 
 
 Where is the [[motifs/grave|grave]] of Sir [[characters/arthur|Arthur]] O’Kellyn?  
@@ -610,7 +610,7 @@ la sua [[motifs/soul|anima]] è coi santi, confido.
 
 
 
-<span class="atom-split" data-atom="359_inscription_for_a_time-piece" data-title="INSCRIPTION FOR A TIME-PIECE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="359_inscription_for_a_time-piece" data-title="INSCRIPTION FOR A TIME-PIECE" data-chapter="" data-kind="intro" data-tags="archetype/ghost,motif/hill,motif/rose,motif/soul,motif/well,motif/tears"></span>
 
 
 Now! It is gone — Our brief hours travel post,  
@@ -664,7 +664,7 @@ Ora pubblicata per la prima volta da un MS. del British Museum.
 
 
 
-<span class="atom-split" data-atom="422_letter_to_sir_henry_goodyere" data-title="LETTER TO SIR HENRY GOODYERE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="422_letter_to_sir_henry_goodyere" data-title="LETTER TO SIR HENRY GOODYERE" data-chapter="" data-kind="intro" data-tags="form/essay,concept/body,motif/noon,motif/night,motif/moon"></span>
 
 
 Stanzas II, III, IV, and a few words from Stanza V, are prefixed as the  

@@ -16,7 +16,7 @@ The Boston Evening Transcript · Cousin Nancy · Mr. Apollinax · A Cooking Egg 
 
 
 
-<span class="atom-split" data-atom="007_the_boston_evening_transcript" data-title="The Boston Evening Transcript" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="007_the_boston_evening_transcript" data-title="The Boston Evening Transcript" data-chapter="" data-kind="intro" data-tags="motif/wind,motif/time"></span>
 
 
 The Boston Evening Transcript  
@@ -46,7 +46,7 @@ e dico: ‘Cugina Harriet, ecco il Boston Evening Transcript.’
 
 
 
-<span class="atom-split" data-atom="009_cousin_nancy" data-title="Cousin Nancy" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="009_cousin_nancy" data-title="Cousin Nancy" data-chapter="" data-kind="intro" data-tags="character/nancy,histref/new_england,concept/faith"></span>
 
 
 Cousin [[characters/nancy|Nancy]]  
@@ -84,7 +84,7 @@ l’esercito dell’inalterabile legge.
 
 
 
-<span class="atom-split" data-atom="010_mr_apollinax" data-title="Mr. Apollinax" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="010_mr_apollinax" data-title="Mr. Apollinax" data-chapter="" data-kind="intro" data-tags="motif/silence"></span>
 
 
 Mr. Apollinax
@@ -142,7 +142,7 @@ ricordo una fetta di limone, e un amaretto morsicato.
 
 
 
-<span class="atom-split" data-atom="018_a_cooking_egg" data-title="A Cooking Egg" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="018_a_cooking_egg" data-title="A Cooking Egg" data-chapter="" data-kind="intro" data-tags="setting/oxford,motif/dance,concept/honour,character/coriolanus,motif/snow"></span>
 
 
 A Cooking Egg  
@@ -292,7 +292,7 @@ e crepa d’amore.
 
 
 
-<span class="atom-split" data-atom="020_mélange_adultère_de_tout" data-title="Mélange Adultère de Tout" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="020_mélange_adultère_de_tout" data-title="Mélange Adultère de Tout" data-chapter="" data-kind="intro" data-tags="setting/paris"></span>
 
 
 Mélange Adultère de Tout  
@@ -384,7 +384,7 @@ nelle sue pietre frananti la forma precisa di Bisanzio.
 
 
 
-<span class="atom-split" data-atom="022_the_hippopotamus" data-title="The Hippopotamus" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="022_the_hippopotamus" data-title="The Hippopotamus" data-chapter="" data-kind="intro" data-tags="motif/blood,motif/time,motif/sleep,motif/night,motif/lamb,motif/snow"></span>
 
 
 The Hippopotamus  
@@ -472,7 +472,7 @@ avvolta nell’antica nebbia miasmatica.
 
 
 
-<span class="atom-split" data-atom="050_coriolan" data-title="Coriolan" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="050_coriolan" data-title="Coriolan" data-chapter="" data-kind="intro" data-tags="motif/city,motif/machine,motif/time,motif/horse,motif/noon,motif/water,motif/dust,concept/honour,character/arthur,motif/lightning,motif/wind,motif/night"></span>
 
 
 Coriolan
@@ -744,7 +744,7 @@ DIMETTITI DIMETTITI DIMETTITI
 
 
 
-<span class="atom-split" data-atom="055_landscapes" data-title="Landscapes" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="055_landscapes" data-title="Landscapes" data-chapter="" data-kind="intro" data-tags="motif/time,motif/spring,motif/leaves,motif/river,motif/silence,motif/decay,concept/hope,motif/well,motif/sleep,archetype/pilgrim,motif/prayer,motif/moon"></span>
 
 
 Landscapes  
@@ -890,7 +890,7 @@ La chiacchierata è finita.
 
 
 
-<span class="atom-split" data-atom="074_defence_of_the_islands" data-title="Defence of the Islands" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="074_defence_of_the_islands" data-title="Defence of the Islands" data-chapter="" data-kind="intro" data-tags="setting/new_york,motif/memory,motif/death,motif/fire"></span>
 
 
 Defence of the Islands  

@@ -16,7 +16,7 @@ ON A LADY WEEPING · TO A FRIEND · TO A FRIEND: [CHARLES LAMB] WHO HAD DECLARED
 
 
 
-<span class="atom-split" data-atom="017_on_a_lady_weeping" data-title="ON A LADY WEEPING" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="017_on_a_lady_weeping" data-title="ON A LADY WEEPING" data-chapter="" data-kind="intro" data-tags="concept/pride,motif/tears,concept/friendship,motif/love,motif/spring"></span>
 
 
 IMITATION FROM THE LATIN OF NICOLAUS ARCHIUS  
@@ -58,7 +58,7 @@ e svolazza nella rugiada che lo nutre.
 
 
 
-<span class="atom-split" data-atom="079_to_a_friend" data-title="TO A FRIEND" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="079_to_a_friend" data-title="TO A FRIEND" data-chapter="" data-kind="intro" data-tags="motif/lamb,motif/well,motif/love,character/nurse,concept/friendship"></span>
 
 
 CHARLES [[motifs/lamb|LAMB]]  
@@ -106,7 +106,7 @@ che pur dall'occhio dell'[[concepts/friendship|Amicizia]] si ritraggono vergogno
 
 
 
-<span class="atom-split" data-atom="124_to_a_friend_charles_lamb_who_had_declared_his_intention_of_writing_no_more_poetr" data-title="TO A FRIEND: [CHARLES LAMB] WHO HAD DECLARED HIS INTENTION OF WRITING NO MORE POETRY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="124_to_a_friend_charles_lamb_who_had_declared_his_intention_of_writing_no_more_poetr" data-title="TO A FRIEND: [CHARLES LAMB] WHO HAD DECLARED HIS INTENTION OF WRITING NO MORE POETRY" data-chapter="" data-kind="intro" data-tags="concept/faith,motif/flowers,character/speed,concept/nature,archetype/ghost,concept/melancholy,motif/night"></span>
 
 
 Dear Charles! whilst yet thou wert a babe, I ween  
@@ -194,7 +194,7 @@ l'illustre fronte della Nobiltà di Scozia!
 
 
 
-<span class="atom-split" data-atom="213_an_ode_to_the_rain" data-title="AN ODE TO THE RAIN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="213_an_ode_to_the_rain" data-title="AN ODE TO THE RAIN" data-chapter="" data-kind="intro" data-tags="motif/sleep,motif/night,motif/tears,concept/body,motif/pain,motif/well,concept/truth"></span>
 
 
 COMPOSED BEFORE DAYLIGHT, ON THE MORNING APPOINTED FOR THE DEPARTURE OF A VERY WORTHY, BUT NOT VERY PLEASANT VISITOR, WHOM IT WAS FEARED THERAIN MIGHT DETAIN  
@@ -356,7 +356,7 @@ vattene, cara Pioggia! vattene via.
 
 
 
-<span class="atom-split" data-atom="274_duty_surviving_self-love_the_only_sure_friend_of_declining_life" data-title="DUTY SURVIVING SELF-LOVE THE ONLY SURE FRIEND OF DECLINING LIFE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="274_duty_surviving_self-love_the_only_sure_friend_of_declining_life" data-title="DUTY SURVIVING SELF-LOVE THE ONLY SURE FRIEND OF DECLINING LIFE" data-chapter="" data-kind="intro" data-tags="concept/doubt,motif/love"></span>
 
 
 A SOLILOQUY  
@@ -424,7 +424,7 @@ Cfr. anche Logan, Libro II, n. 30.
 
 
 
-<span class="atom-split" data-atom="362_lines_to_thomas_poole" data-title="LINES TO THOMAS POOLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="362_lines_to_thomas_poole" data-title="LINES TO THOMAS POOLE" data-chapter="" data-kind="intro" data-tags="motif/fire,concept/honour,concept/truth,motif/bells"></span>
 
 
 [Quoted in a letter from Coleridge to John Thelwall, dated  
@@ -474,7 +474,7 @@ col mio stesso riso soffocavo il mio stesso spirito.
 
 
 
-<span class="atom-split" data-atom="394_profuse_kindness" data-title="PROFUSE KINDNESS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="394_profuse_kindness" data-title="PROFUSE KINDNESS" data-chapter="" data-kind="intro" data-tags="motif/spring,motif/love,topos/double,motif/soul,motif/blood"></span>
 
 
 Νήπιοι οὐδὲ ἴσασιν ὅσῳ πλέον πλέον ἥμισυ πάντος.  
@@ -518,7 +518,7 @@ vergati su un risguardo del Tom. II delle Poesie di Benedetto Menzini,
 
 
 
-<span class="atom-split" data-atom="396_the_three_sorts_of_friends" data-title="THE THREE SORTS OF FRIENDS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="396_the_three_sorts_of_friends" data-title="THE THREE SORTS OF FRIENDS" data-chapter="" data-kind="intro" data-tags="motif/well,concept/nature,concept/beauty"></span>
 
 
 Though friendships differ endless in degree,  

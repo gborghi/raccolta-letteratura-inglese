@@ -16,7 +16,7 @@ MONODY ON A TEA-KETTLE · CHRIST’S HOSPITAL · HONOUR · ON IMITATION · INSID
 
 
 
-<span class="atom-split" data-atom="018_monody_on_a_tea-kettle" data-title="MONODY ON A TEA-KETTLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="018_monody_on_a_tea-kettle" data-title="MONODY ON A TEA-KETTLE" data-chapter="" data-kind="intro" data-tags="motif/pain,concept/melancholy,form/dirge,motif/time,motif/fire,motif/water,motif/night,motif/soul,concept/hope"></span>
 
 
 O Muse who sangest late another’s [[motifs/pain|pain]],  
@@ -108,7 +108,7 @@ su Treppiedi vuoti fa bollire Bollitori immaginati!   40
 
 
 
-<span class="atom-split" data-atom="024_christs_hospital" data-title="CHRIST’S HOSPITAL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="024_christs_hospital" data-title="CHRIST’S HOSPITAL" data-chapter="" data-kind="intro" data-tags="concept/fear"></span>
 
 
 March 31, 1791.  
@@ -280,7 +280,7 @@ e ora il nostro stanco destriero a riposare infine,
 
 
 
-<span class="atom-split" data-atom="025_honour" data-title="HONOUR" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="025_honour" data-title="HONOUR" data-chapter="" data-kind="intro" data-tags="motif/decay,concept/honour,motif/sleep,motif/night,motif/death,motif/soul,motif/storm,character/pistol,motif/dance,motif/love,motif/dreams"></span>
 
 
 O, curas hominum! O, quantum est in rebus inane!  
@@ -434,7 +434,7 @@ Fu tutto da Brookes fino alle due, — fu tutto da Hackett il resto!
 
 
 
-<span class="atom-split" data-atom="026_on_imitation" data-title="ON IMITATION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="026_on_imitation" data-title="ON IMITATION" data-chapter="" data-kind="intro" data-tags="archetype/fool"></span>
 
 
 All are not born to soar — and ah! how few  
@@ -462,7 +462,7 @@ pure tutti come Fox sanno giocare — come Pitt bere.
 
 
 
-<span class="atom-split" data-atom="027_inside_the_coach" data-title="INSIDE THE COACH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="027_inside_the_coach" data-title="INSIDE THE COACH" data-chapter="" data-kind="intro" data-tags="motif/prayer,motif/night"></span>
 
 
 ‘Tis hard on Bagshot Heath to try  
@@ -528,7 +528,7 @@ di nuovo alla tetra Brughiera di Bagshot!
 
 
 
-<span class="atom-split" data-atom="029_music" data-title="MUSIC" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="029_music" data-title="MUSIC" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/time"></span>
 
 
 Hence, [[motifs/soul|soul]]-dissolving Harmony  
@@ -600,7 +600,7 @@ batti rauca le tue ali di corvo!   30
 
 
 
-<span class="atom-split" data-atom="039_written_after_a_walk_before_supper" data-title="WRITTEN AFTER A WALK BEFORE SUPPER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="039_written_after_a_walk_before_supper" data-title="WRITTEN AFTER A WALK BEFORE SUPPER" data-chapter="" data-kind="intro" data-tags="concept/body,concept/truth,motif/well,motif/memory,setting/london"></span>
 
 
 Tho’ much averse, dear Jack, to flicker,  
@@ -698,7 +698,7 @@ CANTAB. — S. T. C.
 
 
 
-<span class="atom-split" data-atom="051_perspiration_a_travelling_eclogue" data-title="PERSPIRATION. A TRAVELLING ECLOGUE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="051_perspiration_a_travelling_eclogue" data-title="PERSPIRATION. A TRAVELLING ECLOGUE" data-chapter="" data-kind="intro" data-tags="motif/dust,motif/wheel,motif/road"></span>
 
 
 The [[motifs/dust|dust]] flies smothering, as on clatt’ring [[motifs/wheel|wheel]]  
@@ -730,7 +730,7 @@ le file lanose giacere ruminando fiaccamente.   10
 
 
 
-<span class="atom-split" data-atom="090_to_william_godwin" data-title="TO WILLIAM GODWIN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="090_to_william_godwin" data-title="TO WILLIAM GODWIN" data-chapter="" data-kind="intro" data-tags="motif/night,motif/machine,form/hymn"></span>
 
 
 AUTHOR OF ‘POLITICAL JUSTICE’  
@@ -772,7 +772,7 @@ e mi disse che il suo nome era FELICITÀ.
 
 
 
-<span class="atom-split" data-atom="123_addressed_to_a_young_man_of_fortune" data-title="ADDRESSED TO A YOUNG MAN OF FORTUNE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="123_addressed_to_a_young_man_of_fortune" data-title="ADDRESSED TO A YOUNG MAN OF FORTUNE" data-chapter="" data-kind="intro" data-tags="concept/melancholy,motif/leaves,motif/grave,motif/birds,concept/truth,concept/nature,motif/dreams"></span>
 
 
 C. LLOYD WHO ABANDONED HIMSELF TO AN INDOLENT AND CAUSELESS [[concepts/melancholy|MELANCHOLY]]  
@@ -818,7 +818,7 @@ preda dei Tiranni, Assassini del Genere Umano.
 
 
 
-<span class="atom-split" data-atom="138_sonnets_attempted_in_the_manner_of_contemporary_writers" data-title="SONNETS ATTEMPTED IN THE MANNER OF CONTEMPORARY WRITERS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="138_sonnets_attempted_in_the_manner_of_contemporary_writers" data-title="SONNETS ATTEMPTED IN THE MANNER OF CONTEMPORARY WRITERS" data-chapter="" data-kind="intro" data-tags="motif/moon,motif/night,motif/well"></span>
 
 
 SIGNED ‘NEHEMIAH HIGGINBOTTOM’  
@@ -862,7 +862,7 @@ II
 
 
 
-<span class="atom-split" data-atom="139_to_simplicity" data-title="TO SIMPLICITY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="139_to_simplicity" data-title="TO SIMPLICITY" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 O! I do  
@@ -908,7 +908,7 @@ III
 
 
 
-<span class="atom-split" data-atom="140_on_a_ruined_house_in_a_romantic_country" data-title="ON A RUINED HOUSE IN A ROMANTIC COUNTRY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="140_on_a_ruined_house_in_a_romantic_country" data-title="ON A RUINED HOUSE IN A ROMANTIC COUNTRY" data-chapter="" data-kind="intro" data-tags="concept/guilt,motif/night,motif/noon,motif/moon"></span>
 
 
 And this reft house is that the which he built,  
@@ -948,7 +948,7 @@ sbircia fuori in bei frammenti la [[motifs/moon|luna]] piena del raccolto!
 
 
 
-<span class="atom-split" data-atom="141_parliamentary_oscillators" data-title="PARLIAMENTARY OSCILLATORS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="141_parliamentary_oscillators" data-title="PARLIAMENTARY OSCILLATORS" data-chapter="" data-kind="intro" data-tags="concept/faith,motif/water,motif/blood,character/bottom"></span>
 
 
 Almost awake? Why, what is this, and whence,  
@@ -1054,7 +1054,7 @@ e di nuovo cerca il fango più nero del [[characters/bottom|fondo]]!
 
 
 
-<span class="atom-split" data-atom="188_talleyrand_to_lord_grenville" data-title="TALLEYRAND TO LORD GRENVILLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="188_talleyrand_to_lord_grenville" data-title="TALLEYRAND TO LORD GRENVILLE" data-chapter="" data-kind="intro" data-tags="motif/silence,character/dwarf"></span>
 
 
 A METRICAL EPISTLE
@@ -1150,7 +1150,7 @@ Mollit dulciloquâ canorus arte!’
 
 
 
-<span class="atom-split" data-atom="197_the_two_round_spaces_on_the_tombstone" data-title="THE TWO ROUND SPACES ON THE TOMBSTONE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="197_the_two_round_spaces_on_the_tombstone" data-title="THE TWO ROUND SPACES ON THE TOMBSTONE" data-chapter="" data-kind="intro" data-tags="motif/time,concept/body,motif/soul,motif/grave,motif/snow,motif/night,motif/wind"></span>
 
 
 The Devil believes that the Lord will come,  
@@ -1264,7 +1264,7 @@ allora entrambi nascemmo di nuovo.
 
 
 
-<span class="atom-split" data-atom="210_the_good_great_man" data-title="THE GOOD, GREAT MAN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="210_the_good_great_man" data-title="THE GOOD, GREAT MAN" data-chapter="" data-kind="intro" data-tags="concept/honour"></span>
 
 
 ‘How seldom, friend! a good great man inherits  
@@ -1284,7 +1284,7 @@ o merita ciò che ottiene.’   5
 
 
 
-<span class="atom-split" data-atom="270_a_character" data-title="A CHARACTER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="270_a_character" data-title="A CHARACTER" data-chapter="" data-kind="intro" data-tags="setting/court,archetype/king,motif/blood,concept/doubt,motif/well,concept/conscience,concept/self,motif/soul,archetype/fool"></span>
 
 
 A bird, who for his other sins  
@@ -1474,7 +1474,7 @@ con appena una tasca per il suo soldo!
 
 
 
-<span class="atom-split" data-atom="284_cologne" data-title="COLOGNE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="284_cologne" data-title="COLOGNE" data-chapter="" data-kind="intro" data-tags="character/monks,motif/well,motif/river,motif/city"></span>
 
 
 In Köhln, a town of [[characters/monks|monks]] and bones,  
@@ -1506,7 +1506,7 @@ laverà d’ora innanzi il [[motifs/river|fiume]] Reno?   10
 
 
 
-<span class="atom-split" data-atom="285_on_my_joyful_departure_from_the_same_city" data-title="ON MY JOYFUL DEPARTURE FROM THE SAME CITY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="285_on_my_joyful_departure_from_the_same_city" data-title="ON MY JOYFUL DEPARTURE FROM THE SAME CITY" data-chapter="" data-kind="intro" data-tags="concept/body,motif/soul"></span>
 
 
 As I am a Rhymer,  
@@ -1532,7 +1532,7 @@ nella città di Colonia che puzza di [[concepts/body|corpo]] e d’[[motifs/soul
 
 
 
-<span class="atom-split" data-atom="305_an_apology_for_spencers" data-title="AN APOLOGY FOR SPENCERS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="305_an_apology_for_spencers" data-title="AN APOLOGY FOR SPENCERS" data-chapter="" data-kind="intro" data-tags="character/edmund"></span>
 
 
 Said William to [[characters/edmund|Edmund]] I can’t guess the reason  
@@ -1556,7 +1556,7 @@ BRISTOLIENSIS.
 
 
 
-<span class="atom-split" data-atom="306_on_a_late_marriage_between_an_old_maid_and_french_petit_maître" data-title="ON A LATE MARRIAGE BETWEEN AN OLD MAID AND FRENCH PETIT MAÎTRE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="306_on_a_late_marriage_between_an_old_maid_and_french_petit_maître" data-title="ON A LATE MARRIAGE BETWEEN AN OLD MAID AND FRENCH PETIT MAÎTRE" data-chapter="" data-kind="intro" data-tags="motif/well"></span>
 
 
 Tho’ Miss — —’s match is a subject of mirth,  
@@ -1580,7 +1580,7 @@ ii. 368.
 
 
 
-<span class="atom-split" data-atom="307_on_an_amorous_doctor" data-title="ON AN AMOROUS DOCTOR" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="307_on_an_amorous_doctor" data-title="ON AN AMOROUS DOCTOR" data-chapter="" data-kind="intro" data-tags="motif/sleep,concept/despair"></span>
 
 
 From Rufa’s eye sly Cupid shot his dart  
@@ -1624,7 +1624,7 @@ Times, 1850, i. 164. Raccolto per la prima volta in P. and D. W., 1877, ii. 368.
 
 
 
-<span class="atom-split" data-atom="308_on_deputy" data-title="ON DEPUTY ——" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="308_on_deputy" data-title="ON DEPUTY ——" data-chapter="" data-kind="intro" data-tags="form/epigram,concept/truth"></span>
 
 
 By many a booby’s vengeance bit  
@@ -1662,7 +1662,7 @@ pure in [[concepts/truth|verità]] un diret-torio governa entrambi.
 
 
 
-<span class="atom-split" data-atom="309_on_mr_ross_usually_cognominated_nosy" data-title="ON MR. ROSS, USUALLY COGNOMINATED NOSY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="309_on_mr_ross_usually_cognominated_nosy" data-title="ON MR. ROSS, USUALLY COGNOMINATED NOSY" data-chapter="" data-kind="intro" data-tags="motif/lion,motif/marriage,concept/truth,concept/guilt"></span>
 
 
 I fancy whenever I spy Nosy  
@@ -1722,7 +1722,7 @@ and D. W., 1877, ii. 163.
 
 
 
-<span class="atom-split" data-atom="311_on_a_slanderer" data-title="ON A SLANDERER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="311_on_a_slanderer" data-title="ON A SLANDERER" data-chapter="" data-kind="intro" data-tags="motif/grave,form/epigram"></span>
 
 
 From yonder tomb of recent date,  
@@ -1752,7 +1752,7 @@ prima che l’uomo avesse esalato l’ultimo respiro.
 
 
 
-<span class="atom-split" data-atom="312_lines_in_a_german_students_album" data-title="LINES IN A GERMAN STUDENT’S ALBUM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="312_lines_in_a_german_students_album" data-title="LINES IN A GERMAN STUDENT’S ALBUM" data-chapter="" data-kind="intro" data-tags="setting/germany"></span>
 
 
 We both attended the same College,  
@@ -1796,7 +1796,7 @@ Lucinden. ‘Sie hat viel Welt, die muntere Lucinde.’
 
 
 
-<span class="atom-split" data-atom="313_on_a_reader_of_his_own_verses" data-title="ON A READER OF HIS OWN VERSES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="313_on_a_reader_of_his_own_verses" data-title="ON A READER OF HIS OWN VERSES" data-chapter="" data-kind="intro" data-tags="motif/well,archetype/monster"></span>
 
 
 Hoarse Mævius reads his hobbling verse  
@@ -1832,7 +1832,7 @@ dass jedermann, dieweil du manches Blatt.’
 
 
 
-<span class="atom-split" data-atom="314_on_a_report_of_a_ministers_death" data-title="ON A REPORT OF A MINISTER’S DEATH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="314_on_a_report_of_a_ministers_death" data-title="ON A REPORT OF A MINISTER’S DEATH" data-chapter="" data-kind="intro" data-tags="setting/germany,motif/city"></span>
 
 
 WRITTEN IN [[settings/germany|GERMANY]]  
@@ -1878,7 +1878,7 @@ ganze Stadt Nigrinen tot.’
 
 
 
-<span class="atom-split" data-atom="315_dear_brother_jem" data-title="DEAR BROTHER JEM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="315_dear_brother_jem" data-title="DEAR BROTHER JEM" data-chapter="" data-kind="intro" data-tags="character/speed"></span>
 
 
 Jem writes his verses with more [[characters/speed|speed]]  
@@ -1902,7 +1902,7 @@ W., 1877, ii. 164.
 
 
 
-<span class="atom-split" data-atom="317_on_the_sickness_of_a_great_minister" data-title="ON THE SICKNESS OF A GREAT MINISTER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="317_on_the_sickness_of_a_great_minister" data-title="ON THE SICKNESS OF A GREAT MINISTER" data-chapter="" data-kind="intro" data-tags="motif/death,motif/time"></span>
 
 
 Pluto commanded [[motifs/death|death]] to take away  
@@ -1938,7 +1938,7 @@ Genesung einer Buhlerin. ‘Dem Tode wurde jüngst von Pluto anbefohlen.’
 
 
 
-<span class="atom-split" data-atom="318_to_a_virtuous_oeconomist_wernicke" data-title="TO A VIRTUOUS OECONOMIST: WERNICKE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="318_to_a_virtuous_oeconomist_wernicke" data-title="TO A VIRTUOUS OECONOMIST: WERNICKE" data-chapter="" data-kind="intro" data-tags="concept/poverty,motif/time"></span>
 
 
 You’re careful o’er your wealth ‘tis true:  
@@ -1988,7 +1988,7 @@ Pubblicato per la prima volta nel Morning Post, 16 novembre 1799. Incluso in An.
 
 
 
-<span class="atom-split" data-atom="320_on_sir_rubicund_naso" data-title="ON SIR RUBICUND NASO" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="320_on_sir_rubicund_naso" data-title="ON SIR RUBICUND NASO" data-chapter="" data-kind="intro" data-tags="setting/court,motif/secrets,motif/rose"></span>
 
 
 A [[settings/court|COURT]] ALDERMAN AND WHISPERER OF [[motifs/secrets|SECRETS]]  
@@ -2036,7 +2036,7 @@ Keepsake, 1829, p. 277. Raccolto per la prima volta in P. and D. W., ii. 161.
 
 
 
-<span class="atom-split" data-atom="322_ninety-eight" data-title="NINETY-EIGHT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="322_ninety-eight" data-title="NINETY-EIGHT" data-chapter="" data-kind="intro" data-tags="concept/hope"></span>
 
 
 O would the Baptist come again  
@@ -2112,7 +2112,7 @@ Pubblicato per la prima volta in An. Anth., 1800. Raccolto per la prima volta in
 
 
 
-<span class="atom-split" data-atom="324_a_liar_by_profession" data-title="A LIAR BY PROFESSION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="324_a_liar_by_profession" data-title="A LIAR BY PROFESSION" data-chapter="" data-kind="intro" data-tags="motif/cross"></span>
 
 
 As Dick and I at Charing [[motifs/cross|Cross]] were walking,  
@@ -2224,7 +2224,7 @@ Pubblicato per la prima volta in An. Anth., 1800. Incluso in Essays, &c., iii.
 
 
 
-<span class="atom-split" data-atom="333_to_a_critic" data-title="TO A CRITIC" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="333_to_a_critic" data-title="TO A CRITIC" data-chapter="" data-kind="intro" data-tags="form/fragment"></span>
 
 
 WHO EXTRACTED A PASSAGE FROM A POEM WITHOUT ADDING A WORD RESPECTING THE CONTEXT, AND THEN DERIDED IT AS UNINTELLIGIBLE.  
@@ -2254,7 +2254,7 @@ Pubblicato per la prima volta nel Morning Post, 16 dicembre 1801: incluso in Kee
 
 
 
-<span class="atom-split" data-atom="334_always_audible" data-title="ALWAYS AUDIBLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="334_always_audible" data-title="ALWAYS AUDIBLE" data-chapter="" data-kind="intro" data-tags="motif/window,motif/night,motif/noon"></span>
 
 
 Pass under Jack’s [[motifs/window|window]] at twelve at [[motifs/night|night]]  
@@ -2274,7 +2274,7 @@ Pubblicato per la prima volta nel Morning Post, 19 dicembre 1801. Raccolto per l
 
 
 
-<span class="atom-split" data-atom="336_the_compliment_qualified" data-title="THE COMPLIMENT QUALIFIED" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="336_the_compliment_qualified" data-title="THE COMPLIMENT QUALIFIED" data-chapter="" data-kind="intro" data-tags="archetype/fool,form/epigram,concept/body,motif/soul,concept/nature,motif/grave,motif/memory,concept/truth,motif/well"></span>
 
 
 To wed a [[archetypes/fool|fool]], I really cannot see  
@@ -2360,7 +2360,7 @@ Pubblicato per la prima volta nel Morning Post, 23 settembre 1802. Incluso in P.
 
 
 
-<span class="atom-split" data-atom="338_to_a_vain_young_lady" data-title="TO A VAIN YOUNG LADY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="338_to_a_vain_young_lady" data-title="TO A VAIN YOUNG LADY" data-chapter="" data-kind="intro" data-tags="concept/self,concept/poverty,concept/nature,concept/beauty"></span>
 
 
 Didst thou think less of thy dear [[concepts/self|self]]  
@@ -2394,7 +2394,7 @@ Friend, n. 12, 9 novembre 1809.
 
 
 
-<span class="atom-split" data-atom="340_for_a_house-dogs_collar" data-title="FOR A HOUSE-DOG’S COLLAR" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="340_for_a_house-dogs_collar" data-title="FOR A HOUSE-DOG’S COLLAR" data-chapter="" data-kind="intro" data-tags="form/epigram"></span>
 
 
 When thieves come, I bark: when gallants, I am still —  
@@ -2434,7 +2434,7 @@ Zoile, nemo, tibi.’
 
 
 
-<span class="atom-split" data-atom="341_epitaph_on_a_mercenary_miser" data-title="EPITAPH ON A MERCENARY MISER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="341_epitaph_on_a_mercenary_miser" data-title="EPITAPH ON A MERCENARY MISER" data-chapter="" data-kind="intro" data-tags="motif/night,motif/rose,motif/sleep,motif/soul,concept/body"></span>
 
 
 A poor benighted Pedlar knock’d  
@@ -2474,7 +2474,7 @@ Pubblicato per la prima volta nel Morning Post, 9 ottobre 1802.
 
 
 
-<span class="atom-split" data-atom="342_a_dialogue_between_an_author_and_his_friend" data-title="A DIALOGUE BETWEEN AN AUTHOR AND HIS FRIEND" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="342_a_dialogue_between_an_author_and_his_friend" data-title="A DIALOGUE BETWEEN AN AUTHOR AND HIS FRIEND" data-chapter="" data-kind="intro" data-tags="motif/dreams,concept/self,concept/body"></span>
 
 
 Author. Come; your opinion of my manuscript!  
@@ -2566,7 +2566,7 @@ Durch Pulver, welches wir erfunden.’
 
 
 
-<span class="atom-split" data-atom="346_to_my_candle" data-title="TO MY CANDLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="346_to_my_candle" data-title="TO MY CANDLE" data-chapter="" data-kind="intro" data-tags="form/epigram,motif/fire,motif/night,motif/desire"></span>
 
 
 THE FAREWELL [[forms/epigram|EPIGRAM]]  
@@ -2598,7 +2598,7 @@ Pubblicato per la prima volta nel Morning Post, 11 ottobre 1802.
 
 
 
-<span class="atom-split" data-atom="348_the_taste_of_the_times" data-title="THE TASTE OF THE TIMES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="348_the_taste_of_the_times" data-title="THE TASTE OF THE TIMES" data-chapter="" data-kind="intro" data-tags="archetype/child,character/bertram,motif/time"></span>
 
 
 Some whim or fancy pleases every eye;  
@@ -2630,7 +2630,7 @@ Athenæum, 9 gennaio 1904. Ora raccolto per la prima [[motifs/time|volta]].
 
 
 
-<span class="atom-split" data-atom="349_on_pitt_and_fox" data-title="ON PITT AND FOX" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="349_on_pitt_and_fox" data-title="ON PITT AND FOX" data-chapter="" data-kind="intro" data-tags="concept/pride,form/epigram,motif/death,concept/truth,concept/doubt,setting/italy"></span>
 
 
 Britannia’s boast, her glory and her [[concepts/pride|pride]],  
@@ -2714,7 +2714,7 @@ D. W. 1877, ii. 374.
 
 
 
-<span class="atom-split" data-atom="351_epigram_on_the_secrecy_of_a_certain_lady" data-title="EPIGRAM ON THE SECRECY OF A CERTAIN LADY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="351_epigram_on_the_secrecy_of_a_certain_lady" data-title="EPIGRAM ON THE SECRECY OF A CERTAIN LADY" data-chapter="" data-kind="intro" data-tags="motif/grave,concept/doubt,motif/time"></span>
 
 
 ‘She’s secret as the [[motifs/grave|grave]], allow!’  
@@ -2812,7 +2812,7 @@ per la prima volta nel 1893.
 
 
 
-<span class="atom-split" data-atom="363_to_a_well-known_musical_critic_remarkable_for_his_ears_sticking_through_his_hair" data-title="TO A WELL-KNOWN MUSICAL CRITIC, REMARKABLE FOR HIS EARS STICKING THROUGH HIS HAIR" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="363_to_a_well-known_musical_critic_remarkable_for_his_ears_sticking_through_his_hair" data-title="TO A WELL-KNOWN MUSICAL CRITIC, REMARKABLE FOR HIS EARS STICKING THROUGH HIS HAIR" data-chapter="" data-kind="intro" data-tags="motif/wind,archetype/king"></span>
 
 
 O —— ! O —— ! of you we complain  
@@ -2852,7 +2852,7 @@ in P. and D. W., 1877-80, ii. 370.
 
 
 
-<span class="atom-split" data-atom="371_nonsense_sapphics" data-title="NONSENSE SAPPHICS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="371_nonsense_sapphics" data-title="NONSENSE SAPPHICS" data-chapter="" data-kind="intro" data-tags="form/lyric"></span>
 
 
 Here’s Jem’s first copy of nonsense verses,  
@@ -2938,7 +2938,7 @@ S. T. COLERIDGE.
 
 
 
-<span class="atom-split" data-atom="374_verses_trivocular" data-title="VERSES TRIVOCULAR" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="374_verses_trivocular" data-title="VERSES TRIVOCULAR" data-chapter="" data-kind="intro" data-tags="motif/frost,motif/snow"></span>
 
 
 Of one scrap of science I’ve evidence ocular.  
@@ -2964,7 +2964,7 @@ Ora pubblicato per la prima volta da un MS.
 
 
 
-<span class="atom-split" data-atom="375_cholera_cured_before-hand" data-title="CHOLERA CURED BEFORE-HAND" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="375_cholera_cured_before-hand" data-title="CHOLERA CURED BEFORE-HAND" data-chapter="" data-kind="intro" data-tags="motif/hill,motif/dreams"></span>
 
 
 Or a premonition promulgated gratis for the use of the Useful Classes,  
@@ -3096,7 +3096,7 @@ Letter, 1832.
 
 
 
-<span class="atom-split" data-atom="390_imitated_from_aristophanes" data-title="IMITATED FROM ARISTOPHANES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="390_imitated_from_aristophanes" data-title="IMITATED FROM ARISTOPHANES" data-chapter="" data-kind="intro" data-tags="motif/bees"></span>
 
 
 (Nubes 315, 317.)  
@@ -3144,7 +3144,7 @@ non può perciò mai più essere ——
 
 
 
-<span class="atom-split" data-atom="393_elisa" data-title="ELISA" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="393_elisa" data-title="ELISA" data-chapter="" data-kind="intro" data-tags="form/epigram,form/translation"></span>
 
 
 TRANSLATED FROM CLAUDIAN  

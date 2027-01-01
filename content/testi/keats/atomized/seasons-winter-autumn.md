@@ -16,7 +16,7 @@ FANCY · TO AUTUMN · Sonnet: After dark vapours have oppress’d our plains · 
 
 
 
-<span class="atom-split" data-atom="035_fancy" data-title="FANCY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="035_fancy" data-title="FANCY" data-chapter="" data-kind="intro" data-tags="motif/home,motif/summer,motif/spring,motif/autumn,motif/winter,motif/night,motif/snow,motif/noon,concept/self,motif/frost,motif/bells,motif/birds"></span>
 
 
 Ever let the Fancy roam,  
@@ -118,7 +118,7 @@ Pleasure never is at [[motifs/home|home]].
 
 
 
-<span class="atom-split" data-atom="039_to_autumn" data-title="TO AUTUMN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="039_to_autumn" data-title="TO AUTUMN" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/bees,motif/summer,motif/wind,motif/spring,motif/river,motif/garden"></span>
 
 
 Season of mists and mellow fruitfulness,  
@@ -160,7 +160,7 @@ And gathering swallows twitter in the skies.
 
 
 
-<span class="atom-split" data-atom="058_sonnet_after_dark_vapours_have_oppressd_our_plains" data-title="Sonnet: After dark vapours have oppress’d our plains" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="058_sonnet_after_dark_vapours_have_oppressd_our_plains" data-title="Sonnet: After dark vapours have oppress’d our plains" data-chapter="" data-kind="intro" data-tags="motif/rose,motif/leaves,motif/summer,motif/autumn,motif/death"></span>
 
 
 After dark vapours have oppress’d our plains  
@@ -181,7 +181,7 @@ A woodland rivulet - a Poet’s [[motifs/death|death]].
 
 
 
-<span class="atom-split" data-atom="061_on_seeing_the_elgin_marbles" data-title="On Seeing the Elgin Marbles" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="061_on_seeing_the_elgin_marbles" data-title="On Seeing the Elgin Marbles" data-chapter="" data-kind="intro" data-tags="concept/mortality,motif/sleep,motif/pain,motif/time,archetype/shadow"></span>
 
 
 My spirit is too weak - [[concepts/mortality|mortality]]  
@@ -203,7 +203,7 @@ A sun - a [[archetypes/shadow|shadow]] of a magnitude.
 
 
 
-<span class="atom-split" data-atom="063_to" data-title="To —" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="063_to" data-title="To —" data-chapter="" data-kind="intro" data-tags="motif/tears,form/dirge"></span>
 
 
 Think not of it, sweet one, so; -  
@@ -235,7 +235,7 @@ A [[forms/dirge|dirge]] of kisses.
 
 
 
-<span class="atom-split" data-atom="079_sonnet_to_a_lady_seen_for_a_few_moments_at_vauxhall" data-title="Sonnet to a Lady Seen for a Few Moments at Vauxhall" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="079_sonnet_to_a_lady_seen_for_a_few_moments_at_vauxhall" data-title="Sonnet to a Lady Seen for a Few Moments at Vauxhall" data-chapter="" data-kind="intro" data-tags="motif/time,concept/beauty,motif/well,motif/memory,motif/rose,motif/soul,motif/love"></span>
 
 
 [[motifs/time|Time]]’s sea hath been five years at its slow ebb,  
@@ -256,7 +256,7 @@ And grief unto my darling joys dost bring.
 
 
 
-<span class="atom-split" data-atom="081_sonnet_to_john_hamilton_reynolds" data-title="Sonnet to John Hamilton Reynolds" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="081_sonnet_to_john_hamilton_reynolds" data-title="Sonnet to John Hamilton Reynolds" data-chapter="" data-kind="intro" data-tags="motif/time,motif/journey"></span>
 
 
 O that a week could be an age, and we  
@@ -278,7 +278,7 @@ Me how to harbour such a happy thought.
 
 
 
-<span class="atom-split" data-atom="082_what_the_thrush_said" data-title="What the Thrush Said" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="082_what_the_thrush_said" data-title="What the Thrush Said" data-chapter="" data-kind="intro" data-tags="motif/winter,motif/wind,motif/snow,motif/stars,motif/spring,motif/time,motif/night"></span>
 
 
 Lines From a Letter to John Hamilton Reynolds  
@@ -301,7 +301,7 @@ And he’s awake who thinks himself asleep.
 
 
 
-<span class="atom-split" data-atom="083_sonnet_-_the_human_seasons" data-title="Sonnet - The Human Seasons" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="083_sonnet_-_the_human_seasons" data-title="Sonnet - The Human Seasons" data-chapter="" data-kind="intro" data-tags="motif/seasons,motif/spring,concept/beauty,motif/summer,motif/soul,motif/autumn,motif/winter,concept/nature"></span>
 
 
 Four [[motifs/seasons|seasons]] fill the measure of the year;  
@@ -322,7 +322,7 @@ Or else he would forego his mortal [[concepts/nature|nature]].
 
 
 
-<span class="atom-split" data-atom="104_lines_written_in_the_highlands_after_a_visit_to_burnss_country" data-title="Lines Written in the Highlands after a Visit to Burns’s Country" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="104_lines_written_in_the_highlands_after_a_visit_to_burnss_country" data-title="Lines Written in the Highlands after a Visit to Burns’s Country" data-chapter="" data-kind="intro" data-tags="motif/road,setting/castle,motif/bells,motif/blood,motif/time,motif/sleep,motif/desert,motif/soul,archetype/child,motif/childhood,motif/decay,motif/well"></span>
 
 
 There is a charm in footing slow across a silent plain,
@@ -380,7 +380,7 @@ And keep his vision clear from speck, his inward sight unblind.
 
 
 
-<span class="atom-split" data-atom="112_stanzas" data-title="Stanzas" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="112_stanzas" data-title="Stanzas" data-chapter="" data-kind="intro" data-tags="character/apollo,motif/summer,motif/time"></span>
 
 
 I  
@@ -416,7 +416,7 @@ Was never said in rhyme.
 
 
 
-<span class="atom-split" data-atom="133_the_day_is_gone_and_all_its_sweets_are_gone" data-title="The day is gone, and all its sweets are gone!" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="133_the_day_is_gone_and_all_its_sweets_are_gone" data-title="The day is gone, and all its sweets are gone!" data-chapter="" data-kind="intro" data-tags="concept/beauty,motif/love,motif/sleep"></span>
 
 
 The day is gone, and all its sweets are gone!  

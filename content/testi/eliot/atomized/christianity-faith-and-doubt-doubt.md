@@ -16,7 +16,7 @@ Mr. Eliot’s Sunday Morning Service · Journey of the Magi · A Song for Simeon
 
 
 
-<span class="atom-split" data-atom="025_mr_eliots_sunday_morning_service" data-title="Mr. Eliot’s Sunday Morning Service" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="025_mr_eliots_sunday_morning_service" data-title="Mr. Eliot’s Sunday Morning Service" data-chapter="" data-kind="intro" data-tags="character/sunday,motif/window,motif/time,motif/water,motif/garden,motif/bees,character/sweeney"></span>
 
 
 Mr. Eliot’s [[characters/sunday|Sunday]] Morning Service  
@@ -98,7 +98,7 @@ sono controversi, polimati.
 
 
 
-<span class="atom-split" data-atom="043_journey_of_the_magi" data-title="Journey of the Magi" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="043_journey_of_the_magi" data-title="Journey of the Magi" data-chapter="" data-kind="intro" data-tags="motif/journey,motif/time,motif/winter,motif/snow,motif/summer,motif/night,motif/dawn,motif/water,motif/horse,motif/leaves,motif/death,concept/doubt"></span>
 
 
 [[motifs/journey|Journey]] of the Magi  
@@ -200,7 +200,7 @@ Sarei lieto d’un’altra [[motifs/death|morte]].
 
 
 
-<span class="atom-split" data-atom="044_a_song_for_simeon" data-title="A Song for Simeon" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="044_a_song_for_simeon" data-title="A Song for Simeon" data-chapter="" data-kind="intro" data-tags="motif/winter,motif/snow,motif/death,motif/wind,motif/dust,motif/memory,motif/city,concept/faith,concept/honour,motif/time,motif/home,concept/martyrdom"></span>
 
 
 A [[works/song-(poe)|Song]] for Simeon  
@@ -288,7 +288,7 @@ avendo veduto la tua salvezza.
 
 
 
-<span class="atom-split" data-atom="059_ii_thus_your_fathers_were_made" data-title="II Thus your fathers were made" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="059_ii_thus_your_fathers_were_made" data-title="II Thus your fathers were made" data-chapter="" data-kind="intro" data-tags="character/christ,motif/well,concept/wonder,motif/love,motif/desire,motif/home,concept/pride,motif/death,motif/time,concept/body,motif/fire"></span>
 
 
 II Thus your fathers were made  
@@ -502,7 +502,7 @@ che il [[motifs/fire|fuoco]] non si spenga nella fucina.
 
 
 
-<span class="atom-split" data-atom="060_iii_the_word_of_the_lord_came_unto_me_saying" data-title="III The Word of the lord came unto me, saying" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="060_iii_the_word_of_the_lord_came_unto_me_saying" data-title="III The Word of the lord came unto me, saying" data-chapter="" data-kind="intro" data-tags="motif/desire,character/sunday,motif/city,setting/court,motif/wind,motif/road,character/chorus,concept/beauty,motif/love,motif/desert,motif/soul,concept/greatness"></span>
 
 
 III The Word of the lord came unto me, saying  
@@ -694,7 +694,7 @@ per essere riempita d’un guazzabuglio di giornali della [[characters/sunday|Do
 
 
 
-<span class="atom-split" data-atom="061_iv_there_are_those_who_would_build_the_temple" data-title="IV There are those who would build the Temple" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="061_iv_there_are_those_who_would_build_the_temple" data-title="IV There are those who would build the Temple" data-chapter="" data-kind="intro" data-tags="archetype/prophet,archetype/king,motif/city,motif/well,motif/fire,concept/self"></span>
 
 
 IV There are those who would build the Temple  
@@ -744,7 +744,7 @@ con la spada in una mano e la cazzuola nell’altra.
 
 
 
-<span class="atom-split" data-atom="062_v_o_lord_deliver_me_from_the_man_of_excellent_intention_and_impure_heart" data-title="V O Lord, deliver me from the man of excellent intention and impure heart" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="062_v_o_lord_deliver_me_from_the_man_of_excellent_intention_and_impure_heart" data-title="V O Lord, deliver me from the man of excellent intention and impure heart" data-chapter="" data-kind="intro" data-tags="archetype/prophet,motif/silence,concept/humility,motif/home,motif/city"></span>
 
 
 V O Lord, deliver me from the man of excellent intention and impure heart  
@@ -818,7 +818,7 @@ Ma siamo circondati da serpi e da cani: perciò alcuni devono faticare, e altri 
 
 
 
-<span class="atom-split" data-atom="063_vi_it_is_hard_for_those_who_have_never_known_persecution" data-title="VI It is hard for those who have never known persecution" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="063_vi_it_is_hard_for_those_who_have_never_known_persecution" data-title="VI It is hard for those who have never known persecution" data-chapter="" data-kind="intro" data-tags="concept/doubt,concept/faith,motif/love,motif/death,archetype/shadow,motif/blood"></span>
 
 
 VI It is hard for those who have never known persecution  
@@ -902,7 +902,7 @@ dobbiamo prima costruire il Tempio.
 
 
 
-<span class="atom-split" data-atom="064_vii_in_the_beginning_god_created_the_world" data-title="VII In the beginning god created the world" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="064_vii_in_the_beginning_god_created_the_world" data-title="VII In the beginning god created the world" data-chapter="" data-kind="intro" data-tags="motif/wind,archetype/shadow,motif/water,archetype/child,motif/prayer,motif/snow,motif/time,concept/history,concept/self,character/chorus"></span>
 
 
 VII In the beginning god created the world  
@@ -1108,7 +1108,7 @@ tutti gli dèi tranne l’Usura, la Lussuria e il Potere.
 
 
 
-<span class="atom-split" data-atom="065_viii_o_father_we_welcome_your_words" data-title="VIII O Father we welcome your words" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="065_viii_o_father_we_welcome_your_words" data-title="VIII O Father we welcome your words" data-chapter="" data-kind="intro" data-tags="motif/love,motif/well,motif/home,archetype/king,concept/faith,motif/winter,concept/jealousy,concept/pride,histref/crusades,motif/cross"></span>
 
 
 VIII O Father we welcome your words  
@@ -1218,7 +1218,7 @@ O DIO, aiutaci.
 
 
 
-<span class="atom-split" data-atom="066_ix_son_of_man_behold_with_thine_eyes_and_hear_with_thine_ears" data-title="IX Son of Man, behold with thine eyes, and hear with thine ears" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="066_ix_son_of_man_behold_with_thine_eyes_and_hear_with_thine_ears" data-title="IX Son of Man, behold with thine eyes, and hear with thine ears" data-chapter="" data-kind="intro" data-tags="motif/well,motif/soul,archetype/artist,motif/spring,concept/beauty,concept/body"></span>
 
 
 IX Son of Man, behold with thine eyes, and hear with thine ears  
@@ -1350,7 +1350,7 @@ il visibile richiamo della Luce Invisibile.
 
 
 
-<span class="atom-split" data-atom="067_x_you_have_seen_the_house_built_you_have_seen_it_adorned" data-title="X You have seen the house built, you have seen it adorned" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="067_x_you_have_seen_the_house_built_you_have_seen_it_adorned" data-title="X You have seen the house built, you have seen it adorned" data-chapter="" data-kind="intro" data-tags="motif/night,motif/hill,concept/fear,character/bottom,concept/self,motif/time,motif/moon,motif/water,motif/pain,motif/sleep,motif/blood,motif/seasons"></span>
 
 
 X You have seen the house built, you have seen it adorned  
@@ -1486,7 +1486,7 @@ O Luce Invisibile, Ti rendiamo grazie per la Tua grande gloria!
 
 
 
-<span class="atom-split" data-atom="115_the_death_of_saint_narcissus" data-title="The Death of Saint Narcissus" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="115_the_death_of_saint_narcissus" data-title="The Death of Saint Narcissus" data-chapter="" data-kind="intro" data-tags="motif/death,archetype/shadow,motif/fire,motif/wind,motif/river,motif/city,concept/beauty,motif/love,motif/blood"></span>
 
 
 The [[motifs/death|Death]] of Saint Narcissus  

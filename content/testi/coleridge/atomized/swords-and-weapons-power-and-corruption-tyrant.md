@@ -16,7 +16,7 @@ DESTRUCTION OF THE BASTILE · TO A YOUNG LADY WITH A POEM ON THE FRENCH REVOLUTI
 
 
 
-<span class="atom-split" data-atom="009_destruction_of_the_bastile" data-title="DESTRUCTION OF THE BASTILE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="009_destruction_of_the_bastile" data-title="DESTRUCTION OF THE BASTILE" data-chapter="" data-kind="intro" data-tags="concept/freedom,motif/storm,concept/hope,motif/death,motif/soul,motif/blood,motif/fire"></span>
 
 
 I  
@@ -118,7 +118,7 @@ prima sempre fra le prime e più libera fra le libere!   40
 
 
 
-<span class="atom-split" data-atom="064_to_a_young_lady_with_a_poem_on_the_french_revolution" data-title="TO A YOUNG LADY WITH A POEM ON THE FRENCH REVOLUTION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="064_to_a_young_lady_with_a_poem_on_the_french_revolution" data-title="TO A YOUNG LADY WITH A POEM ON THE FRENCH REVOLUTION" data-chapter="" data-kind="intro" data-tags="motif/love,concept/guilt,concept/wonder,motif/soul,concept/suffering,concept/nature,concept/freedom,motif/storm,motif/fire,archetype/tyrant,concept/mercy,concept/beauty"></span>
 
 
 Much on my early youth I [[motifs/love|love]] to dwell,  
@@ -218,7 +218,7 @@ Settembre 1794.
 
 
 
-<span class="atom-split" data-atom="095_lines_to_a_friend_in_answer_to_a_melancholy_letter" data-title="LINES TO A FRIEND IN ANSWER TO A MELANCHOLY LETTER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="095_lines_to_a_friend_in_answer_to_a_melancholy_letter" data-title="LINES TO A FRIEND IN ANSWER TO A MELANCHOLY LETTER" data-chapter="" data-kind="intro" data-tags="setting/orient,motif/time,motif/dance,concept/sublime,motif/crown"></span>
 
 
 Away, those cloudy looks, that labouring sigh,  
@@ -302,7 +302,7 @@ Eschilo, Agam. 1173-75; 1199-1200.
 
 
 
-<span class="atom-split" data-atom="144_179_8_fire_famine_and_slaughter" data-title="179 8 FIRE, FAMINE, AND SLAUGHTER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="144_179_8_fire_famine_and_slaughter" data-title="179 8 FIRE, FAMINE, AND SLAUGHTER" data-chapter="" data-kind="intro" data-tags="motif/fire,motif/blood,motif/night,archetype/rebel,concept/honour"></span>
 
 
 A WAR ECLOGUE
@@ -490,7 +490,7 @@ mi aggrappo a lui eternamente.
 
 
 
-<span class="atom-split" data-atom="145_famine" data-title="FAMINE." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="145_famine" data-title="FAMINE." data-chapter="" data-kind="intro" data-tags="motif/blood,motif/dust"></span>
 
 
 Then
@@ -564,7 +564,7 @@ M. P.
 
 
 
-<span class="atom-split" data-atom="168_tells_birth-place_imitated_from_stolberg" data-title="TELL’S BIRTH-PLACE: IMITATED FROM STOLBERG" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="168_tells_birth-place_imitated_from_stolberg" data-title="TELL’S BIRTH-PLACE: IMITATED FROM STOLBERG" data-chapter="" data-kind="intro" data-tags="motif/well,motif/marriage,archetype/child,motif/blood,concept/freedom,motif/fire,concept/nature,motif/soul,motif/wind,concept/slavery"></span>
 
 
 I  
@@ -646,7 +646,7 @@ della [[concepts/slavery|Schiavitù]] —— che egli spezzò!
 
 
 
-<span class="atom-split" data-atom="186_ode_to_georgiana_duchess_of_devonshire" data-title="ODE TO GEORGIANA, DUCHESS OF DEVONSHIRE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="186_ode_to_georgiana_duchess_of_devonshire" data-title="ODE TO GEORGIANA, DUCHESS OF DEVONSHIRE" data-chapter="" data-kind="intro" data-tags="motif/well,archetype/child,archetype/tyrant,concept/hope,concept/fear,concept/nature,motif/time,motif/soul,motif/rose"></span>
 
 
 ON THE TWENTY-FOURTH STANZA IN HER ‘PASSAGE OVER MOUNT GOTHARD’  
@@ -834,7 +834,7 @@ Di là apprendesti quella misura eroica.
 
 
 
-<span class="atom-split" data-atom="189_talleyrand_minister_of_foreign_affairs_at_paris_to_lord_grenville" data-title="TALLEYRAND, MINISTER OF FOREIGN AFFAIRS AT PARIS, TO LORD GRENVILLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="189_talleyrand_minister_of_foreign_affairs_at_paris_to_lord_grenville" data-title="TALLEYRAND, MINISTER OF FOREIGN AFFAIRS AT PARIS, TO LORD GRENVILLE" data-chapter="" data-kind="intro" data-tags="concept/honour,concept/hope,archetype/fool,concept/fear,concept/faith,setting/paris,concept/wonder,motif/time,concept/truth,motif/road,concept/beauty,archetype/king"></span>
 
 
 SECRETARY OF STATE IN GREAT BRITAIN FOR FOREIGN AFFAIRS, AUDITOR OF THE  
@@ -1078,7 +1078,7 @@ di far sosta, e riprendere il resto domani.
 
 
 
-<span class="atom-split" data-atom="386_fragment_of_an_ode_on_napoleon" data-title="FRAGMENT OF AN ODE ON NAPOLEON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="386_fragment_of_an_ode_on_napoleon" data-title="FRAGMENT OF AN ODE ON NAPOLEON" data-chapter="" data-kind="intro" data-tags="motif/blood,motif/silence,motif/love,motif/sleep,concept/union"></span>
 
 
 O’erhung with yew, midway the Muses mount  
@@ -1174,7 +1174,7 @@ Carissima! me, pensiero di lui a te tanto caro!
 
 
 
-<span class="atom-split" data-atom="388_translation_of_the_first_strophe_of_pindars_second_olympic" data-title="TRANSLATION OF THE FIRST STROPHE OF PINDAR’S SECOND OLYMPIC" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="388_translation_of_the_first_strophe_of_pindars_second_olympic" data-title="TRANSLATION OF THE FIRST STROPHE OF PINDAR’S SECOND OLYMPIC" data-chapter="" data-kind="intro" data-tags="archetype/hero,motif/city,archetype/shadow,concept/mortality"></span>
 
 
 ‘As nearly as possible word for word.’  
@@ -1240,7 +1240,7 @@ getta sulla sottile nebbia dell’incerto futuro.
 
 
 
-<span class="atom-split" data-atom="395_napoleon" data-title="NAPOLEON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="395_napoleon" data-title="NAPOLEON" data-chapter="" data-kind="intro" data-tags="setting/italy,motif/memory,concept/nature,motif/wind,form/fragment,motif/grave,motif/love,motif/rose,character/nurse,motif/spring,motif/soul,motif/tears"></span>
 
 
 The Sun with gentle beams his rage disguises,  
@@ -1346,7 +1346,7 @@ raccolta P. and D. W., 1877, ii. 373.
 
 
 
-<span class="atom-split" data-atom="400_metrical_experiment_an_experiment_for_a_metre" data-title="METRICAL EXPERIMENT: AN EXPERIMENT FOR A METRE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="400_metrical_experiment_an_experiment_for_a_metre" data-title="METRICAL EXPERIMENT: AN EXPERIMENT FOR A METRE" data-chapter="" data-kind="intro" data-tags="concept/freedom,motif/stars,concept/nature"></span>
 
 
 I heard a voice pealing loud triumph to-day:  
@@ -1390,7 +1390,7 @@ per la sua profondità, per la sua altezza, la [[concepts/nature|Natura]] giura 
 
 
 
-<span class="atom-split" data-atom="418_fulke_greville_lord_brooke" data-title="FULKE GREVILLE: LORD BROOKE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="418_fulke_greville_lord_brooke" data-title="FULKE GREVILLE: LORD BROOKE" data-chapter="" data-kind="intro" data-tags="motif/flowers,form/aphorism,character/macbeth,form/sonnet,concept/honour,concept/wonder,archetype/king"></span>
 
 
 God and the World they worship still together,  
@@ -1494,7 +1494,7 @@ Athenæum, 25 aprile 1903, p. 531.
 
 
 
-<span class="atom-split" data-atom="427_samuel_daniel" data-title="SAMUEL DANIEL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="427_samuel_daniel" data-title="SAMUEL DANIEL" data-chapter="" data-kind="intro" data-tags="concept/truth,archetype/king,form/essay"></span>
 
 
 EPISTLE TO SIR THOMAS EGERTON, KNIGHT  

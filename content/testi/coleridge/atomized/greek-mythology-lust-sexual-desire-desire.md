@@ -16,7 +16,7 @@ AN ODE IN THE MANNER OF ANACREON · KISSES · IMITATED FROM THE WELSH · THE KIS
 
 
 
-<span class="atom-split" data-atom="034_an_ode_in_the_manner_of_anacreon" data-title="AN ODE IN THE MANNER OF ANACREON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="034_an_ode_in_the_manner_of_anacreon" data-title="AN ODE IN THE MANNER OF ANACREON" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/love"></span>
 
 
 As late, in wreaths, gay [[motifs/flowers|flowers]] I bound,  
@@ -44,7 +44,7 @@ sbattere le ali dentro il mio petto!
 
 
 
-<span class="atom-split" data-atom="044_kisses" data-title="KISSES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="044_kisses" data-title="KISSES" data-chapter="" data-kind="intro" data-tags="motif/love,concept/faith,motif/dreams,concept/hope"></span>
 
 
 Cupid, if storying Legends tell aright,  
@@ -92,7 +92,7 @@ e alitò il resto sulle labbra più belle di Sara.
 
 
 
-<span class="atom-split" data-atom="054_imitated_from_the_welsh" data-title="IMITATED FROM THE WELSH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="054_imitated_from_the_welsh" data-title="IMITATED FROM THE WELSH" data-chapter="" data-kind="intro" data-tags="archetype/lover"></span>
 
 
 If while my passion I impart,  
@@ -120,7 +120,7 @@ che vorrebbe scoprire.
 
 
 
-<span class="atom-split" data-atom="063_the_kiss" data-title="THE KISS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="063_the_kiss" data-title="THE KISS" data-chapter="" data-kind="intro" data-tags="motif/rose,motif/well,motif/love"></span>
 
 
 One kiss, dear Maid! I said and sigh’d —  
@@ -190,7 +190,7 @@ la dolce violenza della Gioia.
 
 
 
-<span class="atom-split" data-atom="066_to_miss_brunton" data-title="TO MISS BRUNTON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="066_to_miss_brunton" data-title="TO MISS BRUNTON" data-chapter="" data-kind="intro" data-tags="form/translation,archetype/child"></span>
 
 
 WITH THE PRECEDING [[forms/translation|TRANSLATION]]  
@@ -228,7 +228,7 @@ anch'io ho la mia Brunton.’
 
 
 
-<span class="atom-split" data-atom="106_the_silver_thimble" data-title="THE SILVER THIMBLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="106_the_silver_thimble" data-title="THE SILVER THIMBLE" data-chapter="" data-kind="intro" data-tags="motif/birds,concept/hope,motif/well,concept/self,motif/time,motif/grave,motif/tears,archetype/prophet,form/hymn"></span>
 
 
 THE PRODUCTION OF A YOUNG LADY, ADDRESSED TO THE AUTHOR OF THE POEMS ALLUDED TO IN THE PRECEDING EPISTLE  
@@ -378,7 +378,7 @@ SARA.
 
 
 
-<span class="atom-split" data-atom="163_catullian_hendecasyllables" data-title="CATULLIAN HENDECASYLLABLES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="163_catullian_hendecasyllables" data-title="CATULLIAN HENDECASYLLABLES" data-chapter="" data-kind="intro" data-tags="motif/rose,motif/cave,motif/soul"></span>
 
 
 Hear, my belovéd, an old Milesian story! —  
@@ -424,7 +424,7 @@ rabbrividendo d'estasi, le cadeva sul seno.
 
 
 
-<span class="atom-split" data-atom="361_jeux_desprit_my_godmothers_beard" data-title="JEUX D’ESPRIT: MY GODMOTHER’S BEARD" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="361_jeux_desprit_my_godmothers_beard" data-title="JEUX D’ESPRIT: MY GODMOTHER’S BEARD" data-chapter="" data-kind="intro" data-tags="motif/prayer,motif/love,form/epigram"></span>
 
 
 So great the charms of Mrs. Mundy,  
@@ -476,7 +476,7 @@ o al 1831. Prima raccolti nei [[works/poems-(chesterton)|Poems]] di Coleridge, 1
 
 
 
-<span class="atom-split" data-atom="367_the_wills_of_the_wisp" data-title="THE WILLS OF THE WISP" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="367_the_wills_of_the_wisp" data-title="THE WILLS OF THE WISP" data-chapter="" data-kind="intro" data-tags="character/witch,motif/ghosts"></span>
 
 
 A SAPPHIC  
@@ -510,7 +510,7 @@ and D. W., 1877, ii. 169.
 
 
 
-<span class="atom-split" data-atom="433_milesisches_mährchen" data-title="MILESISCHES MÄHRCHEN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="433_milesisches_mährchen" data-title="MILESISCHES MÄHRCHEN" data-chapter="" data-kind="intro" data-tags="form/translation"></span>
 
 
 Ein milesisches Mährchen, Adonide:  

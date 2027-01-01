@@ -16,7 +16,7 @@ SONNET: ON QUITTING SCHOOL FOR COLLEGE · TO AN INFANT · SONNET: TO A FRIEND WH
 
 
 
-<span class="atom-split" data-atom="030_sonnet_on_quitting_school_for_college" data-title="SONNET: ON QUITTING SCHOOL FOR COLLEGE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="030_sonnet_on_quitting_school_for_college" data-title="SONNET: ON QUITTING SCHOOL FOR COLLEGE" data-chapter="" data-kind="intro" data-tags="concept/hope,concept/guilt,concept/wonder,motif/childhood,motif/tears"></span>
 
 
 Farewell parental scenes! a sad farewell!  
@@ -56,7 +56,7 @@ mescolò le sue [[motifs/tears|lacrime]] con quelle di lei — la mia Madre vedo
 
 
 
-<span class="atom-split" data-atom="096_to_an_infant" data-title="TO AN INFANT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="096_to_an_infant" data-title="TO AN INFANT" data-chapter="" data-kind="intro" data-tags="motif/tears,motif/pain,motif/fire,motif/desire,concept/friendship,motif/mirror,concept/faith,character/nurse"></span>
 
 
 Ah! cease thy [[motifs/tears|tears]] and sobs, my little Life!  
@@ -120,7 +120,7 @@ mite [[characters/nurse|nutrice]] delle anime per la loro lunga Infanzia!
 
 
 
-<span class="atom-split" data-atom="120_sonnet_to_a_friend_who_asked_how_i_felt_when_the_nurse_first_presented_my_infant" data-title="SONNET: TO A FRIEND WHO ASKED, HOW I FELT WHEN THE NURSE FIRST PRESENTED MY INFANT TO ME" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="120_sonnet_to_a_friend_who_asked_how_i_felt_when_the_nurse_first_presented_my_infant" data-title="SONNET: TO A FRIEND WHO ASKED, HOW I FELT WHEN THE NURSE FIRST PRESENTED MY INFANT TO ME" data-chapter="" data-kind="intro" data-tags="archetype/child,concept/fear"></span>
 
 
 Charles! my slow heart was only sad, when first  
@@ -160,7 +160,7 @@ e più cara mi fu la madre per il [[archetypes/child|bambino]].
 
 
 
-<span class="atom-split" data-atom="132_on_the_christening_of_a_friends_child" data-title="ON THE CHRISTENING OF A FRIEND’S CHILD" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="132_on_the_christening_of_a_friends_child" data-title="ON THE CHRISTENING OF A FRIEND’S CHILD" data-chapter="" data-kind="intro" data-tags="motif/prayer,motif/love,archetype/child,motif/death,motif/rose,motif/summer,concept/pride,motif/autumn"></span>
 
 
 This day among the faithful plac’d  
@@ -252,7 +252,7 @@ altro e il medesimo!   40
 
 
 
-<span class="atom-split" data-atom="146_frost_at_midnight" data-title="FROST AT MIDNIGHT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="146_frost_at_midnight" data-title="FROST AT MIDNIGHT" data-chapter="" data-kind="intro" data-tags="motif/frost,motif/wind,concept/solitude,motif/hill,motif/dreams,motif/fire,concept/nature,motif/mirror,motif/bells,motif/sleep,motif/city,motif/stars"></span>
 
 
 The [[motifs/frost|Frost]] performs its secret ministry,  
@@ -414,7 +414,7 @@ Febbraio 1798.
 
 
 
-<span class="atom-split" data-atom="229_a_childs_evening_prayer" data-title="A CHILD’S EVENING PRAYER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="229_a_childs_evening_prayer" data-title="A CHILD’S EVENING PRAYER" data-chapter="" data-kind="intro" data-tags="concept/hope,motif/love,archetype/innocent,motif/sleep"></span>
 
 
 Ere on my bed my limbs I lay,  
@@ -458,7 +458,7 @@ destarmi al tuo giorno eterno! Amen.
 
 
 
-<span class="atom-split" data-atom="230_metrical_feet" data-title="METRICAL FEET" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="230_metrical_feet" data-title="METRICAL FEET" data-chapter="" data-kind="intro" data-tags="archetype/innocent,motif/water,motif/crown,motif/love,archetype/child"></span>
 
 
 LESSON FOR A BOY  
@@ -510,7 +510,7 @@ vedresti un uomo che t'ami quanto il tuo affezionato S. T. COLERIDGE.
 
 
 
-<span class="atom-split" data-atom="376_to_baby_bates" data-title="TO BABY BATES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="376_to_baby_bates" data-title="TO BABY BATES" data-chapter="" data-kind="intro" data-tags="motif/love,concept/mercy"></span>
 
 
 You come from o’er the waters,  
@@ -562,7 +562,7 @@ Q. 4th Series, i. 469.
 
 
 
-<span class="atom-split" data-atom="377_to_a_child" data-title="TO A CHILD" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="377_to_a_child" data-title="TO A CHILD" data-chapter="" data-kind="intro" data-tags="character/queen"></span>
 
 
 Little Miss Fanny,  

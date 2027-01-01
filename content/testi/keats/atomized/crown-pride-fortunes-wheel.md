@@ -16,7 +16,7 @@ SPECIMEN OF AN INDUCTION TO A POEM · CALIDORE · TO KOSCIUSKO · Sonnet on Peac
 
 
 
-<span class="atom-split" data-atom="001_specimen_of_an_induction_to_a_poem" data-title="SPECIMEN OF AN INDUCTION TO A POEM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001_specimen_of_an_induction_to_a_poem" data-title="SPECIMEN OF AN INDUCTION TO A POEM" data-chapter="" data-kind="intro" data-tags="concept/wonder,motif/tears,concept/self,motif/fire,motif/stars,motif/dance,motif/prayer,concept/hope,motif/flowers"></span>
 
 
 Lo! I must tell a tale of chivalry;  
@@ -92,7 +92,7 @@ Clear streams, smooth lakes, and overlooking towers.
 
 
 
-<span class="atom-split" data-atom="002_calidore" data-title="CALIDORE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="002_calidore" data-title="CALIDORE" data-chapter="" data-kind="intro" data-tags="form/fragment,concept/beauty,motif/well,motif/swallow,motif/water,setting/mountains,concept/nature,motif/cross,motif/leaves,motif/flowers,motif/nightingale,setting/castle"></span>
 
 
 A [[forms/fragment|Fragment]].  
@@ -273,7 +273,7 @@ Sweet be their [[motifs/sleep|sleep]]. * * * * * * * * *
 
 
 
-<span class="atom-split" data-atom="027_to_kosciusko" data-title="TO KOSCIUSKO" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="027_to_kosciusko" data-title="TO KOSCIUSKO" data-chapter="" data-kind="intro" data-tags="form/hymn"></span>
 
 
 Good Kosciusko, thy great name alone  
@@ -294,7 +294,7 @@ To a loud [[forms/hymn|hymn]], that sounds far, far away
 
 
 
-<span class="atom-split" data-atom="044_sonnet_on_peace" data-title="Sonnet on Peace" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="044_sonnet_on_peace" data-title="Sonnet on Peace" data-chapter="" data-kind="intro" data-tags="motif/chains"></span>
 
 
 O Peace! and dost thou with thy presence bless  
@@ -315,7 +315,7 @@ So with the horrors past thou’lt win thy happier fate!
 
 
 
-<span class="atom-split" data-atom="049_to_a_young_lady_who_sent_me_a_laurel_crown" data-title="To a Young Lady who Sent Me a Laurel Crown" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="049_to_a_young_lady_who_sent_me_a_laurel_crown" data-title="To a Young Lady who Sent Me a Laurel Crown" data-chapter="" data-kind="intro" data-tags="concept/fear,motif/stars,character/apollo,motif/leaves,motif/crown"></span>
 
 
 Fresh morning gusts have blown away all [[concepts/fear|fear]]  
@@ -336,7 +336,7 @@ Yet would I kneel and kiss thy gentle hand!
 
 
 
-<span class="atom-split" data-atom="050_on_receiving_a_laurel_crown_from_leigh_hunt" data-title="On Receiving a Laurel Crown from Leigh Hunt" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="050_on_receiving_a_laurel_crown_from_leigh_hunt" data-title="On Receiving a Laurel Crown from Leigh Hunt" data-chapter="" data-kind="intro" data-tags="motif/pain,motif/time"></span>
 
 
 Minutes are flying swiftly, and as yet  
@@ -357,7 +357,7 @@ Of all the many glories that may be.
 
 
 
-<span class="atom-split" data-atom="052_hymn_to_apollo" data-title="Hymn to Apollo" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="052_hymn_to_apollo" data-title="Hymn to Apollo" data-chapter="" data-kind="intro" data-tags="motif/fire,motif/death,character/apollo,motif/summer,concept/honour"></span>
 
 
 God of the golden bow,  
@@ -404,7 +404,7 @@ O Delphic [[characters/apollo|Apollo]]!
 
 
 
-<span class="atom-split" data-atom="144_king_stephen" data-title="King Stephen" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="144_king_stephen" data-title="King Stephen" data-chapter="" data-kind="intro" data-tags="archetype/king,form/fragment,concept/pride,concept/honour,motif/well,motif/death,motif/horse,archetype/usurper,character/queen,character/lincoln,motif/city,motif/silence"></span>
 
 
 [[archetypes/king|KING]] STEPHEN

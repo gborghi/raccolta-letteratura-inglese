@@ -16,7 +16,7 @@ DURA NAVIS · THE NOSE · TO THE AUTHOR OF ‘THE ROBBERS’ · LA FAYETTE · ON
 
 
 
-<span class="atom-split" data-atom="001_dura_navis" data-title="DURA NAVIS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001_dura_navis" data-title="DURA NAVIS" data-chapter="" data-kind="intro" data-tags="motif/storm,topos/double,archetype/monster,motif/grave,motif/blood,motif/fire,concept/suffering,concept/hope,concept/fear,motif/home,motif/pain,motif/love"></span>
 
 
 To tempt the dangerous deep, too venturous youth,  
@@ -156,7 +156,7 @@ e indorerà di raggi lucentissimi la sera della tua Vita.
 
 
 
-<span class="atom-split" data-atom="007_the_nose" data-title="THE NOSE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="007_the_nose" data-title="THE NOSE" data-chapter="" data-kind="intro" data-tags="character/prometheus,motif/fire,concept/wonder,motif/rose,motif/night,character/satan,concept/madness,concept/body"></span>
 
 
 Ye souls unus’d to lofty verse  
@@ -248,7 +248,7 @@ perisco nella vampa mentre la vampa ammiro.   40
 
 
 
-<span class="atom-split" data-atom="075_to_the_author_of_the_robbers" data-title="TO THE AUTHOR OF ‘THE ROBBERS’" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="075_to_the_author_of_the_robbers" data-title="TO THE AUTHOR OF ‘THE ROBBERS’" data-chapter="" data-kind="intro" data-tags="motif/time"></span>
 
 
 Schiller! that hour I would have wish’d to die,  
@@ -288,7 +288,7 @@ poi piangerei forte in una selvaggia estasi!
 
 
 
-<span class="atom-split" data-atom="085_la_fayette" data-title="LA FAYETTE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="085_la_fayette" data-title="LA FAYETTE" data-chapter="" data-kind="intro" data-tags="character/chorus,archetype/lover,concept/freedom,motif/night,concept/slavery"></span>
 
 
 As when far off the warbled strains are heard  
@@ -328,7 +328,7 @@ e gli spettri della [[concepts/slavery|Schiavitù]] stridono e svaniscono al rag
 
 
 
-<span class="atom-split" data-atom="166_on_a_cataract_from_a_cavern_near_the_summit_of_a_mountain_precipice_strophe" data-title="ON A CATARACT FROM A CAVERN NEAR THE SUMMIT OF A MOUNTAIN PRECIPICE: STROPHE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="166_on_a_cataract_from_a_cavern_near_the_summit_of_a_mountain_precipice_strophe" data-title="ON A CATARACT FROM A CAVERN NEAR THE SUMMIT OF A MOUNTAIN PRECIPICE: STROPHE" data-chapter="" data-kind="intro" data-tags="motif/dawn,motif/noon"></span>
 
 
 Unperishing youth!  
@@ -372,7 +372,7 @@ possa nascere in un santo crepuscolo!
 
 
 
-<span class="atom-split" data-atom="175_lines_written_in_the_album_at_elbingerode_in_the_hartz_forest" data-title="LINES WRITTEN IN THE ALBUM AT ELBINGERODE, IN THE HARTZ FOREST" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="175_lines_written_in_the_album_at_elbingerode_in_the_hartz_forest" data-title="LINES WRITTEN IN THE ALBUM AT ELBINGERODE, IN THE HARTZ FOREST" data-chapter="" data-kind="intro" data-tags="concept/history,archetype/child,motif/love,character/queen,concept/longing,motif/tears,concept/doubt,motif/home"></span>
 
 
 I stood on Brocken’s sovran height, and saw  
@@ -464,7 +464,7 @@ Egli stesso nostro Padre, e il Mondo nostra [[motifs/home|Casa]].
 
 
 
-<span class="atom-split" data-atom="192_a_thought_suggested_by_a_view_of_saddleback_in_cumberland" data-title="A THOUGHT SUGGESTED BY A VIEW OF SADDLEBACK IN CUMBERLAND" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="192_a_thought_suggested_by_a_view_of_saddleback_in_cumberland" data-title="A THOUGHT SUGGESTED BY A VIEW OF SADDLEBACK IN CUMBERLAND" data-chapter="" data-kind="intro" data-tags="motif/moon"></span>
 
 
 On stern Blencartha’s perilous height  
@@ -494,7 +494,7 @@ Le cose che cercano la terra, che pieno di rumore e tumulto!
 
 
 
-<span class="atom-split" data-atom="195_a_stranger_minstrel" data-title="A STRANGER MINSTREL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="195_a_stranger_minstrel" data-title="A STRANGER MINSTREL" data-chapter="" data-kind="intro" data-tags="motif/death,motif/soul,concept/nature,motif/rose,motif/sleep,motif/love,motif/tears,concept/mortality,motif/moon,motif/wind,concept/honour,concept/sublime"></span>
 
 
 WRITTEN TO MRS. ROBINSON, A FEW WEEKS BEFORE HER [[motifs/death|DEATH]]  
@@ -652,7 +652,7 @@ Novembre 1800.
 
 
 
-<span class="atom-split" data-atom="200_on_revisiting_the_sea-shore_after_long_absence_under_strong_medical_recommendati" data-title="ON REVISITING THE SEA-SHORE AFTER LONG ABSENCE, UNDER STRONG MEDICAL RECOMMENDATION NOT TO BATHE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="200_on_revisiting_the_sea-shore_after_long_absence_under_strong_medical_recommendati" data-title="ON REVISITING THE SEA-SHORE AFTER LONG ABSENCE, UNDER STRONG MEDICAL RECOMMENDATION NOT TO BATHE" data-chapter="" data-kind="intro" data-tags="motif/death,motif/soul,concept/nature,concept/sublime,motif/dreams,archetype/shadow,motif/love"></span>
 
 
 God be with thee, gladsome Ocean!  
@@ -712,7 +712,7 @@ Agosto 1801.
 
 
 
-<span class="atom-split" data-atom="224_a_sunset" data-title="A SUNSET" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="224_a_sunset" data-title="A SUNSET" data-chapter="" data-kind="intro" data-tags="motif/moon,motif/fire,motif/soul"></span>
 
 
 Upon the mountain’s edge with light touch resting,  
@@ -750,7 +750,7 @@ e profonda la caverna della fonte mormora.
 
 
 
-<span class="atom-split" data-atom="252_to_a_lady_with_falconers_shipwreck" data-title="TO A LADY WITH FALCONER’S SHIPWRECK" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="252_to_a_lady_with_falconers_shipwreck" data-title="TO A LADY WITH FALCONER’S SHIPWRECK" data-chapter="" data-kind="intro" data-tags="motif/dreams,motif/cave,motif/death,motif/love,motif/memory,concept/friendship"></span>
 
 
 Ah! not by Cam or Isis, famous streams,  
@@ -818,7 +818,7 @@ una lacrima per Falconer, ti ricorderai di me.
 
 
 
-<span class="atom-split" data-atom="277_reflection_on_the_above" data-title="REFLECTION ON THE ABOVE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="277_reflection_on_the_above" data-title="REFLECTION ON THE ABOVE" data-chapter="" data-kind="intro" data-tags="motif/soul,concept/hope,motif/spring,concept/fear,motif/death,concept/truth,motif/night,motif/birds,motif/dawn,motif/noon"></span>
 
 
 Lynx amid moles! had I stood by thy bed,   5  
@@ -892,7 +892,7 @@ le nebbie e i vapori dipinti del nostro Mattino.   35
 
 
 
-<span class="atom-split" data-atom="355_poem_upon_nothing" data-title="POEM UPON NOTHING" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="355_poem_upon_nothing" data-title="POEM UPON NOTHING" data-chapter="" data-kind="intro" data-tags="character/bertram,motif/time"></span>
 
 
 On nothing, Fanny, shall I write?  
@@ -920,7 +920,7 @@ Ora raccolta per la prima [[motifs/time|volta]].
 
 
 
-<span class="atom-split" data-atom="368_to_captain_findlay" data-title="TO CAPTAIN FINDLAY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="368_to_captain_findlay" data-title="TO CAPTAIN FINDLAY" data-chapter="" data-kind="intro" data-tags="motif/wind,character/speed,motif/well,motif/night"></span>
 
 
 When the squalls were flitting and fleering  
@@ -976,7 +976,7 @@ a vedere.’ ‘[[motifs/well|Ebbene]], abbiamo finalmente un [[motifs/wind|vent
 
 
 
-<span class="atom-split" data-atom="392_the_netherlands" data-title="THE NETHERLANDS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="392_the_netherlands" data-title="THE NETHERLANDS" data-chapter="" data-kind="intro" data-tags="motif/water"></span>
 
 
 [[motifs/water|Water]] and windmills, greenness, Islets green; —  

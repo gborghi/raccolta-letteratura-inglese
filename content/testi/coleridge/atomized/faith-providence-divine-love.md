@@ -16,7 +16,7 @@ ANTHEM FOR THE CHILDREN OF CHRIST’S HOSPITAL · PROGRESS OF VICE · MORIENTI S
 
 
 
-<span class="atom-split" data-atom="004_anthem_for_the_children_of_christs_hospital" data-title="ANTHEM FOR THE CHILDREN OF CHRIST’S HOSPITAL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="004_anthem_for_the_children_of_christs_hospital" data-title="ANTHEM FOR THE CHILDREN OF CHRIST’S HOSPITAL" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/tears,motif/prayer,concept/resignation,concept/despair,motif/love,motif/storm"></span>
 
 
 Seraphs! around th’ Eternal’s seat who throng  
@@ -92,7 +92,7 @@ E ogni lieta scena parrà più chiara per la [[motifs/storm|tempesta]]!
 
 
 
-<span class="atom-split" data-atom="011_progress_of_vice" data-title="PROGRESS OF VICE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="011_progress_of_vice" data-title="PROGRESS OF VICE" data-chapter="" data-kind="intro" data-tags="concept/truth,concept/pride,motif/soul,motif/memory,concept/fear,motif/dance,concept/conscience"></span>
 
 
 [Nemo repente turpissimus]  
@@ -154,7 +154,7 @@ Ah! chiudi la scena — ah! chiudila — ché terribile è la vista.
 
 
 
-<span class="atom-split" data-atom="061_morienti_superstes" data-title="MORIENTI SUPERSTES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="061_morienti_superstes" data-title="MORIENTI SUPERSTES" data-chapter="" data-kind="intro" data-tags="motif/love,motif/silence"></span>
 
 
 Yet art thou happier far than she  
@@ -182,7 +182,7 @@ Nessun passero cade a terra.
 
 
 
-<span class="atom-split" data-atom="080_o_i_have_wakd_at_midnight_and_have_wept" data-title="O! I HAVE WAK’D AT MIDNIGHT, AND HAVE WEPT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="080_o_i_have_wakd_at_midnight_and_have_wept" data-title="O! I HAVE WAK’D AT MIDNIGHT, AND HAVE WEPT" data-chapter="" data-kind="intro" data-tags="concept/hope,motif/soul,motif/love"></span>
 
 
 O! I have wak’d at midnight, and have wept,  
@@ -224,7 +224,7 @@ E lodarlo Benigno con la Gioia d’un Fratello!
 
 
 
-<span class="atom-split" data-atom="098_pity" data-title="PITY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="098_pity" data-title="PITY" data-chapter="" data-kind="intro" data-tags="concept/mercy,archetype/child,concept/pride"></span>
 
 
 Sweet [[concepts/mercy|Mercy]]! how my very heart has bled  
@@ -264,7 +264,7 @@ E li chiamò Amici, e sanò le loro piaghe fetide!
 
 
 
-<span class="atom-split" data-atom="118_sonnet_on_receiving_a_letter_informing_me_of_the_birth_of_a_son" data-title="SONNET: ON RECEIVING A LETTER INFORMING ME OF THE BIRTH OF A SON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="118_sonnet_on_receiving_a_letter_informing_me_of_the_birth_of_a_son" data-title="SONNET: ON RECEIVING A LETTER INFORMING ME OF THE BIRTH OF A SON" data-chapter="" data-kind="intro" data-tags="motif/silence,motif/tears,archetype/lover,archetype/child"></span>
 
 
 When they did greet me father, sudden awe  
@@ -304,7 +304,7 @@ Ed egli rinasca, [[archetypes/child|figlio]] di Dio.
 
 
 
-<span class="atom-split" data-atom="127_thousand_human_beings_men_women_and_children_murdered_in_cold_blood" data-title="THOUSAND HUMAN BEINGS, MEN, WOMEN, AND CHILDREN, MURDERED IN COLD BLOOD," data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="127_thousand_human_beings_men_women_and_children_murdered_in_cold_blood" data-title="THOUSAND HUMAN BEINGS, MEN, WOMEN, AND CHILDREN, MURDERED IN COLD BLOOD," data-chapter="" data-kind="intro" data-tags="concept/ambition,archetype/king,concept/suffering,concept/providence,motif/blood,concept/pride,setting/egypt,motif/chains,motif/stars,motif/wind,concept/poverty,concept/nature"></span>
 
 
 for no other crime than that their garrison had defended the place with
@@ -672,7 +672,7 @@ Purificata dalla [[concepts/fear|Paura]] offuscante, e dall’Angoscia debole e 
 
 
 
-<span class="atom-split" data-atom="156_the_wanderings_of_cain" data-title="THE WANDERINGS OF CAIN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="156_the_wanderings_of_cain" data-title="THE WANDERINGS OF CAIN" data-chapter="" data-kind="intro" data-tags="motif/night,motif/death,character/speed,character/ancient_mariner,motif/memory,motif/leaves,motif/moon,motif/flowers,archetype/child,character/cain,form/fragment,concept/truth"></span>
 
 
 PREFATORY NOTE  
@@ -824,7 +824,7 @@ S. T. COLERIDGE (1828).
 
 
 
-<span class="atom-split" data-atom="162_translation_of_a_passage_in_ottfrieds_metrical_paraphrase_of_the_gospel" data-title="TRANSLATION OF A PASSAGE IN OTTFRIED’S METRICAL PARAPHRASE OF THE GOSPEL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="162_translation_of_a_passage_in_ottfrieds_metrical_paraphrase_of_the_gospel" data-title="TRANSLATION OF A PASSAGE IN OTTFRIED’S METRICAL PARAPHRASE OF THE GOSPEL" data-chapter="" data-kind="intro" data-tags="motif/time,form/translation,motif/love,motif/night"></span>
 
 
 [This paraphrase, written about the [[motifs/time|time]] of Charlemagne, is by no means  
@@ -906,7 +906,7 @@ Per noi ella partorì il Signore celeste!   25
 
 
 
-<span class="atom-split" data-atom="182_hexameters_paraphrase_of_psalm_xlvi" data-title="HEXAMETERS: PARAPHRASE OF PSALM XLVI" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="182_hexameters_paraphrase_of_psalm_xlvi" data-title="HEXAMETERS: PARAPHRASE OF PSALM XLVI" data-chapter="" data-kind="intro" data-tags="motif/river,motif/city"></span>
 
 
 GMd -s omr Strngth nd omr Rfmge: threfOre w+ll w nOt trmbl,  
@@ -942,7 +942,7 @@ Alleluia! l’Eterno è con noi, il Dio dei nostri Padri!
 
 
 
-<span class="atom-split" data-atom="187_a_christmas_carol" data-title="A CHRISTMAS CAROL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="187_a_christmas_carol" data-title="A CHRISTMAS CAROL" data-chapter="" data-kind="intro" data-tags="motif/night,motif/rose,motif/summer,motif/soul,motif/love,archetype/king,archetype/hero,motif/spring,concept/guilt,motif/tears,archetype/child,concept/beauty"></span>
 
 
 I  
@@ -1068,7 +1068,7 @@ Pace, Pace in Terra! il Principe della Pace è nato.’
 
 
 
-<span class="atom-split" data-atom="211_reply_to_the_above" data-title="REPLY TO THE ABOVE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="211_reply_to_the_above" data-title="REPLY TO THE ABOVE" data-chapter="" data-kind="intro" data-tags="concept/greatness,motif/love,motif/night,motif/death"></span>
 
 
 For shame, dear friend, renounce this canting strain!  
@@ -1100,7 +1100,7 @@ SE STESSO, il suo CREATORE, e l’ANGELO [[motifs/death|MORTE]]!
 
 
 
-<span class="atom-split" data-atom="226_the_blossoming_of_the_solitary_date-tree" data-title="THE BLOSSOMING OF THE SOLITARY DATE-TREE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="226_the_blossoming_of_the_solitary_date-tree" data-title="THE BLOSSOMING OF THE SOLITARY DATE-TREE" data-chapter="" data-kind="intro" data-tags="setting/venice,archetype/usurper,motif/dust,character/satan,concept/guilt,motif/soul,motif/garden,motif/memory,motif/time,motif/frost,concept/imagination,archetype/child"></span>
 
 
 A LAMENT  
@@ -1300,7 +1300,7 @@ Perché fui fatto per l’[[motifs/love|Amore]] e l’[[motifs/love|Amore]] mi f
 
 
 
-<span class="atom-split" data-atom="228_the_rash_conjurer" data-title="THE RASH CONJURER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="228_the_rash_conjurer" data-title="THE RASH CONJURER" data-chapter="" data-kind="intro" data-tags="concept/hope,character/christ,motif/lamb,character/lucifer,motif/fire"></span>
 
 
 Strong spirit-bidding sounds!  
@@ -1440,7 +1440,7 @@ Catholicus.
 
 
 
-<span class="atom-split" data-atom="242_the_virgins_cradle-hymn" data-title="THE VIRGIN’S CRADLE-HYMN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="242_the_virgins_cradle-hymn" data-title="THE VIRGIN’S CRADLE-HYMN" data-chapter="" data-kind="intro" data-tags="setting/germany"></span>
 
 
 COPIED FROM A PRINT OF THE VIRGIN IN A ROMAN CATHOLIC VILLAGE IN [[settings/germany|GERMANY]]  
@@ -1464,7 +1464,7 @@ Blande, veni, somnule.
 
 
 
-<span class="atom-split" data-atom="248_time_real_and_imaginary" data-title="TIME, REAL AND IMAGINARY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="248_time_real_and_imaginary" data-title="TIME, REAL AND IMAGINARY" data-chapter="" data-kind="intro" data-tags="form/allegory"></span>
 
 
 AN [[forms/allegory|ALLEGORY]]  
@@ -1500,7 +1500,7 @@ E non sa se sia primo o ultimo.
 
 
 
-<span class="atom-split" data-atom="251_a_hymn" data-title="A HYMN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="251_a_hymn" data-title="A HYMN" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/love,concept/fear,motif/spring,archetype/shadow"></span>
 
 
 My Maker! of thy power the trace  
@@ -1552,7 +1552,7 @@ dove solo cade la tua [[archetypes/shadow|Ombra]], il Dolore non può essere! �
 
 
 
-<span class="atom-split" data-atom="256_faith_hope_and_charity_from_the_italian_of_guarini" data-title="FAITH, HOPE, AND CHARITY FROM THE ITALIAN OF GUARINI" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="256_faith_hope_and_charity_from_the_italian_of_guarini" data-title="FAITH, HOPE, AND CHARITY FROM THE ITALIAN OF GUARINI" data-chapter="" data-kind="intro" data-tags="concept/faith,concept/charity,concept/hope,motif/soul,motif/love,motif/time"></span>
 
 
 [[concepts/faith|FAITH]]  
@@ -1652,7 +1652,7 @@ canteranno come Cherubini alati.
 
 
 
-<span class="atom-split" data-atom="263_the_tears_of_a_grateful_people" data-title="THE TEARS OF A GRATEFUL PEOPLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="263_the_tears_of_a_grateful_people" data-title="THE TEARS OF A GRATEFUL PEOPLE" data-chapter="" data-kind="intro" data-tags="form/dirge,form/hymn,archetype/king,motif/memory,motif/pain,concept/fear,motif/soul,motif/death,motif/crown,motif/desire,motif/moon,motif/stars"></span>
 
 
 A Hebrew [[forms/dirge|Dirge]] and [[forms/hymn|Hymn]], chaunted in the Great Synagogue. St. James’ pl.  
@@ -1890,7 +1890,7 @@ Signore, ascoltaci! ti supplichiamo!    105
 
 
 
-<span class="atom-split" data-atom="269_a_dialogue_between_poet_and_friend" data-title="A DIALOGUE BETWEEN POET AND FRIEND" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="269_a_dialogue_between_poet_and_friend" data-title="A DIALOGUE BETWEEN POET AND FRIEND" data-chapter="" data-kind="intro" data-tags="motif/ghosts,concept/faith,concept/guilt,character/queen,motif/leaves,motif/well,motif/blood,form/parable,motif/cross,motif/love"></span>
 
 
 FOUND WRITTEN ON THE BLANK LEAF AT THE BEGINNING OF BUTLER’S ‘BOOK OF THE CHURCH’ (1825)  
@@ -2056,7 +2056,7 @@ e solo l’elsa e il moncone restano.
 
 
 
-<span class="atom-split" data-atom="273_the_pang_more_sharp_than_all_an_allegory" data-title="THE PANG MORE SHARP THAN ALL: AN ALLEGORY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="273_the_pang_more_sharp_than_all_an_allegory" data-title="THE PANG MORE SHARP THAN ALL: AN ALLEGORY" data-chapter="" data-kind="intro" data-tags="concept/hope,archetype/child,archetype/pilgrim,setting/court,motif/home,archetype/innocent,motif/snow,motif/well,motif/night,concept/faith,motif/love"></span>
 
 
 I  
@@ -2194,7 +2194,7 @@ Oh peggio di tutto! Oh fitta sopra ogni fitta
 
 
 
-<span class="atom-split" data-atom="287_love_hope_and_patience_in_education" data-title="LOVE, HOPE, AND PATIENCE IN EDUCATION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="287_love_hope_and_patience_in_education" data-title="LOVE, HOPE, AND PATIENCE IN EDUCATION" data-chapter="" data-kind="intro" data-tags="motif/childhood,motif/love,concept/hope,concept/education,motif/snow,motif/soul"></span>
 
 
 O’er wayward [[motifs/childhood|childhood]] would’st thou hold firm rule,  
@@ -2258,7 +2258,7 @@ e sostenendo entrambe fa il lavoro d’entrambe.
 
 
 
-<span class="atom-split" data-atom="299_forbearance" data-title="FORBEARANCE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="299_forbearance" data-title="FORBEARANCE" data-chapter="" data-kind="intro" data-tags="concept/fear,concept/self,motif/ship,concept/pride"></span>
 
 
 Beareth all things. — 1 COR. xiii. 7.  
@@ -2304,7 +2304,7 @@ dagli il legno marcio per il suo disturbo!
 
 
 
-<span class="atom-split" data-atom="303_my_baptismal_birth-day" data-title="MY BAPTISMAL BIRTH-DAY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="303_my_baptismal_birth-day" data-title="MY BAPTISMAL BIRTH-DAY" data-chapter="" data-kind="intro" data-tags="archetype/child,character/christ,concept/fear,motif/death"></span>
 
 
 God’s [[archetypes/child|child]] in [[characters/christ|Christ]] adopted, — [[characters/christ|Christ]] my all, —  
@@ -2344,7 +2344,7 @@ Sì! ma non suo — è la [[motifs/death|Morte]] stessa che là muore.
 
 
 
-<span class="atom-split" data-atom="316_jobs_luck" data-title="JOB’S LUCK" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="316_jobs_luck" data-title="JOB’S LUCK" data-chapter="" data-kind="intro" data-tags="character/satan,form/epigram"></span>
 
 
 Sly Beelzebub took all occasions  
@@ -2408,7 +2408,7 @@ Titolo] The Devil Outwitted M. P.
 
 
 
-<span class="atom-split" data-atom="360_epitaph_of_the_present_year_on_the_monument_of_thomas_fuller" data-title="EPITAPH OF THE PRESENT YEAR ON THE MONUMENT OF THOMAS FULLER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="360_epitaph_of_the_present_year_on_the_monument_of_thomas_fuller" data-title="EPITAPH OF THE PRESENT YEAR ON THE MONUMENT OF THOMAS FULLER" data-chapter="" data-kind="intro" data-tags="concept/original_sin,concept/fear"></span>
 
 
 A Lutheran stout, I hold for Goose-and-Gaundry  
@@ -2442,7 +2442,7 @@ Ora pubblicato per la prima volta da un MS.
 
 
 
-<span class="atom-split" data-atom="380_hymns_moon" data-title="HYMNS — MOON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="380_hymns_moon" data-title="HYMNS — MOON" data-chapter="" data-kind="intro" data-tags="motif/cave,setting/mountains,motif/moon,character/kubla_khan,concept/solitude,motif/soul,motif/love,motif/night,concept/guilt"></span>
 
 
 In a [[motifs/cave|cave]] in the [[settings/mountains|mountains]] of Cashmeer, an image of ice, which  
@@ -2564,7 +2564,7 @@ Pubblicato per la prima volta, Lit. Rem., i. 281.
 
 
 
-<span class="atom-split" data-atom="391_to_edward_irving" data-title="TO EDWARD IRVING" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="391_to_edward_irving" data-title="TO EDWARD IRVING" data-chapter="" data-kind="intro" data-tags="concept/truth,setting/london,motif/love"></span>
 
 
 But you, honored IRVING, are as little disposed as myself to favor  
@@ -2616,7 +2616,7 @@ and D. W., 1877, ii. 367.
 
 
 
-<span class="atom-split" data-atom="410_a_metrical_accident" data-title="A METRICAL ACCIDENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="410_a_metrical_accident" data-title="A METRICAL ACCIDENT" data-chapter="" data-kind="intro" data-tags="archetype/innocent,motif/blood"></span>
 
 
 Curious instance of casual metre and rhyme in a prose narrative (The  
@@ -2654,7 +2654,7 @@ del mio [[motifs/blood|sangue]] [[archetypes/innocent|innocente]]!’     e
 
 
 
-<span class="atom-split" data-atom="429_christopher_harvey_the_synagogue" data-title="CHRISTOPHER HARVEY THE SYNAGOGUE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="429_christopher_harvey_the_synagogue" data-title="CHRISTOPHER HARVEY THE SYNAGOGUE" data-chapter="" data-kind="intro" data-tags="topos/double,motif/well,motif/blood"></span>
 
 
 THE NATIVITY OR CHRISTMAS DAY.  
@@ -2716,7 +2716,7 @@ Harvey, 1874, p. 47.
 
 
 
-<span class="atom-split" data-atom="431_w_l_bowles" data-title="W. L. BOWLES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="431_w_l_bowles" data-title="W. L. BOWLES" data-chapter="" data-kind="intro" data-tags="motif/dust,motif/pain"></span>
 
 
 —— I yet remain  

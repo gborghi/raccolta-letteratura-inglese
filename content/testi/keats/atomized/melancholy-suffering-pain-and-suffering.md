@@ -16,7 +16,7 @@ TO HOPE · THE EVE OF ST. AGNES · On Death · Sonnet to Chatterton · Faery Son
 
 
 
-<span class="atom-split" data-atom="006_to_hope" data-title="TO HOPE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="006_to_hope" data-title="TO HOPE" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/dreams,concept/hope,motif/night,motif/moon,concept/despair,motif/love,motif/pain,concept/honour,concept/pride,concept/freedom,setting/court"></span>
 
 
 When by my solitary hearth I sit,  
@@ -80,7 +80,7 @@ February, 1815.
 
 
 
-<span class="atom-split" data-atom="031_the_eve_of_st_agnes" data-title="THE EVE OF ST. AGNES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="031_the_eve_of_st_agnes" data-title="THE EVE OF ST. AGNES" data-chapter="" data-kind="intro" data-tags="motif/death,motif/prayer,motif/tears,motif/soul,motif/night,concept/pride,motif/cross,motif/love,motif/desire,character/madeline,motif/pain,motif/dreams"></span>
 
 
 St. Agnes’ Eve--Ah, bitter chill it was!  
@@ -509,7 +509,7 @@ For aye unsought for slept among his ashes cold.
 
 
 
-<span class="atom-split" data-atom="041_on_death" data-title="On Death" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="041_on_death" data-title="On Death" data-chapter="" data-kind="intro" data-tags="motif/death,motif/sleep,character/phantom,motif/pain"></span>
 
 
 I  
@@ -527,7 +527,7 @@ His future doom which is but to awake.
 
 
 
-<span class="atom-split" data-atom="046_sonnet_to_chatterton" data-title="Sonnet to Chatterton" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="046_sonnet_to_chatterton" data-title="Sonnet to Chatterton" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/death,motif/night,motif/stars,motif/tears"></span>
 
 
 O Chatterton! how very sad thy fate!  
@@ -548,7 +548,7 @@ From thy fair name, and waters it with [[motifs/tears|tears]].
 
 
 
-<span class="atom-split" data-atom="089_faery_songs" data-title="Faery Songs" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="089_faery_songs" data-title="Faery Songs" data-chapter="" data-kind="intro" data-tags="motif/sleep,motif/white_and_red,form/dirge,motif/death,motif/spring,motif/snow,concept/fear,motif/tears,character/queen"></span>
 
 
 I  
@@ -596,7 +596,7 @@ Alas! poor [[characters/queen|Queen]]!
 
 
 
-<span class="atom-split" data-atom="099_meg_merrilies" data-title="Meg Merrilies" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="099_meg_merrilies" data-title="Meg Merrilies" data-chapter="" data-kind="intro" data-tags="motif/rose,motif/noon,motif/moon,motif/night,character/queen"></span>
 
 
 I  
@@ -646,7 +646,7 @@ She died full long agone!
 
 
 
-<span class="atom-split" data-atom="107_staffa" data-title="Staffa" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="107_staffa" data-title="Staffa" data-chapter="" data-kind="intro" data-tags="concept/wonder,motif/well,setting/cathedral,motif/fire,character/proteus"></span>
 
 
 Not Aladdin magian  
@@ -706,7 +706,7 @@ He dived!
 
 
 
-<span class="atom-split" data-atom="111_a_prophecy_to_george_keats_in_america" data-title="A Prophecy: to George Keats in America" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="111_a_prophecy_to_george_keats_in_america" data-title="A Prophecy: to George Keats in America" data-chapter="" data-kind="intro" data-tags="motif/night,motif/moon,motif/stars,archetype/child,motif/fire,motif/sleep"></span>
 
 
 ’Tis the witching hour of [[motifs/night|night]],  
@@ -792,7 +792,7 @@ Why not live sweetly, as in the green trees?
 
 
 
-<span class="atom-split" data-atom="120_sonnet_why_did_i_laugh_tonight_no_voice_will_tell" data-title="Sonnet: Why did I laugh tonight? No voice will tell" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="120_sonnet_why_did_i_laugh_tonight_no_voice_will_tell" data-title="Sonnet: Why did I laugh tonight? No voice will tell" data-chapter="" data-kind="intro" data-tags="motif/pain,concept/beauty,motif/death"></span>
 
 
 Why did I laugh tonight? No voice will tell:  
@@ -814,7 +814,7 @@ But [[motifs/death|Death]] intenser - [[motifs/death|Death]] is Life’s high me
 
 
 
-<span class="atom-split" data-atom="134_lines_to_fanny" data-title="Lines to Fanny" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="134_lines_to_fanny" data-title="Lines to Fanny" data-chapter="" data-kind="intro" data-tags="character/queen,motif/memory,motif/love,motif/water,motif/flowers,motif/birds,concept/nature,motif/soul,motif/pain"></span>
 
 
 What can I do to drive away  
@@ -884,7 +884,7 @@ To dream of thee!
 
 
 
-<span class="atom-split" data-atom="138_lines_supposed_to_have_been_addressed_to_fanny_brawne" data-title="Lines Supposed to Have Been Addressed to Fanny Brawne" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="138_lines_supposed_to_have_been_addressed_to_fanny_brawne" data-title="Lines Supposed to Have Been Addressed to Fanny Brawne" data-chapter="" data-kind="intro" data-tags="motif/silence,motif/blood,concept/conscience"></span>
 
 
 This living hand, now warm and capable  
@@ -899,7 +899,7 @@ I hold it towards you.
 
 
 
-<span class="atom-split" data-atom="139_bright_star_would_i_were_steadfast_as_thou_art" data-title="Bright star! would I were steadfast as thou art" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="139_bright_star_would_i_were_steadfast_as_thou_art" data-title="Bright star! would I were steadfast as thou art" data-chapter="" data-kind="intro" data-tags="form/sonnet,archetype/lover,motif/night,concept/nature,motif/snow,setting/mountains,motif/love,motif/death"></span>
 
 
 A [[forms/sonnet|sonnet]] written on a blank page in Shakespeare’s [[works/poems-(chesterton)|Poems]], facing ‘A [[archetypes/lover|Lover]]’s Complaint’  

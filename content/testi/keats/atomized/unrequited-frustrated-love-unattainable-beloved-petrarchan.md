@@ -16,7 +16,7 @@ WRITTEN ON THE DAY THAT MR. LEIGH HUNT LEFT PRISON · HOW MANY BARDS GILD THE LA
 
 
 
-<span class="atom-split" data-atom="014_written_on_the_day_that_mr_leigh_hunt_left_prison" data-title="WRITTEN ON THE DAY THAT MR. LEIGH HUNT LEFT PRISON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="014_written_on_the_day_that_mr_leigh_hunt_left_prison" data-title="WRITTEN ON THE DAY THAT MR. LEIGH HUNT LEFT PRISON" data-chapter="" data-kind="intro" data-tags="concept/truth,motif/prison,motif/flowers,histref/milton"></span>
 
 
 What though, for showing [[concepts/truth|truth]] to flatter’d state  
@@ -37,7 +37,7 @@ Took happy flights. Who shall his fame impair
 
 
 
-<span class="atom-split" data-atom="015_how_many_bards_gild_the_lapses_of_time" data-title="HOW MANY BARDS GILD THE LAPSES OF TIME!" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="015_how_many_bards_gild_the_lapses_of_time" data-title="HOW MANY BARDS GILD THE LAPSES OF TIME!" data-chapter="" data-kind="intro" data-tags="motif/time,concept/sublime,motif/birds,motif/leaves"></span>
 
 
 How many bards gild the lapses of [[motifs/time|time]]!  
@@ -58,7 +58,7 @@ That distance of recognizance bereaves,
 
 
 
-<span class="atom-split" data-atom="016_to_a_friend_who_sent_me_some_roses" data-title="TO A FRIEND WHO SENT ME SOME ROSES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="016_to_a_friend_who_sent_me_some_roses" data-title="TO A FRIEND WHO SENT ME SOME ROSES" data-chapter="" data-kind="intro" data-tags="motif/time,concept/nature,motif/rose,motif/summer,character/queen,character/titania,motif/garden,concept/truth"></span>
 
 
 As late I rambled in the happy fields,  
@@ -79,7 +79,7 @@ Soft voices had they, that with tender plea
 
 
 
-<span class="atom-split" data-atom="023_on_leaving_some_friends_at_an_early_hour" data-title="ON LEAVING SOME FRIENDS AT AN EARLY HOUR" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="023_on_leaving_some_friends_at_an_early_hour" data-title="ON LEAVING SOME FRIENDS AT AN EARLY HOUR" data-chapter="" data-kind="intro" data-tags="motif/flowers"></span>
 
 
 Give me a golden pen, and let me lean  
@@ -100,7 +100,7 @@ And full of many wonders of the spheres:
 
 
 
-<span class="atom-split" data-atom="028_happy_is_england_i_could_be_content" data-title="HAPPY IS ENGLAND! I COULD BE CONTENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="028_happy_is_england_i_could_be_content" data-title="HAPPY IS ENGLAND! I COULD BE CONTENT" data-chapter="" data-kind="intro" data-tags="motif/silence,motif/summer"></span>
 
 
 Happy is England! I could be content  
@@ -121,7 +121,7 @@ And float with them about the [[motifs/summer|summer]] waters.
 
 
 
-<span class="atom-split" data-atom="043_fill_for_me_a_brimming_bowl" data-title="Fill for me a brimming bowl" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="043_fill_for_me_a_brimming_bowl" data-title="Fill for me a brimming bowl" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/snow,motif/memory"></span>
 
 
 Fill for me a brimming bowl  
@@ -159,7 +159,7 @@ August 1814
 
 
 
-<span class="atom-split" data-atom="064_lines" data-title="Lines" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="064_lines" data-title="Lines" data-chapter="" data-kind="intro" data-tags="character/queen,concept/madness,motif/love"></span>
 
 
 I  
@@ -189,7 +189,7 @@ For all the blushing of the hasty mom.
 
 
 
-<span class="atom-split" data-atom="075_sonnet_when_i_have_fears_that_i_may_cease_to_be" data-title="Sonnet: When I have fears that I may cease to be" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="075_sonnet_when_i_have_fears_that_i_may_cease_to_be" data-title="Sonnet: When I have fears that I may cease to be" data-chapter="" data-kind="intro" data-tags="motif/night,motif/love"></span>
 
 
 When I have fears that I may cease to be  
@@ -210,7 +210,7 @@ Till [[motifs/love|love]] and fame to nothingness do sink.
 
 
 
-<span class="atom-split" data-atom="084_o_were_i_one_of_the_olympian_twelve" data-title="O! Were I one of the Olympian twelve" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="084_o_were_i_one_of_the_olympian_twelve" data-title="O! Were I one of the Olympian twelve" data-chapter="" data-kind="intro" data-tags="concept/beauty,motif/love"></span>
 
 
 O! Were I one of the Olympian twelve,  
@@ -228,7 +228,7 @@ To melt away upon the traveller’s lips.
 
 
 
-<span class="atom-split" data-atom="088_song_the_stranger_lighted_from_his_steed" data-title="Song: The stranger lighted from his steed" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="088_song_the_stranger_lighted_from_his_steed" data-title="Song: The stranger lighted from his steed" data-chapter="" data-kind="intro" data-tags="motif/sleep,concept/slavery,motif/love"></span>
 
 
 I  
@@ -265,7 +265,7 @@ My sudden adoration, my great [[motifs/love|love]]!
 
 
 
-<span class="atom-split" data-atom="090_sonnet_to_homer" data-title="Sonnet to Homer" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="090_sonnet_to_homer" data-title="Sonnet to Homer" data-chapter="" data-kind="intro" data-tags="character/queen"></span>
 
 
 Standing aloof in giant ignorance,  
@@ -287,7 +287,7 @@ To Dian, [[characters/queen|Queen]] of Earth, and Heaven, and Hell.
 
 
 
-<span class="atom-split" data-atom="093_the_devon_maid" data-title="The Devon Maid" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="093_the_devon_maid" data-title="The Devon Maid" data-chapter="" data-kind="intro" data-tags="motif/love,motif/flowers"></span>
 
 
 Stanzas sent in a letter to B. R. Haydon  
@@ -319,7 +319,7 @@ And kiss on a grass green pillow.
 
 
 
-<span class="atom-split" data-atom="098_sonnet_on_visiting_the_tomb_of_burns" data-title="Sonnet on Visiting the Tomb of Burns" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="098_sonnet_on_visiting_the_tomb_of_burns" data-title="Sonnet on Visiting the Tomb of Burns" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/winter,motif/stars,concept/beauty,motif/pain,concept/imagination,concept/pride,concept/honour,archetype/shadow"></span>
 
 
 The town, the churchyard, and the setting sun,  
@@ -340,7 +340,7 @@ Thy face; I sin against thy native skies.
 
 
 
-<span class="atom-split" data-atom="103_sonnet_written_in_the_cottage_where_burns_was_born" data-title="Sonnet Written in the Cottage where Burns was Born" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="103_sonnet_written_in_the_cottage_where_burns_was_born" data-title="Sonnet Written in the Cottage where Burns was Born" data-chapter="" data-kind="intro" data-tags="concept/body,motif/soul,motif/window"></span>
 
 
 This mortal [[concepts/body|body]] of a thousand days  
@@ -362,7 +362,7 @@ O smile among the shades, for this is fame!
 
 
 
-<span class="atom-split" data-atom="110_translation_from_a_sonnet_of_ronsard" data-title="Translation from a Sonnet of Ronsard" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="110_translation_from_a_sonnet_of_ronsard" data-title="Translation from a Sonnet of Ronsard" data-chapter="" data-kind="intro" data-tags="concept/nature,concept/beauty,motif/love,archetype/shadow,motif/fire"></span>
 
 
 [[concepts/nature|Nature]] withheld Cassandra in the skies,  
@@ -382,7 +382,7 @@ They were my pleasures - they my life’s sad end;
 
 
 
-<span class="atom-split" data-atom="115_ode_to_fanny" data-title="Ode to Fanny" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="115_ode_to_fanny" data-title="Ode to Fanny" data-chapter="" data-kind="intro" data-tags="concept/nature,motif/blood,motif/love,motif/home,concept/beauty,motif/moon,concept/charity,motif/dance,motif/wind,character/speed,concept/despair,concept/jealousy"></span>
 
 
 I  
@@ -458,7 +458,7 @@ If not - may my eyes close,
 
 
 
-<span class="atom-split" data-atom="117_song_hush_hush_tread_softly_hush_hush_my_dear" data-title="Song: Hush, hush! tread softly! hush, hush my dear!" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="117_song_hush_hush_tread_softly_hush_hush_my_dear" data-title="Song: Hush, hush! tread softly! hush, hush my dear!" data-chapter="" data-kind="intro" data-tags="motif/well,motif/river,motif/night,motif/death,motif/moon,motif/sleep,motif/rose"></span>
 
 
 I  
@@ -494,7 +494,7 @@ While I kiss to the melody, aching all through!
 
 
 
-<span class="atom-split" data-atom="121_sonnet" data-title="Sonnet:" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="121_sonnet" data-title="Sonnet:" data-chapter="" data-kind="intro" data-tags="motif/snow,concept/melancholy,motif/storm"></span>
 
 
 As Hermes once took to his feathers light,  
@@ -538,7 +538,7 @@ Then, if she likes it, she will follow you.
 
 
 
-<span class="atom-split" data-atom="128_how_feverd_is_the_man_who_cannot_look" data-title="How fever’d is the man, who cannot look" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="128_how_feverd_is_the_man_who_cannot_look" data-title="How fever’d is the man, who cannot look" data-chapter="" data-kind="intro" data-tags="motif/blood,motif/leaves,motif/rose,motif/bees"></span>
 
 
 You cannot eat your cake and have it too. - Proverb  
@@ -562,7 +562,7 @@ Spoil his salvation for a fierce miscreed?
 
 
 
-<span class="atom-split" data-atom="129_sonnet_on_the_sonnet" data-title="Sonnet on the Sonnet" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="129_sonnet_on_the_sonnet" data-title="Sonnet on the Sonnet" data-chapter="" data-kind="intro" data-tags="form/sonnet,motif/leaves,motif/crown"></span>
 
 
 If by dull rhymes our English must be chain’d,  
@@ -583,7 +583,7 @@ She will be bound with garlands of her own.
 
 
 
-<span class="atom-split" data-atom="131_you_say_you_love" data-title="You Say You Love" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="131_you_say_you_love" data-title="You Say You Love" data-chapter="" data-kind="intro" data-tags="motif/love,motif/fire"></span>
 
 
 I  
@@ -624,7 +624,7 @@ O [[motifs/love|love]] me truly!
 
 
 
-<span class="atom-split" data-atom="135_sonnet_to_fanny" data-title="Sonnet to Fanny" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="135_sonnet_to_fanny" data-title="Sonnet to Fanny" data-chapter="" data-kind="intro" data-tags="concept/mercy,motif/love,motif/soul,concept/ambition"></span>
 
 
 I cry your [[concepts/mercy|mercy]] - pity - [[motifs/love|love]]! - aye, [[motifs/love|love]]!  

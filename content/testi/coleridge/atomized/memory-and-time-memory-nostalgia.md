@@ -16,7 +16,7 @@ ABSENCE: A FAREWELL ODE ON QUITTING SCHOOL FOR JESUS COLLEGE, CAMBRIDGE · SONNE
 
 
 
-<span class="atom-split" data-atom="031_absence_a_farewell_ode_on_quitting_school_for_jesus_college_cambridge" data-title="ABSENCE: A FAREWELL ODE ON QUITTING SCHOOL FOR JESUS COLLEGE, CAMBRIDGE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="031_absence_a_farewell_ode_on_quitting_school_for_jesus_college_cambridge" data-title="ABSENCE: A FAREWELL ODE ON QUITTING SCHOOL FOR JESUS COLLEGE, CAMBRIDGE" data-chapter="" data-kind="intro" data-tags="motif/love,setting/orient,motif/soul,motif/memory,motif/flowers,motif/crown,motif/moon,motif/night"></span>
 
 
 Where graced with many a classic spoil  
@@ -76,7 +76,7 @@ benediciamo la Vagabonda della [[motifs/night|Notte]].
 
 
 
-<span class="atom-split" data-atom="046_sonnet_to_the_river_otter" data-title="SONNET: TO THE RIVER OTTER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="046_sonnet_to_the_river_otter" data-title="SONNET: TO THE RIVER OTTER" data-chapter="" data-kind="intro" data-tags="motif/childhood,archetype/child"></span>
 
 
 Dear native Brook! wild Streamlet of the West!  
@@ -116,7 +116,7 @@ ah, foss'io ancora una volta un [[archetypes/child|Fanciullo]] spensierato!
 
 
 
-<span class="atom-split" data-atom="048_lines_on_an_autumnal_evening" data-title="LINES: ON AN AUTUMNAL EVENING" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="048_lines_on_an_autumnal_evening" data-title="LINES: ON AN AUTUMNAL EVENING" data-chapter="" data-kind="intro" data-tags="character/speed,motif/soul,motif/love,motif/desert,motif/spring,concept/hope,motif/dawn,motif/night,motif/moon,motif/wind,motif/snow,character/proteus"></span>
 
 
 O thou wild Fancy, check thy wing! No more  
@@ -336,7 +336,7 @@ finché gelida e umida discenda la [[motifs/night|notte]] senza luna
 
 
 
-<span class="atom-split" data-atom="055_lines_to_a_beautiful_spring_in_a_village" data-title="LINES: TO A BEAUTIFUL SPRING IN A VILLAGE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="055_lines_to_a_beautiful_spring_in_a_village" data-title="LINES: TO A BEAUTIFUL SPRING IN A VILLAGE" data-chapter="" data-kind="intro" data-tags="motif/flowers,concept/solitude,motif/well,concept/pride,character/hamlet,motif/soul,concept/hope,motif/time,motif/noon,motif/moon"></span>
 
 
 Once more! sweet Stream! with slow foot wandering near,  
@@ -412,7 +412,7 @@ o sulla rupe scabra prorompe e schiuma via!
 
 
 
-<span class="atom-split" data-atom="091_of_baliol_college_oxford_author_of_the_retrospect_and_other_poems" data-title="OF BALIOL COLLEGE, OXFORD, AUTHOR OF THE ‘RETROSPECT’, AND OTHER POEMS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="091_of_baliol_college_oxford_author_of_the_retrospect_and_other_poems" data-title="OF BALIOL COLLEGE, OXFORD, AUTHOR OF THE ‘RETROSPECT’, AND OTHER POEMS" data-chapter="" data-kind="intro" data-tags="motif/bees,motif/spring,concept/hope,motif/memory,motif/love"></span>
 
 
 SOUTHEY! thy  
@@ -462,7 +462,7 @@ l'Arcobaleno riflesso su un ruscello di salici.
 
 
 
-<span class="atom-split" data-atom="234_recollections_of_love" data-title="RECOLLECTIONS OF LOVE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="234_recollections_of_love" data-title="RECOLLECTIONS OF LOVE" data-chapter="" data-kind="intro" data-tags="motif/love,motif/rose,archetype/child,motif/sleep"></span>
 
 
 I  
@@ -546,7 +546,7 @@ caro canto di sottofondo nell'ora del clamore.    30
 
 
 
-<span class="atom-split" data-atom="264_youth_and_age" data-title="YOUTH AND AGE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="264_youth_and_age" data-title="YOUTH AND AGE" data-chapter="" data-kind="intro" data-tags="concept/hope,concept/nature,concept/body,concept/fear,motif/wind,motif/flowers,motif/love,concept/friendship,motif/spring,motif/tears"></span>
 
 
 Verse, a breeze mid blossoms straying,  
@@ -656,7 +656,7 @@ e racconta la facezia senza il sorriso.
 
 
 
-<span class="atom-split" data-atom="373_association_of_ideas" data-title="ASSOCIATION OF IDEAS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="373_association_of_ideas" data-title="ASSOCIATION OF IDEAS" data-chapter="" data-kind="intro" data-tags="motif/time,motif/frost,concept/self,character/bottom"></span>
 
 
 I. — By Likeness  
@@ -718,7 +718,7 @@ la disfatta di Napoleone e la caduta di Snipkin.
 
 
 
-<span class="atom-split" data-atom="439_goethe" data-title="GOETHE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="439_goethe" data-title="GOETHE" data-chapter="" data-kind="intro" data-tags="motif/wind"></span>
 
 
 Wilhelm Meister, Bk. III, Cap. 1. — Sämmtliche Werke, 1860, iii, p.  

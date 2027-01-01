@@ -16,7 +16,7 @@ O SOLITUDE! IF I MUST WITH THEE DWELL · TO ONE WHO HAS BEEN LONG IN CITY PENT �
 
 
 
-<span class="atom-split" data-atom="018_o_solitude_if_i_must_with_thee_dwell" data-title="O SOLITUDE! IF I MUST WITH THEE DWELL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="018_o_solitude_if_i_must_with_thee_dwell" data-title="O SOLITUDE! IF I MUST WITH THEE DWELL" data-chapter="" data-kind="intro" data-tags="concept/solitude,concept/nature,motif/river,archetype/innocent,motif/soul"></span>
 
 
 O [[concepts/solitude|Solitude]]! if I must with thee dwell,  
@@ -37,7 +37,7 @@ Almost the highest bliss of human-kind,
 
 
 
-<span class="atom-split" data-atom="021_to_one_who_has_been_long_in_city_pent" data-title="TO ONE WHO HAS BEEN LONG IN CITY PENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="021_to_one_who_has_been_long_in_city_pent" data-title="TO ONE WHO HAS BEEN LONG IN CITY PENT" data-chapter="" data-kind="intro" data-tags="motif/city,motif/prayer,motif/love,motif/home"></span>
 
 
 To one who has been long in [[motifs/city|city]] pent,  
@@ -58,7 +58,7 @@ E’en like the passage of an angel’s tear
 
 
 
-<span class="atom-split" data-atom="026_on_the_grasshopper_and_cricket" data-title="ON THE GRASSHOPPER AND CRICKET" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="026_on_the_grasshopper_and_cricket" data-title="ON THE GRASSHOPPER AND CRICKET" data-chapter="" data-kind="intro" data-tags="motif/birds,motif/summer,motif/winter,motif/frost,motif/silence"></span>
 
 
 The poetry of earth is never dead:  
@@ -81,7 +81,7 @@ December 30, 1816.
 
 
 
-<span class="atom-split" data-atom="034_ode_to_psyche" data-title="ODE TO PSYCHE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="034_ode_to_psyche" data-title="ODE TO PSYCHE" data-chapter="" data-kind="intro" data-tags="motif/secrets,motif/leaves,motif/flowers,motif/dawn,motif/love,character/phoebe,archetype/prophet,motif/water,motif/fire,motif/pain,motif/wind,setting/mountains"></span>
 
 
 O Goddess! hear these tuneless numbers, wrung  
@@ -158,7 +158,7 @@ To let the warm [[motifs/love|Love]] in!
 
 
 
-<span class="atom-split" data-atom="040_ode_on_melancholy" data-title="ODE ON MELANCHOLY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="040_ode_on_melancholy" data-title="ODE ON MELANCHOLY" data-chapter="" data-kind="intro" data-tags="motif/death,motif/soul,concept/melancholy,motif/flowers,motif/hill,motif/rose,concept/beauty,motif/poison"></span>
 
 
 No, no, go not to Lethe, neither twist  
@@ -197,7 +197,7 @@ And be among her cloudy trophies hung.  30
 
 
 
-<span class="atom-split" data-atom="054_stanzas_to_miss_wylie" data-title="Stanzas to Miss Wylie" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="054_stanzas_to_miss_wylie" data-title="Stanzas to Miss Wylie" data-chapter="" data-kind="intro" data-tags="motif/rose,motif/flowers,motif/love,archetype/fool"></span>
 
 
 O come Georgiana!’ the [[motifs/rose|rose]] is full blown,  
@@ -225,7 +225,7 @@ With [[motifs/love|love]] looking eyes, and with voice sweetly bland. 20
 
 
 
-<span class="atom-split" data-atom="055_sonnet_oh_how_i_love_on_a_fair_summers_eve" data-title="Sonnet: Oh! how I love, on a fair summer’s eve" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="055_sonnet_oh_how_i_love_on_a_fair_summers_eve" data-title="Sonnet: Oh! how I love, on a fair summer’s eve" data-chapter="" data-kind="intro" data-tags="motif/love,motif/summer,topos/quest,concept/nature,concept/beauty,motif/soul,histref/milton"></span>
 
 
 Oh! how I [[motifs/love|love]], on a fair [[motifs/summer|summer]]’s eve,  
@@ -247,7 +247,7 @@ When some melodious sorrow spells mine eyes.
 
 
 
-<span class="atom-split" data-atom="066_sonnet_on_leigh_hunts_poem_the_story_of_rimini" data-title="Sonnet on Leigh Hunt’s Poem ‘The Story of Rimini’" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="066_sonnet_on_leigh_hunts_poem_the_story_of_rimini" data-title="Sonnet on Leigh Hunt’s Poem ‘The Story of Rimini’" data-chapter="" data-kind="intro" data-tags="motif/night,motif/moon,motif/leaves"></span>
 
 
 Who loves to peer up at the morning sun,  
@@ -269,7 +269,7 @@ Where robins hop, and fallen [[motifs/leaves|leaves]] are sear.
 
 
 
-<span class="atom-split" data-atom="092_teignmouth" data-title="Teignmouth" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="092_teignmouth" data-title="Teignmouth" data-chapter="" data-kind="intro" data-tags="motif/summer,archetype/king"></span>
 
 
 ‘Some doggerel’ sent in a letter to B. R. Haydon  

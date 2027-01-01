@@ -16,7 +16,7 @@ Conversation Galante · La Figlia Che Piange · Sweeney Erect · The wind sprang
 
 
 
-<span class="atom-split" data-atom="012_conversation_galante" data-title="Conversation Galante" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="012_conversation_galante" data-title="Conversation Galante" data-chapter="" data-kind="intro" data-tags="motif/moon,motif/night,concept/body"></span>
 
 
 Conversation Galante  
@@ -64,7 +64,7 @@ a confutare d’un colpo la nostra folle poetica —’
 
 
 
-<span class="atom-split" data-atom="013_la_figlia_che_piange" data-title="La Figlia Che Piange" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="013_la_figlia_che_piange" data-title="La Figlia Che Piange" data-chapter="" data-kind="intro" data-tags="motif/garden,motif/flowers,motif/soul,motif/leaves,concept/body,motif/autumn,concept/imagination,concept/wonder,motif/noon"></span>
 
 
 La Figlia Che Piange  
@@ -130,7 +130,7 @@ la mezzanotte turbata e il riposo del [[motifs/noon|meriggio]].
 
 
 
-<span class="atom-split" data-atom="017_sweeney_erect" data-title="Sweeney Erect" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="017_sweeney_erect" data-title="Sweeney Erect" data-chapter="" data-kind="intro" data-tags="character/sweeney,archetype/shadow,concept/history"></span>
 
 
 [[characters/sweeney|Sweeney]] Erect  
@@ -242,7 +242,7 @@ portando sale volatile
 
 
 
-<span class="atom-split" data-atom="053_the_wind_sprang_up_at_four_oclock" data-title="The wind sprang up at four o’clock" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="053_the_wind_sprang_up_at_four_oclock" data-title="The wind sprang up at four o’clock" data-chapter="" data-kind="intro" data-tags="motif/wind,motif/clock,motif/death,motif/river,motif/tears,motif/fire"></span>
 
 
 The [[motifs/wind|wind]] sprang up at four o’[[motifs/clock|clock]]  
@@ -278,7 +278,7 @@ i cavalieri tartari scuotono le lance.
 
 
 
-<span class="atom-split" data-atom="077_to_walter_de_la_mare" data-title="To Walter de la Mare" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="077_to_walter_de_la_mare" data-title="To Walter de la Mare" data-chapter="" data-kind="intro" data-tags="motif/desert,motif/water,motif/time,motif/ghosts,motif/dawn,motif/well,motif/dance"></span>
 
 
 To Walter de la Mare  
@@ -362,7 +362,7 @@ l’inesplicabile mistero del suono.
 
 
 
-<span class="atom-split" data-atom="078_a_dedication_to_my_wife" data-title="A Dedication to my Wife" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="078_a_dedication_to_my_wife" data-title="A Dedication to my Wife" data-chapter="" data-kind="intro" data-tags="motif/winter,motif/wind,motif/rose,motif/garden"></span>
 
 
 A Dedication to my Wife  
@@ -398,7 +398,7 @@ queste sono parole private rivolte a te in pubblico.
 
 
 
-<span class="atom-split" data-atom="108_circes_palace" data-title="Circe’s Palace" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="108_circes_palace" data-title="Circe’s Palace" data-chapter="" data-kind="intro" data-tags="motif/pain,motif/flowers,motif/garden"></span>
 
 
 Circe’s Palace  
@@ -438,7 +438,7 @@ di uomini che conoscemmo molto tempo fa.
 
 
 
-<span class="atom-split" data-atom="109_on_a_portrait" data-title="On a Portrait" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="109_on_a_portrait" data-title="On a Portrait" data-chapter="" data-kind="intro" data-tags="motif/dreams,character/lamia,motif/secrets"></span>
 
 
 On a Portrait  
@@ -478,7 +478,7 @@ la osserva con occhio paziente e curioso.
 
 
 
-<span class="atom-split" data-atom="111_nocturne" data-title="Nocturne" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="111_nocturne" data-title="Nocturne" data-chapter="" data-kind="intro" data-tags="character/romeo,character/juliet,motif/love,motif/moon,motif/blood,archetype/hero,motif/tears"></span>
 
 
 Nocturne  
@@ -522,7 +522,7 @@ mentre le lettrici sono tutte annegate in [[motifs/tears|lacrime]]: —
 
 
 
-<span class="atom-split" data-atom="112_humouresque" data-title="Humouresque" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="112_humouresque" data-title="Humouresque" data-chapter="" data-kind="intro" data-tags="concept/body,motif/moon,motif/spring,setting/new_york,archetype/hero"></span>
 
 
 Humouresque  

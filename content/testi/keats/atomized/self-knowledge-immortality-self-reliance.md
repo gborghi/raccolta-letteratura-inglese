@@ -16,7 +16,7 @@ ODE ON A GRECIAN URN · ODE · Ode to Apollo · Sonnet: As from the darkening gl
 
 
 
-<span class="atom-split" data-atom="033_ode_on_a_grecian_urn" data-title="ODE ON A GRECIAN URN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="033_ode_on_a_grecian_urn" data-title="ODE ON A GRECIAN URN" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/silence,motif/time,archetype/lover,motif/love,motif/leaves,motif/spring,motif/river,motif/soul,concept/eternity,concept/beauty,concept/truth"></span>
 
 
 Thou still unravish’d bride of quietness,  
@@ -79,7 +79,7 @@ The original manuscript
 
 
 
-<span class="atom-split" data-atom="036_ode" data-title="ODE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="036_ode" data-title="ODE" data-chapter="" data-kind="intro" data-tags="topos/double,motif/moon,motif/bells,motif/rose,motif/nightingale,concept/truth"></span>
 
 
 Bards of Passion and of Mirth,  
@@ -128,7 +128,7 @@ Ye have souls in heaven too,
 
 
 
-<span class="atom-split" data-atom="048_ode_to_apollo" data-title="Ode to Apollo" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="048_ode_to_apollo" data-title="Ode to Apollo" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/silence,histref/milton,motif/spring,archetype/tyrant,character/chorus,form/hymn,motif/love"></span>
 
 
 In thy western halls of gold  
@@ -189,7 +189,7 @@ From thee, great God of Bards, receive their heavenly birth.
 
 
 
-<span class="atom-split" data-atom="053_sonnet_as_from_the_darkening_gloom_a_silver_dove" data-title="Sonnet: As from the darkening gloom a silver dove" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="053_sonnet_as_from_the_darkening_gloom_a_silver_dove" data-title="Sonnet: As from the darkening gloom a silver dove" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/love,motif/crown,motif/desire"></span>
 
 
 As from the darkening gloom a silver dove  
@@ -211,7 +211,7 @@ Wherefore does any grief our joy impair?
 
 
 
-<span class="atom-split" data-atom="057_sonnet_written_in_disgust_of_vulgar_superstition" data-title="Sonnet Written in Disgust of Vulgar Superstition" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="057_sonnet_written_in_disgust_of_vulgar_superstition" data-title="Sonnet Written in Disgust of Vulgar Superstition" data-chapter="" data-kind="intro" data-tags="motif/bells,concept/melancholy,motif/tears,motif/crown,motif/flowers"></span>
 
 
 The church [[motifs/bells|bells]] toll a [[concepts/melancholy|melancholy]] round,  
@@ -233,7 +233,7 @@ And many glories of immortal stamp.
 
 
 
-<span class="atom-split" data-atom="073_lines_on_seeing_a_lock_of_miltons_hair" data-title="Lines On Seeing a Lock of Milton’s Hair" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="073_lines_on_seeing_a_lock_of_miltons_hair" data-title="Lines On Seeing a Lock of Milton’s Hair" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/love,concept/beauty,motif/time,motif/blood"></span>
 
 
 Chief of organic numbers!  
@@ -287,7 +287,7 @@ I thought I had beheld it from the flood.
 
 
 
-<span class="atom-split" data-atom="074_sonnet_on_sitting_down_to_read_king_lear_once_again" data-title="Sonnet on Sitting Down to Read King Lear Once Again" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="074_sonnet_on_sitting_down_to_read_king_lear_once_again" data-title="Sonnet on Sitting Down to Read King Lear Once Again" data-chapter="" data-kind="intro" data-tags="character/queen,motif/fire,motif/desire"></span>
 
 
 O golden tongued [[works/romance-(poe)|Romance]], with serene lute!  
@@ -309,7 +309,7 @@ Give me new Phoenix wings’ to fly at my [[motifs/desire|desire]].
 
 
 
-<span class="atom-split" data-atom="100_a_song_about_myself" data-title="A Song About Myself" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="100_a_song_about_myself" data-title="A Song About Myself" data-chapter="" data-kind="intro" data-tags="motif/home,motif/night,setting/mountains,concept/fear,concept/wonder"></span>
 
 
 From a Letter to Fanny Keats  
@@ -465,7 +465,7 @@ But in the world of thought and mental might!
 
 
 
-<span class="atom-split" data-atom="114_the_eve_of_saint_mark" data-title="The Eve of Saint Mark" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="114_the_eve_of_saint_mark" data-title="The Eve of Saint Mark" data-chapter="" data-kind="intro" data-tags="motif/prayer,motif/city,motif/window,motif/spring,motif/well,motif/stars,motif/lion,motif/garden,motif/wind,motif/soul,archetype/shadow,motif/winter"></span>
 
 
 Upon a Sabbath-day it fell;  

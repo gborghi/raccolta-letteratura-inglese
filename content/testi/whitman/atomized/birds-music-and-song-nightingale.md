@@ -16,7 +16,7 @@ One Hour to Madness and Joy · To the Man-of-War-Bird · The Dalliance of the Ea
 
 
 
-<span class="atom-split" data-atom="032_one_hour_to_madness_and_joy" data-title="One Hour to Madness and Joy" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="032_one_hour_to_madness_and_joy" data-title="One Hour to Madness and Joy" data-chapter="" data-kind="intro" data-tags="concept/madness,motif/time,character/speed,concept/nature,motif/love,setting/court,motif/soul,concept/freedom"></span>
 
 
 _Cluster: CHILDREN OF ADAM_  
@@ -61,7 +61,7 @@ With one brief hour of [[concepts/madness|madness]] and joy.
 
 
 
-<span class="atom-split" data-atom="105_to_the_man_of_war_bird" data-title="To the Man-of-War-Bird" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="105_to_the_man_of_war_bird" data-title="To the Man-of-War-Bird" data-chapter="" data-kind="intro" data-tags="motif/night,motif/storm,motif/dawn,motif/ship,setting/america,motif/lightning,motif/soul"></span>
 
 
 _Cluster: SEA-DRIFT_  
@@ -98,7 +98,7 @@ What joys! what joys were thine!
 
 
 
-<span class="atom-split" data-atom="125_the_dalliance_of_the_eagles" data-title="The Dalliance of the Eagles" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="125_the_dalliance_of_the_eagles" data-title="The Dalliance of the Eagles" data-chapter="" data-kind="intro" data-tags="motif/river,motif/road,motif/wheel"></span>
 
 
 _Cluster: BY THE ROADSIDE_  
@@ -166,7 +166,7 @@ Let a woman seek happiness everywhere except in herself
 
 
 
-<span class="atom-split" data-atom="204_vocalism" data-title="Vocalism" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="204_vocalism" data-title="Vocalism" data-chapter="" data-kind="intro" data-tags="motif/autumn,concept/friendship,concept/procreation,motif/nakedness,motif/river,concept/freedom,concept/faith,concept/despair,motif/pain,concept/aspiration,motif/water,motif/moon"></span>
 
 
 _Cluster: [[motifs/autumn|AUTUMN]] RIVULETS_
@@ -219,7 +219,7 @@ slumbering forever ready in all words.
 
 
 
-<span class="atom-split" data-atom="222_the_ox_tamer" data-title="The Ox-Tamer" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="222_the_ox_tamer" data-title="The Ox-Tamer" data-chapter="" data-kind="intro" data-tags="motif/autumn,motif/animals,motif/stars,motif/love"></span>
 
 
 _Cluster: [[motifs/autumn|AUTUMN]] RIVULETS_
@@ -260,7 +260,7 @@ In the northern county far, in the placid pastoral region.
 
 
 
-<span class="atom-split" data-atom="224_wandering_at_morn" data-title="Wandering at Morn" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="224_wandering_at_morn" data-title="Wandering at Morn" data-chapter="" data-kind="intro" data-tags="motif/autumn,motif/night,concept/union,concept/faith,motif/soul"></span>
 
 
 _Cluster: [[motifs/autumn|AUTUMN]] RIVULETS_
@@ -290,7 +290,7 @@ Destin’d to fill the world.
 
 
 
-<span class="atom-split" data-atom="225_italian_music_in_dakota" data-title="Italian Music in Dakota" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="225_italian_music_in_dakota" data-title="Italian Music in Dakota" data-chapter="" data-kind="intro" data-tags="motif/autumn,motif/city,motif/home,archetype/innocent,motif/love,character/chorus,concept/nature,motif/well"></span>
 
 
 _Cluster: [[motifs/autumn|AUTUMN]] RIVULETS_
@@ -323,7 +323,7 @@ Listens [[motifs/well|well]] pleas’d.
 
 
 
-<span class="atom-split" data-atom="229_proud_music_of_the_storm" data-title="Proud Music of the Storm" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="229_proud_music_of_the_storm" data-title="Proud Music of the Storm" data-chapter="" data-kind="intro" data-tags="motif/storm,motif/wind,setting/mountains,concept/nature,setting/orient,motif/soul,motif/dance,motif/marriage,motif/love,form/dirge,concept/beauty,motif/birds"></span>
 
 
 
@@ -547,7 +547,7 @@ Which let us go forth in the bold day and write.
 
 
 
-<span class="atom-split" data-atom="243_that_music_always_round_me" data-title="That Music Always Round Me" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="243_that_music_always_round_me" data-title="That Music Always Round Me" data-chapter="" data-kind="intro" data-tags="character/chorus"></span>
 
 
 _Cluster: WHISPERS OF HEAVENLY DEATH_
@@ -576,7 +576,7 @@ begin to know them.
 
 
 
-<span class="atom-split" data-atom="302_my_canary_bird" data-title="My Canary Bird" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="302_my_canary_bird" data-title="My Canary Bird" data-chapter="" data-kind="intro" data-tags="motif/soul"></span>
 
 
 _Cluster: SANDS AT SEVENTY_
@@ -595,7 +595,7 @@ Is it not just as great, O [[motifs/soul|soul]]?
 
 
 
-<span class="atom-split" data-atom="319_of_that_blithe_throat_of_thine" data-title="Of That Blithe Throat of Thine" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="319_of_that_blithe_throat_of_thine" data-title="Of That Blithe Throat of Thine" data-chapter="" data-kind="intro" data-tags="motif/winter,concept/faith,motif/grave,motif/summer"></span>
 
 
 _Cluster: SANDS AT SEVENTY_  

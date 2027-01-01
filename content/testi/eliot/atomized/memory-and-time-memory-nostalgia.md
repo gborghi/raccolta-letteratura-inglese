@@ -16,7 +16,7 @@ Rhapsody on a Windy Night · Aunt Helen · Burbank with a Baedeker: Bleistein wi
 
 
 
-<span class="atom-split" data-atom="005_rhapsody_on_a_windy_night" data-title="Rhapsody on a Windy Night" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="005_rhapsody_on_a_windy_night" data-title="Rhapsody on a Windy Night" data-chapter="" data-kind="intro" data-tags="motif/night,motif/clock,motif/memory,motif/spring,archetype/child,motif/moon,motif/rose,motif/dust,motif/cross,motif/sleep"></span>
 
 
 Rhapsody on a Windy [[motifs/night|Night]]  
@@ -184,7 +184,7 @@ L’ultimo giro del coltello.
 
 
 
-<span class="atom-split" data-atom="008_aunt_helen" data-title="Aunt Helen" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="008_aunt_helen" data-title="Aunt Helen" data-chapter="" data-kind="intro" data-tags="character/helen,motif/silence,motif/clock"></span>
 
 
 Aunt [[characters/helen|Helen]]  
@@ -222,7 +222,7 @@ lei che era sempre stata così attenta mentre la padrona viveva.
 
 
 
-<span class="atom-split" data-atom="016_burbank_with_a_baedeker_bleistein_with_a_cigar" data-title="Burbank with a Baedeker: Bleistein with a Cigar" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="016_burbank_with_a_baedeker_bleistein_with_a_cigar" data-title="Burbank with a Baedeker: Bleistein with a Cigar" data-chapter="" data-kind="intro" data-tags="motif/well,motif/dawn,motif/water,motif/time,character/ferdinand,motif/lion"></span>
 
 
 Burbank with a Baedeker:  
@@ -428,7 +428,7 @@ eppure, fu un tempo un bell’uomo, d’alta statura.
 
 
 
-<span class="atom-split" data-atom="024_whispers_of_immortality" data-title="Whispers of Immortality" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="024_whispers_of_immortality" data-title="Whispers of Immortality" data-chapter="" data-kind="intro" data-tags="concept/immortality,motif/death"></span>
 
 
 Whispers of [[concepts/immortality|Immortality]]  
@@ -506,7 +506,7 @@ per tenere calda la nostra metafisica.
 
 
 
-<span class="atom-split" data-atom="054_five-finger_exercises" data-title="Five-Finger Exercises" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="054_five-finger_exercises" data-title="Five-Finger Exercises" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/time,motif/dust,motif/sleep,motif/dawn,motif/well"></span>
 
 
 Five-Finger Exercises  
@@ -684,7 +684,7 @@ Com’è sgradevole incontrare Mr. Eliot!
 
 
 
-<span class="atom-split" data-atom="103_a_lyric_if_time_and_space_as_sages_say" data-title="[A Lyric]: ‘If Time and Space, as Sages say’" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="103_a_lyric_if_time_and_space_as_sages_say" data-title="[A Lyric]: ‘If Time and Space, as Sages say’" data-chapter="" data-kind="intro" data-tags="form/lyric,motif/time,motif/decay,motif/love,concept/eternity,motif/flowers"></span>
 
 
 [A [[forms/lyric|Lyric]]]: ‘If [[motifs/time|Time]] and Space, as Sages say’  
@@ -728,7 +728,7 @@ e benché i nostri giorni d’[[motifs/love|amore]] siano pochi
 
 
 
-<span class="atom-split" data-atom="104_song_if_space_and_time_as_sages_say" data-title="Song: ‘If space and time, as sages say’" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="104_song_if_space_and_time_as_sages_say" data-title="Song: ‘If space and time, as sages say’" data-chapter="" data-kind="intro" data-tags="motif/time,motif/love,motif/flowers"></span>
 
 
 [[works/song-(poe)|Song]]: ‘If space and [[motifs/time|time]], as sages say’  
@@ -772,7 +772,7 @@ e benché i [[motifs/flowers|fiori]] della vita siano pochi
 
 
 
-<span class="atom-split" data-atom="106_song_when_we_came_home_across_the_hill" data-title="Song: ‘When we came home across the hill’" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="106_song_when_we_came_home_across_the_hill" data-title="Song: ‘When we came home across the hill’" data-chapter="" data-kind="intro" data-tags="motif/home,motif/hill,motif/leaves,motif/flowers"></span>
 
 
 [[works/song-(poe)|Song]]: ‘When we came [[motifs/home|home]] across the [[motifs/hill|hill]]’  
@@ -800,7 +800,7 @@ erano sfiorite, e le [[motifs/leaves|foglie]] erano brune.
 
 
 
-<span class="atom-split" data-atom="107_before_morning" data-title="Before Morning" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="107_before_morning" data-title="Before Morning" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/window,motif/dawn,motif/decay"></span>
 
 
 Before Morning  
@@ -828,7 +828,7 @@ fragranza di fioritura e fragranza di [[motifs/decay|sfacelo]],
 
 
 
-<span class="atom-split" data-atom="114_ode" data-title="Ode" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="114_ode" data-title="Ode" data-chapter="" data-kind="intro" data-tags="archetype/shadow"></span>
 
 
 Ode  

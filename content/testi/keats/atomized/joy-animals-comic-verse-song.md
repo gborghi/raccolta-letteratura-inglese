@@ -16,7 +16,7 @@ ISABELLA · LINES ON THE MERMAID TAVERN · ROBIN HOOD · A Song of Opposites · 
 
 
 
-<span class="atom-split" data-atom="030_isabella" data-title="ISABELLA" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="030_isabella" data-title="ISABELLA" data-chapter="" data-kind="intro" data-tags="character/lorenzo,motif/love,concept/self,motif/well,motif/sleep,motif/garden,motif/window,concept/beauty,concept/longing,motif/night,character/isabella,motif/rose"></span>
 
 
 OR,  
@@ -595,7 +595,7 @@ To steal my Basil-pot away from me!”
 
 
 
-<span class="atom-split" data-atom="037_lines_on_the_mermaid_tavern" data-title="LINES ON THE MERMAID TAVERN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="037_lines_on_the_mermaid_tavern" data-title="LINES ON THE MERMAID TAVERN" data-chapter="" data-kind="intro" data-tags="character/mermaid,character/robin_hood"></span>
 
 
 Souls of Poets dead and gone,  
@@ -630,7 +630,7 @@ Choicer than the [[characters/mermaid|Mermaid]] Tavern?
 
 
 
-<span class="atom-split" data-atom="038_robin_hood" data-title="ROBIN HOOD" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="038_robin_hood" data-title="ROBIN HOOD" data-chapter="" data-kind="intro" data-tags="motif/leaves,motif/winter,motif/hill,motif/time,motif/moon,motif/stars,motif/grave,motif/bees,concept/honour,character/lincoln,motif/horse,character/robin_hood"></span>
 
 
 TO A FRIEND.  
@@ -705,7 +705,7 @@ Let us two a burden try.
 
 
 
-<span class="atom-split" data-atom="071_a_song_of_opposites" data-title="A Song of Opposites" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="071_a_song_of_opposites" data-title="A Song of Opposites" data-chapter="" data-kind="intro" data-tags="motif/flag,histref/milton,motif/love,concept/wonder,character/cleopatra,character/saturn,motif/pain,motif/night"></span>
 
 
 Under the [[motifs/flag|flag]]  
@@ -772,7 +772,7 @@ In youth thou enter’dst on glass bottled wall.
 
 
 
-<span class="atom-split" data-atom="085_daisys_song" data-title="Daisy’s Song" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="085_daisys_song" data-title="Daisy’s Song" data-chapter="" data-kind="intro" data-tags="motif/moon,motif/well,motif/spring,archetype/king,motif/night"></span>
 
 
 I  
@@ -796,7 +796,7 @@ Lambs bleat my lullaby.
 
 
 
-<span class="atom-split" data-atom="091_song_spirit_here_that_reignest" data-title="Song: Spirit here that reignest!" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="091_song_spirit_here_that_reignest" data-title="Song: Spirit here that reignest!" data-chapter="" data-kind="intro" data-tags="concept/revenge,motif/soul"></span>
 
 
 Written on a blank page in Beaumont and Fletcher’s Works, between  
@@ -829,7 +829,7 @@ Just fresh from the Banquet of Comus.
 
 
 
-<span class="atom-split" data-atom="101_a_galloway_song" data-title="A Galloway Song" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="101_a_galloway_song" data-title="A Galloway Song" data-chapter="" data-kind="intro" data-tags="setting/mountains,motif/wind,motif/blood,motif/tears"></span>
 
 
 From a Letter to Tom Keats  
@@ -886,7 +886,7 @@ Sad [[motifs/tears|tears]] am shedding.
 
 
 
-<span class="atom-split" data-atom="122_an_extempore" data-title="An Extempore" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="122_an_extempore" data-title="An Extempore" data-chapter="" data-kind="intro" data-tags="setting/court,motif/home,motif/dance,motif/love,motif/cross,character/dwarf,archetype/fool,motif/time,motif/well,archetype/king,motif/wind,concept/fear"></span>
 
 
 From a Letter to George Keats and His Wife
@@ -1043,7 +1043,7 @@ To hatch into sonnets.
 
 
 
-<span class="atom-split" data-atom="126_song_of_four_faeries_-_fire_air_earth_and_water_-" data-title="Song of Four Faeries - Fire, Air, Earth, and Water -" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="126_song_of_four_faeries_-_fire_air_earth_and_water_-" data-title="Song of Four Faeries - Fire, Air, Earth, and Water -" data-chapter="" data-kind="intro" data-tags="motif/fire,motif/water,motif/flowers,character/queen,motif/sleep,character/oberon,motif/love,concept/nature,motif/home,topos/quest,concept/fear,motif/summer"></span>
 
 
 Salamander, Zephyr, Dusketha and Breama  
@@ -1153,7 +1153,7 @@ And twilight your floating bowers.
 
 
 
-<span class="atom-split" data-atom="130_apollo_and_the_graces" data-title="Apollo and the Graces" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="130_apollo_and_the_graces" data-title="Apollo and the Graces" data-chapter="" data-kind="intro" data-tags="character/apollo,motif/autumn"></span>
 
 
 Written to the Tune of the Air in ‘Don Giovanni’  

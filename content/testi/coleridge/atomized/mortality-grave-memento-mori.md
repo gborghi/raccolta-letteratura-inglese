@@ -16,7 +16,7 @@ LIFE · MORIENS SUPERSTITI · TRANSLATION OF A LATIN INSCRIPTION BY THE REV. W. 
 
 
 
-<span class="atom-split" data-atom="010_life" data-title="LIFE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="010_life" data-title="LIFE" data-chapter="" data-kind="intro" data-tags="motif/journey,motif/pain,motif/hill,motif/time,motif/death"></span>
 
 
 As late I [[motifs/journey|journey]]’d o’er the extensive plain  
@@ -56,7 +56,7 @@ e il pensiero sospeso giacerà nella beata estasi del Rapimento.
 
 
 
-<span class="atom-split" data-atom="060_moriens_superstiti" data-title="MORIENS SUPERSTITI" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="060_moriens_superstiti" data-title="MORIENS SUPERSTITI" data-chapter="" data-kind="intro" data-tags="motif/death,concept/faith,concept/honour,motif/pain,motif/love"></span>
 
 
 The hour-bell sounds, and I must go;  
@@ -98,7 +98,7 @@ Ahimè! lascio una vita di piacere.
 
 
 
-<span class="atom-split" data-atom="133_translation_of_a_latin_inscription_by_the_rev_w_l_bowles_in_nether-stowey_church" data-title="TRANSLATION OF A LATIN INSCRIPTION BY THE REV. W. L. BOWLES IN NETHER-STOWEY CHURCH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="133_translation_of_a_latin_inscription_by_the_rev_w_l_bowles_in_nether-stowey_church" data-title="TRANSLATION OF A LATIN INSCRIPTION BY THE REV. W. L. BOWLES IN NETHER-STOWEY CHURCH" data-chapter="" data-kind="intro" data-tags="concept/self,concept/honour,concept/nature,motif/memory,character/richard"></span>
 
 
 Depart in joy from this world’s noise and strife  
@@ -138,7 +138,7 @@ Naturæ et tremulâ dicere Voce, Vale!’]
 
 
 
-<span class="atom-split" data-atom="172_on_an_infant_which_died_before_baptism" data-title="ON AN INFANT WHICH DIED BEFORE BAPTISM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="172_on_an_infant_which_died_before_baptism" data-title="ON AN INFANT WHICH DIED BEFORE BAPTISM" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/death"></span>
 
 
 ‘Be, rather than be called, a [[archetypes/child|child]] of God,’  
@@ -162,7 +162,7 @@ Possessore, non Erede.
 
 
 
-<span class="atom-split" data-atom="194_inscription_for_a_seat_by_the_road_side_half-way_up_a_steep_hill_facing_south" data-title="INSCRIPTION FOR A SEAT BY THE ROAD SIDE HALF-WAY UP A STEEP HILL FACING SOUTH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="194_inscription_for_a_seat_by_the_road_side_half-way_up_a_steep_hill_facing_south" data-title="INSCRIPTION FOR A SEAT BY THE ROAD SIDE HALF-WAY UP A STEEP HILL FACING SOUTH" data-chapter="" data-kind="intro" data-tags="motif/hill,motif/night,motif/home,motif/spring,topos/double,motif/well,motif/blood,concept/self,motif/sleep,motif/death"></span>
 
 
 Thou who in youthful vigour rich, and light  
@@ -256,7 +256,7 @@ poi destarsi in Cielo, e trovare il sogno tutto vero.
 
 
 
-<span class="atom-split" data-atom="225_what_is_life" data-title="WHAT IS LIFE?" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="225_what_is_life" data-title="WHAT IS LIFE?" data-chapter="" data-kind="intro" data-tags="concept/self,motif/death"></span>
 
 
 Resembles life what once was deem’d of light,  
@@ -284,7 +284,7 @@ un abbraccio di guerra fra vita e [[motifs/death|morte]] in lotta?
 
 
 
-<span class="atom-split" data-atom="241_epitaph_on_an_infant_1" data-title="EPITAPH ON AN INFANT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="241_epitaph_on_an_infant_1" data-title="EPITAPH ON AN INFANT" data-chapter="" data-kind="intro" data-tags="archetype/innocent,motif/death,motif/sleep"></span>
 
 
 Its balmy lips the infant blest  
@@ -312,7 +312,7 @@ che la [[motifs/death|Morte]] cantò per [[motifs/sleep|addormentarlo]] con una 
 
 
 
-<span class="atom-split" data-atom="278_epitaphium_testamentarium" data-title="EPITAPHIUM TESTAMENTARIUM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="278_epitaphium_testamentarium" data-title="EPITAPHIUM TESTAMENTARIUM" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 Τὸ τοῦ ἜΣΤΗΣΕ τοῦ ἐπιθανοῦς Epitaphium testamentarium αὐτόγραφον.  
@@ -342,7 +342,7 @@ l'assenza dell'[[motifs/love|amore]] che pure vorrebbe mostrare.
 
 
 
-<span class="atom-split" data-atom="304_epitaph" data-title="EPITAPH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="304_epitaph" data-title="EPITAPH" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/prayer,motif/death,concept/mercy,character/christ"></span>
 
 
 Stop, Christian passer-by! — Stop, [[archetypes/child|child]] of God,  
@@ -370,7 +370,7 @@ chiese, e sperò, per [[characters/christ|Cristo]]. Fa' tu lo stesso!
 
 
 
-<span class="atom-split" data-atom="310_on_an_insignificant" data-title="ON AN INSIGNIFICANT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="310_on_an_insignificant" data-title="ON AN INSIGNIFICANT" data-chapter="" data-kind="intro" data-tags="motif/death,motif/dust,motif/time,motif/grave,motif/soul"></span>
 
 
 No doleful faces here, no sighing —  
@@ -410,7 +410,7 @@ Grab. ‘Welch tötender Gestank hier, wo Lukrin begraben.’
 
 
 
-<span class="atom-split" data-atom="329_epitaph_on_major_dieman" data-title="EPITAPH ON MAJOR DIEMAN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="329_epitaph_on_major_dieman" data-title="EPITAPH ON MAJOR DIEMAN" data-chapter="" data-kind="intro" data-tags="motif/soul"></span>
 
 
 Know thou who walks’t by, Man! that wrapp’d up in lead, man,  
@@ -430,7 +430,7 @@ andatasene l'[[motifs/soul|anima]], non è ormai che Caporale, mera cosa corpora
 
 
 
-<span class="atom-split" data-atom="331_epitaph_on_a_bad_man" data-title="EPITAPH ON A BAD MAN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="331_epitaph_on_a_bad_man" data-title="EPITAPH ON A BAD MAN" data-chapter="" data-kind="intro" data-tags="concept/truth,concept/hope"></span>
 
 
 Of him that in this gorgeous tomb doth lie,  
@@ -476,7 +476,7 @@ morì come chi non osò [[concepts/hope|sperare]] di vivere.
 
 
 
-<span class="atom-split" data-atom="339_a_hint_to_premiers_and_first_consuls" data-title="A HINT TO PREMIERS AND FIRST CONSULS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="339_a_hint_to_premiers_and_first_consuls" data-title="A HINT TO PREMIERS AND FIRST CONSULS" data-chapter="" data-kind="intro" data-tags="form/tragedy,character/agatha,archetype/king,motif/well"></span>
 
 
 FROM AN OLD [[forms/tragedy|TRAGEDY]], VIZ. [[characters/agatha|AGATHA]] TO [[archetypes/king|KING]] ARCHELAUS  
@@ -510,7 +510,7 @@ Pubblicato per la prima volta in Morning Post, 2 ott. 1802.
 
 
 
-<span class="atom-split" data-atom="399_another_version" data-title="ANOTHER VERSION." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="399_another_version" data-title="ANOTHER VERSION." data-chapter="" data-kind="intro" data-tags="motif/grave,motif/flowers,concept/hope,motif/death,character/perdita,form/fragment,form/translation"></span>
 
 
 O’er her piled [[motifs/grave|grave]] the gale of evening sighs,  
@@ -580,7 +580,7 @@ S. T. C. con libri di una biblioteca circolante.
 
 
 
-<span class="atom-split" data-atom="424_underwoods" data-title="UNDERWOODS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="424_underwoods" data-title="UNDERWOODS" data-chapter="" data-kind="intro" data-tags="motif/dust,concept/body,motif/death"></span>
 
 
 No. VI. THE HOUR-GLASS.  
@@ -610,7 +610,7 @@ anche le ceneri degli amanti non trovano riposo.
 
 
 
-<span class="atom-split" data-atom="425_the_hour-glass" data-title="THE HOUR-GLASS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="425_the_hour-glass" data-title="THE HOUR-GLASS" data-chapter="" data-kind="intro" data-tags="concept/body,motif/well,motif/time,form/translation,form/epigram"></span>
 
 
 O think, fair maid! these sands that pass  

@@ -16,7 +16,7 @@ JULIA · DEVONSHIRE ROADS · DOMESTIC PEACE · THE OLD MAN OF THE ALPS · TO A Y
 
 
 
-<span class="atom-split" data-atom="005_julia" data-title="JULIA" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="005_julia" data-title="JULIA" data-chapter="" data-kind="intro" data-tags="character/christ,character/julia,concept/beauty,motif/marriage,motif/love,archetype/lover,concept/melancholy,motif/storm"></span>
 
 
 IN [[characters/christ|CHRIST]]’S HOSPITAL BOOK  
@@ -98,7 +98,7 @@ perse a un tempo l’[[archetypes/lover|Amante]] e il Cagnolino.
 
 
 
-<span class="atom-split" data-atom="028_devonshire_roads" data-title="DEVONSHIRE ROADS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="028_devonshire_roads" data-title="DEVONSHIRE ROADS" data-chapter="" data-kind="intro" data-tags="motif/road,concept/revenge,archetype/shadow,histref/milton,motif/night,motif/time"></span>
 
 
 The indignant Bard composed this furious ode,  
@@ -158,7 +158,7 @@ posarsi su di te, dannata Palude!
 
 
 
-<span class="atom-split" data-atom="073_domestic_peace" data-title="DOMESTIC PEACE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="073_domestic_peace" data-title="DOMESTIC PEACE" data-chapter="" data-kind="intro" data-tags="archetype/rebel,motif/bells,concept/honour,motif/love,motif/tears,motif/memory,motif/spring"></span>
 
 
 FROM ‘THE FALL OF ROBESPIERRE’, ACT I, L. 210  
@@ -200,7 +200,7 @@ la [[motifs/memory|Memoria]], [[motifs/spring|fonte]] intima di gioia.
 
 
 
-<span class="atom-split" data-atom="150_the_old_man_of_the_alps" data-title="THE OLD MAN OF THE ALPS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="150_the_old_man_of_the_alps" data-title="THE OLD MAN OF THE ALPS" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/dawn,motif/pain,motif/night,motif/home,archetype/lover,concept/solitude,motif/grave,motif/prayer,concept/mercy,motif/soul,motif/stars"></span>
 
 
 Stranger! whose eyes a look of pity shew,  
@@ -488,7 +488,7 @@ NICIAS ERYTHRAEUS.
 
 
 
-<span class="atom-split" data-atom="151_to_a_young_lady" data-title="TO A YOUNG LADY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="151_to_a_young_lady" data-title="TO A YOUNG LADY" data-chapter="" data-kind="intro" data-tags="character/lavinia,motif/pain,concept/fear,motif/birds"></span>
 
 
 [MISS [[characters/lavinia|LAVINIA]] POOLE] ON HER RECOVERY FROM A FEVER  
@@ -542,7 +542,7 @@ e il Cielo ne trabocca!   20
 
 
 
-<span class="atom-split" data-atom="160_recantation" data-title="RECANTATION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="160_recantation" data-title="RECANTATION" data-chapter="" data-kind="intro" data-tags="concept/truth,motif/well,motif/death,motif/crown,concept/madness,concept/fear,character/achilles,concept/courage,concept/pride"></span>
 
 
 ILLUSTRATED IN THE STORY OF THE MAD OX
@@ -850,7 +850,7 @@ e Sheridan ha ritrattato!’
 
 
 
-<span class="atom-split" data-atom="179_the_devils_thoughts" data-title="THE DEVIL’S THOUGHTS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="179_the_devils_thoughts" data-title="THE DEVIL’S THOUGHTS" data-chapter="" data-kind="intro" data-tags="motif/hill,character/sunday,character/cain,motif/horse,motif/death,topos/double,concept/pride,concept/humility,motif/river,motif/wind,motif/love"></span>
 
 
 From his brimstone bed at break of day  
@@ -1034,7 +1034,7 @@ che fosse la conflagrazione generale.   70
 
 
 
-<span class="atom-split" data-atom="206_letter_july_19_1802" data-title="LETTER, JULY 19, 1802." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="206_letter_july_19_1802" data-title="LETTER, JULY 19, 1802." data-chapter="" data-kind="intro" data-tags="character/edmund,motif/soul,motif/love"></span>
 
 
 And sing his lofty song and teach me to rejoice!  
@@ -1076,7 +1076,7 @@ dei versi 75 sgg.]
 
 
 
-<span class="atom-split" data-atom="215_answer_to_a_childs_question" data-title="ANSWER TO A CHILD’S QUESTION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="215_answer_to_a_childs_question" data-title="ANSWER TO A CHILD’S QUESTION" data-chapter="" data-kind="intro" data-tags="motif/birds,motif/love,motif/winter,motif/wind,motif/leaves"></span>
 
 
 Do you ask what the [[motifs/birds|birds]] say? The Sparrow, the Dove,  
@@ -1108,7 +1108,7 @@ che canta, e canta; e per sempre canta —
 
 
 
-<span class="atom-split" data-atom="233_an_angel_visitant" data-title="AN ANGEL VISITANT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="233_an_angel_visitant" data-title="AN ANGEL VISITANT" data-chapter="" data-kind="intro" data-tags="motif/tears,motif/love"></span>
 
 
 Within these circling hollies woodbine-clad —  
@@ -1130,7 +1130,7 @@ ché qui, [[motifs/love|amore]] mio, sei tu, e qui son io!
 
 
 
-<span class="atom-split" data-atom="255_hunting_song" data-title="HUNTING SONG" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="255_hunting_song" data-title="HUNTING SONG" data-chapter="" data-kind="intro" data-tags="motif/birds,motif/soul,motif/home"></span>
 
 
 FROM ZAPOLYA  
@@ -1176,7 +1176,7 @@ a cacciare il lupo nei boschi quest’oggi.
 
 
 
-<span class="atom-split" data-atom="267_the_delinquent_travellers" data-title="THE DELINQUENT TRAVELLERS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="267_the_delinquent_travellers" data-title="THE DELINQUENT TRAVELLERS" data-chapter="" data-kind="intro" data-tags="motif/home,setting/paris,motif/journey,form/sketch,character/king_of_france,motif/well,archetype/king,concept/fear,concept/poverty,motif/cross,motif/noon,motif/night"></span>
 
 
 Some are [[motifs/home|home]]-sick — some two or three,  
@@ -1442,7 +1442,7 @@ sono i vostri Viaggiatori Delinquenti!
 
 
 
-<span class="atom-split" data-atom="364_to_t_poole_an_invitation" data-title="TO T. POOLE: AN INVITATION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="364_to_t_poole_an_invitation" data-title="TO T. POOLE: AN INVITATION" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/clock"></span>
 
 
 Plucking [[motifs/flowers|flowers]] from the Galaxy  
@@ -1544,7 +1544,7 @@ Essays, &c., iii. 995-6. Prima raccolta P. and D. W., 1877, ii.
 
 
 
-<span class="atom-split" data-atom="366_drinking_versus_thinking" data-title="DRINKING VERSUS THINKING" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="366_drinking_versus_thinking" data-title="DRINKING VERSUS THINKING" data-chapter="" data-kind="intro" data-tags="concept/self,concept/truth,motif/grave,motif/birds"></span>
 
 
 OR, A SONG AGAINST THE NEW PHILOSOPHY  

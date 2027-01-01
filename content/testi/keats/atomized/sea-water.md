@@ -16,7 +16,7 @@ ON FIRST LOOKING INTO CHAPMAN’S HOMER · ODE TO A NIGHTINGALE · Sonnet to Byr
 
 
 
-<span class="atom-split" data-atom="022_on_first_looking_into_chapmans_homer" data-title="ON FIRST LOOKING INTO CHAPMAN’S HOMER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="022_on_first_looking_into_chapmans_homer" data-title="ON FIRST LOOKING INTO CHAPMAN’S HOMER" data-chapter="" data-kind="intro" data-tags="character/apollo"></span>
 
 
 Much have I traveled in the realms of gold,  
@@ -37,7 +37,7 @@ Look’d at each other with a wild surmise —
 
 
 
-<span class="atom-split" data-atom="032_ode_to_a_nightingale" data-title="ODE TO A NIGHTINGALE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="032_ode_to_a_nightingale" data-title="ODE TO A NIGHTINGALE" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/dance,motif/leaves,concept/beauty,motif/love,motif/night,character/queen,motif/moon,motif/flowers,archetype/child,motif/rose,motif/time"></span>
 
 
 My heart aches, and a drowsy numbness pains  
@@ -133,7 +133,7 @@ The original manuscript
 
 
 
-<span class="atom-split" data-atom="045_sonnet_to_byron" data-title="Sonnet to Byron" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="045_sonnet_to_byron" data-title="Sonnet to Byron" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/moon"></span>
 
 
 Byron! how sweetly sad thy melody!  
@@ -154,7 +154,7 @@ The enchanting tale, the tale of pleasing woe.
 
 
 
-<span class="atom-split" data-atom="047_sonnet_to_spenser" data-title="Sonnet to Spenser" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="047_sonnet_to_spenser" data-title="Sonnet to Spenser" data-chapter="" data-kind="intro" data-tags="motif/fire,concept/nature,motif/summer,concept/honour"></span>
 
 
 Spenser! a jealous honourer of thine,  
@@ -196,7 +196,7 @@ Of their star in the east, and gone to worship them.
 
 
 
-<span class="atom-split" data-atom="062_sonnet_on_a_picture_of_leander" data-title="Sonnet on a Picture of Leander" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="062_sonnet_on_a_picture_of_leander" data-title="Sonnet on a Picture of Leander" data-chapter="" data-kind="intro" data-tags="concept/beauty,motif/night,motif/death,archetype/hero,concept/body"></span>
 
 
 Come hither all sweet maidens soberly,  
@@ -217,7 +217,7 @@ He’s gone: up bubbles all his amorous breath!
 
 
 
-<span class="atom-split" data-atom="065_sonnet_on_the_sea" data-title="Sonnet on the Sea" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="065_sonnet_on_the_sea" data-title="Sonnet on the Sea" data-chapter="" data-kind="intro" data-tags="motif/leaves"></span>
 
 
 It keeps eternal whisperings around  
@@ -239,7 +239,7 @@ Until ye start, as if the sea-nymphs quir’d!
 
 
 
-<span class="atom-split" data-atom="102_sonnet_to_ailsa_rock" data-title="Sonnet to Ailsa Rock" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="102_sonnet_to_ailsa_rock" data-title="Sonnet to Ailsa Rock" data-chapter="" data-kind="intro" data-tags="motif/sleep,motif/dreams"></span>
 
 
 Hearken, thou craggy ocean pyramid!  

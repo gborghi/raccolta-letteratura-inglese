@@ -16,7 +16,7 @@ Animula · The Cultivation of Christmas Trees · I The Eagle soars in the summit
 
 
 
-<span class="atom-split" data-atom="045_animula" data-title="Animula" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="045_animula" data-title="Animula" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/wind,motif/desire,motif/pain,motif/dreams,motif/window,motif/time,motif/blood,archetype/shadow,motif/silence,character/speed"></span>
 
 
 Animula  
@@ -102,7 +102,7 @@ pregate per noi ora e nell’ora della nostra nascita.
 
 
 
-<span class="atom-split" data-atom="047_the_cultivation_of_christmas_trees" data-title="The Cultivation of Christmas Trees" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="047_the_cultivation_of_christmas_trees" data-title="The Cultivation of Christmas Trees" data-chapter="" data-kind="intro" data-tags="archetype/child,concept/wonder,motif/death,concept/self,motif/crown,motif/fire,concept/fear,motif/soul"></span>
 
 
 The Cultivation of Christmas Trees  
@@ -182,7 +182,7 @@ e la prima venuta la seconda venuta.
 
 
 
-<span class="atom-split" data-atom="058_i_the_eagle_soars_in_the_summit_of_heaven" data-title="I The Eagle soars in the summit of Heaven" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="058_i_the_eagle_soars_in_the_summit_of_heaven" data-title="I The Eagle soars in the summit of Heaven" data-chapter="" data-kind="intro" data-tags="motif/stars,motif/seasons,motif/spring,motif/autumn,motif/silence,motif/death,motif/dust,setting/london,motif/city,motif/river,motif/bells,motif/home"></span>
 
 
 I The Eagle soars in the summit of Heaven  
@@ -466,7 +466,7 @@ ciascun uomo al suo lavoro.
 
 
 
-<span class="atom-split" data-atom="075_a_note_on_war_poetry" data-title="A Note on War Poetry" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="075_a_note_on_war_poetry" data-title="A Note on War Poetry" data-chapter="" data-kind="intro" data-tags="motif/storm,setting/london,setting/new_york,concept/nature,motif/night"></span>
 
 
 A Note on War Poetry  
@@ -534,7 +534,7 @@ può essere affermata in versi.
 
 
 
-<span class="atom-split" data-atom="105_at_graduation_1905" data-title="[At Graduation 1905]" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="105_at_graduation_1905" data-title="[At Graduation 1905]" data-chapter="" data-kind="intro" data-tags="motif/well,motif/time,motif/lightning,motif/summer,motif/water,motif/rose,concept/hope,motif/pain,motif/flag,motif/desire,motif/soul,motif/memory"></span>
 
 
 [At Graduation 1905]  
@@ -742,7 +742,7 @@ Exeunt omnes, con un ultimo ‘addio’.
 
 
 
-<span class="atom-split" data-atom="116_a_b_c" data-title="A, B, C" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="116_a_b_c" data-title="A, B, C" data-chapter="" data-kind="intro" data-tags="motif/dreams,character/sweeney,concept/hope,character/jones,archetype/shadow"></span>
 
 
 INDEX OF FIRST LINES OF POEMS  
@@ -782,7 +782,7 @@ Vieni sotto l’[[archetypes/shadow|ombra]] di questa roccia grigia 1
 
 
 
-<span class="atom-split" data-atom="118_g_h_i" data-title="G, H, I" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="118_g_h_i" data-title="G, H, I" data-chapter="" data-kind="intro" data-tags="motif/river,motif/time,motif/soul"></span>
 
 
 Growltiger was a Bravo Cat, who travelled on a barge 1  
@@ -842,7 +842,7 @@ Signore, i giacinti romani fioriscono nelle ciotole e 1
 
 
 
-<span class="atom-split" data-atom="120_m_n_o" data-title="M, N, O" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="120_m_n_o" data-title="M, N, O" data-chapter="" data-kind="intro" data-tags="character/macavity,motif/spring,character/helen,character/nancy,motif/time"></span>
 
 
 [[characters/macavity|Macavity]]’s a Mystery Cat: he’s called the Hidden Paw 1  
@@ -874,7 +874,7 @@ Una delle mie marionette è morta 1
 
 
 
-<span class="atom-split" data-atom="121_p_q_r" data-title="P, Q, R" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="121_p_q_r" data-title="P, Q, R" data-chapter="" data-kind="intro" data-tags="character/romeo"></span>
 
 
 Paint me a cavernous waste shore 1  
@@ -894,7 +894,7 @@ Polifiloprogenitivo 1
 
 
 
-<span class="atom-split" data-atom="122_s_t_u" data-title="S, T, U" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="122_s_t_u" data-title="S, T, U" data-chapter="" data-kind="intro" data-tags="character/sunday,motif/wind,motif/clock,motif/winter,motif/time"></span>
 
 
 Standing upon the shore of all we know 1  

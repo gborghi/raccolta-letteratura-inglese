@@ -16,7 +16,7 @@ The Love Song of J. Alfred Prufrock · Portrait of a Lady · Preludes · Morning
 
 
 
-<span class="atom-split" data-atom="002_the_love_song_of_j_alfred_prufrock" data-title="The Love Song of J. Alfred Prufrock" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="002_the_love_song_of_j_alfred_prufrock" data-title="The Love Song of J. Alfred Prufrock" data-chapter="" data-kind="intro" data-tags="motif/love,character/j_alfred_prufrock,motif/night,motif/window,motif/time,concept/wonder,archetype/prophet,concept/greatness,character/hamlet,concept/doubt,archetype/fool,motif/wind"></span>
 
 
 The [[motifs/love|Love]] [[works/song-(poe)|Song]] of [[characters/j.-alfred-prufrock|J. Alfred Prufrock]]  
@@ -316,7 +316,7 @@ finché voci umane ci destano, e anneghiamo.
 
 
 
-<span class="atom-split" data-atom="003_portrait_of_a_lady" data-title="Portrait of a Lady" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="003_portrait_of_a_lady" data-title="Portrait of a Lady" data-chapter="" data-kind="intro" data-tags="character/juliet,motif/soul,motif/love,concept/friendship,setting/paris,motif/spring,character/achilles,motif/journey,motif/dance,concept/self,motif/garden,motif/night"></span>
 
 
 Portrait of a Lady  
@@ -594,7 +594,7 @@ e avrei io il diritto di sorridere?
 
 
 
-<span class="atom-split" data-atom="004_preludes" data-title="Preludes" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="004_preludes" data-title="Preludes" data-chapter="" data-kind="intro" data-tags="motif/winter,motif/clock,motif/leaves,motif/horse,motif/time,motif/night,motif/soul,motif/city,concept/conscience,concept/suffering"></span>
 
 
 Preludes  
@@ -722,7 +722,7 @@ che raccolgono legna nei terreni vuoti.
 
 
 
-<span class="atom-split" data-atom="006_morning_at_the_window" data-title="Morning at the Window" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="006_morning_at_the_window" data-title="Morning at the Window" data-chapter="" data-kind="intro" data-tags="motif/window,character/bottom"></span>
 
 
 Morning at the [[motifs/window|Window]]  
@@ -752,7 +752,7 @@ e svanisce lungo il livello dei tetti.
 
 
 
-<span class="atom-split" data-atom="011_hysteria" data-title="Hysteria" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="011_hysteria" data-title="Hysteria" data-chapter="" data-kind="intro" data-tags="motif/stars,motif/garden"></span>
 
 
 Hysteria  
@@ -766,7 +766,7 @@ Mentre lei rideva, mi accorsi d’essere coinvolto nel suo riso e di farne parte
 
 
 
-<span class="atom-split" data-atom="015_gerontion" data-title="Gerontion" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="015_gerontion" data-title="Gerontion" data-chapter="" data-kind="intro" data-tags="motif/sleep,motif/window,setting/london,motif/night,character/christ,motif/wind,motif/ghosts,concept/forgiveness,concept/history,motif/memory,concept/fear,concept/courage"></span>
 
 
 Gerontion  
@@ -934,7 +934,7 @@ pensieri di un cervello arido in una stagione arida.
 
 
 
-<span class="atom-split" data-atom="026_sweeney_among_the_nightingales" data-title="Sweeney Among the Nightingales" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="026_sweeney_among_the_nightingales" data-title="Sweeney Among the Nightingales" data-chapter="" data-kind="intro" data-tags="character/sweeney,motif/moon,motif/river,motif/death,motif/window,motif/tears,motif/leaves,character/agamemnon"></span>
 
 
 [[characters/sweeney|Sweeney]] Among the Nightingales  
@@ -1030,7 +1030,7 @@ a macchiare il rigido sudario disonorato.
 
 
 
-<span class="atom-split" data-atom="046_marina" data-title="Marina" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="046_marina" data-title="Marina" data-chapter="" data-kind="intro" data-tags="character/marina,motif/water,motif/death,motif/animals,motif/wind,motif/stars,motif/leaves,motif/sleep,motif/time,concept/hope"></span>
 
 
 [[characters/marina|Marina]]  
@@ -1116,7 +1116,7 @@ mia figlia.
 
 
 
-<span class="atom-split" data-atom="052_eyes_that_last_i_saw_in_tears" data-title="Eyes that last I saw in tears" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="052_eyes_that_last_i_saw_in_tears" data-title="Eyes that last I saw in tears" data-chapter="" data-kind="intro" data-tags="motif/tears,motif/death"></span>
 
 
 Eyes that last I saw in [[motifs/tears|tears]]  
@@ -1158,7 +1158,7 @@ e ci tengono in derisione.
 
 
 
-<span class="atom-split" data-atom="056_lines_for_an_old_man" data-title="Lines for an Old Man" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="056_lines_for_an_old_man" data-title="Lines for an Old Man" data-chapter="" data-kind="intro" data-tags="motif/blood,motif/love"></span>
 
 
 Lines for an Old Man  
@@ -1198,7 +1198,7 @@ Dimmi se non sono contento!
 
 
 
-<span class="atom-split" data-atom="076_to_the_indians_who_died_in_africa" data-title="To the Indians who Died in Africa" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="076_to_the_indians_who_died_in_africa" data-title="To the Indians who Died in Africa" data-chapter="" data-kind="intro" data-tags="character/queen,motif/fire,motif/dust,motif/home,concept/exile,motif/death"></span>
 
 
 To the Indians who Died in Africa  
@@ -1260,7 +1260,7 @@ sappiamo, fino al giudizio dopo la [[motifs/death|morte]],
 
 
 
-<span class="atom-split" data-atom="113_spleen" data-title="Spleen" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="113_spleen" data-title="Spleen" data-chapter="" data-kind="intro" data-tags="character/sunday,concept/self"></span>
 
 
 Spleen  
@@ -1304,7 +1304,7 @@ puntigliosa di cravatta e d’abito
 
 
 
-<span class="atom-split" data-atom="123_v_w_x" data-title="V, W, X" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="123_v_w_x" data-title="V, W, X" data-chapter="" data-kind="intro" data-tags="motif/death,motif/home,motif/hill"></span>
 
 
 We are the hollow men 1  

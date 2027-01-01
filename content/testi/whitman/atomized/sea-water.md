@@ -16,7 +16,7 @@ Out of the Rolling Ocean the Crowd · Out of the Cradle Endlessly Rocking · The
 
 
 
-<span class="atom-split" data-atom="033_out_of_the_rolling_ocean_the_crowd" data-title="Out of the Rolling Ocean the Crowd" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="033_out_of_the_rolling_ocean_the_crowd" data-title="Out of the Rolling Ocean the Crowd" data-chapter="" data-kind="intro" data-tags="motif/love,concept/fear"></span>
 
 
 _Cluster: CHILDREN OF ADAM_  
@@ -45,7 +45,7 @@ Every day at sundown for your dear sake my [[motifs/love|love]].
 
 
 
-<span class="atom-split" data-atom="102_out_of_the_cradle_endlessly_rocking" data-title="Out of the Cradle Endlessly Rocking" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="102_out_of_the_cradle_endlessly_rocking" data-title="Out of the Cradle Endlessly Rocking" data-chapter="" data-kind="intro" data-tags="archetype/child,motif/moon,motif/tears,motif/love,motif/night,motif/home,setting/mountains,motif/time,motif/summer,motif/stars,motif/wind,motif/rose"></span>
 
 
 _Cluster: SEA-DRIFT_  
@@ -286,7 +286,7 @@ The sea whisper’d me.
 
 
 
-<span class="atom-split" data-atom="108_the_world_below_the_brine" data-title="The World below the Brine" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="108_the_world_below_the_brine" data-title="The World below the Brine" data-chapter="" data-kind="intro" data-tags="character/bottom,motif/leaves,motif/flowers,motif/water"></span>
 
 
 _Cluster: SEA-DRIFT_  
@@ -319,7 +319,7 @@ The change onward from ours to that of beings who walk other spheres.
 
 
 
-<span class="atom-split" data-atom="112_after_the_sea_ship" data-title="After the Sea-Ship" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="112_after_the_sea_ship" data-title="After the Sea-Ship" data-chapter="" data-kind="intro" data-tags="motif/ship"></span>
 
 
 _Cluster: SEA-DRIFT_  
@@ -346,7 +346,7 @@ Following the stately and rapid [[motifs/ship|ship]], in the wake following.
 
 
 
-<span class="atom-split" data-atom="191_as_consequent_etc" data-title="As Consequent, Etc." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="191_as_consequent_etc" data-title="As Consequent, Etc." data-chapter="" data-kind="intro" data-tags="motif/autumn,motif/summer,motif/death,motif/snow,motif/storm,motif/time,concept/eternity,motif/soul,setting/america"></span>
 
 
 _Cluster: [[motifs/autumn|AUTUMN]] RIVULETS_
@@ -400,7 +400,7 @@ Wash’d on [[settings/america|America]]’s shores?
 
 
 
-<span class="atom-split" data-atom="254_a_paumanok_picture" data-title="A Paumanok Picture" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="254_a_paumanok_picture" data-title="A Paumanok Picture" data-chapter="" data-kind="intro" data-tags="motif/water,motif/well"></span>
 
 
 
@@ -423,7 +423,7 @@ the green-back’d spotted mossbonkers.
 
 
 
-<span class="atom-split" data-atom="295_paumanok" data-title="Paumanok" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="295_paumanok" data-title="Paumanok" data-chapter="" data-kind="intro" data-tags="concept/beauty,motif/wind,motif/water"></span>
 
 
 _Cluster: SANDS AT SEVENTY_  
@@ -464,7 +464,7 @@ Seeking the shores forever.
 
 
 
-<span class="atom-split" data-atom="313_fancies_at_navesink" data-title="FANCIES AT NAVESINK" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="313_fancies_at_navesink" data-title="FANCIES AT NAVESINK" data-chapter="" data-kind="intro" data-tags="motif/memory,motif/hill,character/hector,character/achilles,character/ajax,character/hamlet,character/othello,motif/moon,motif/stars,concept/identity,motif/ship,motif/love"></span>
 
 
 _Cluster: SANDS AT SEVENTY_  
@@ -587,7 +587,7 @@ The brain that shapes, the voice that chants this song.
 
 
 
-<span class="atom-split" data-atom="322_old_salt_kossabone" data-title="Old Salt Kossabone" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="322_old_salt_kossabone" data-title="Old Salt Kossabone" data-chapter="" data-kind="intro" data-tags="motif/hill,motif/window,motif/cross"></span>
 
 
 _Cluster: SANDS AT SEVENTY_  

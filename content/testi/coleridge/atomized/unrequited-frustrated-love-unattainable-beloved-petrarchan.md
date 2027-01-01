@@ -16,7 +16,7 @@ NIL PEJUS EST CAELIBE VITÆ · GENEVIEVE · A LOVER’S COMPLAINT TO HIS MISTRES
 
 
 
-<span class="atom-split" data-atom="002_nil_pejus_est_caelibe_vitæ" data-title="NIL PEJUS EST CAELIBE VITÆ" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="002_nil_pejus_est_caelibe_vitæ" data-title="NIL PEJUS EST CAELIBE VITÆ" data-chapter="" data-kind="intro" data-tags="character/christ,concept/friendship,motif/love,archetype/child,motif/death,motif/tears"></span>
 
 
 IN [[characters/christ|CHRIST]]’S HOSPITAL BOOK  
@@ -72,7 +72,7 @@ a mostrare che l’uomo sì beato respirò un giorno l’aria vitale.
 
 
 
-<span class="atom-split" data-atom="019_genevieve" data-title="GENEVIEVE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="019_genevieve" data-title="GENEVIEVE" data-chapter="" data-kind="intro" data-tags="motif/love,concept/beauty,motif/soul"></span>
 
 
 Maid of my [[motifs/love|Love]], sweet Genevieve!  
@@ -112,7 +112,7 @@ e perciò t’[[motifs/love|amo]], dolce Genevieve!
 
 
 
-<span class="atom-split" data-atom="037_a_lovers_complaint_to_his_mistress" data-title="A LOVER’S COMPLAINT TO HIS MISTRESS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="037_a_lovers_complaint_to_his_mistress" data-title="A LOVER’S COMPLAINT TO HIS MISTRESS" data-chapter="" data-kind="intro" data-tags="topos/quest,motif/silence,motif/love,character/julia"></span>
 
 
 WHO DESERTED HIM IN [[topoi/quest|QUEST]] OF A MORE WEALTHY HUSBAND IN THE EAST INDIES  
@@ -150,7 +150,7 @@ e l’infido Oceano sorridere — ma per ingannare!
 
 
 
-<span class="atom-split" data-atom="038_with_fieldings_amelia" data-title="WITH FIELDING’S ‘AMELIA’" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="038_with_fieldings_amelia" data-title="WITH FIELDING’S ‘AMELIA’" data-chapter="" data-kind="intro" data-tags="topos/double,concept/hope"></span>
 
 
 Virtues and Woes alike too great for man  
@@ -190,7 +190,7 @@ in tutto fuorché nei dolori sarà fatta d’Amelie!
 
 
 
-<span class="atom-split" data-atom="040_imitated_from_ossian" data-title="IMITATED FROM OSSIAN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="040_imitated_from_ossian" data-title="IMITATED FROM OSSIAN" data-chapter="" data-kind="intro" data-tags="motif/moon,motif/soul"></span>
 
 
 The stream with languid murmur creeps,  
@@ -242,7 +242,7 @@ nell’ora notturna del Sonno.   20
 
 
 
-<span class="atom-split" data-atom="043_the_rose" data-title="THE ROSE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="043_the_rose" data-title="THE ROSE" data-chapter="" data-kind="intro" data-tags="motif/garden,concept/pride,motif/rose,motif/love,motif/soul,character/venus"></span>
 
 
 As late each flower that sweetest blows  
@@ -302,7 +302,7 @@ io fisserò qui il mio impero.’
 
 
 
-<span class="atom-split" data-atom="062_the_sigh" data-title="THE SIGH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="062_the_sigh" data-title="THE SIGH" data-chapter="" data-kind="intro" data-tags="concept/hope,motif/well,motif/home,motif/sleep"></span>
 
 
 When Youth his faery reign began  
@@ -362,7 +362,7 @@ ancora, Mary! ancora sospiro per te.
 
 
 
-<span class="atom-split" data-atom="074_on_a_discovery_made_too_late" data-title="ON A DISCOVERY MADE TOO LATE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="074_on_a_discovery_made_too_late" data-title="ON A DISCOVERY MADE TOO LATE" data-chapter="" data-kind="intro" data-tags="concept/hope,concept/jealousy"></span>
 
 
 Thou bleedest, my poor Heart! and thy distress  
@@ -428,7 +428,7 @@ I
 
 
 
-<span class="atom-split" data-atom="087_pitt" data-title="PITT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="087_pitt" data-title="PITT" data-chapter="" data-kind="intro" data-tags="concept/mercy,concept/freedom,motif/cross"></span>
 
 
 Not always should the Tear’s ambrosial dew  
@@ -468,7 +468,7 @@ e scaglia i suoi fulmini con mano più fiera!
 
 
 
-<span class="atom-split" data-atom="092_to_richard_brinsley_sheridan_esq" data-title="TO RICHARD BRINSLEY SHERIDAN, ESQ." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="092_to_richard_brinsley_sheridan_esq" data-title="TO RICHARD BRINSLEY SHERIDAN, ESQ." data-chapter="" data-kind="intro" data-tags="motif/soul,motif/dawn,motif/love,motif/dreams,motif/dance,character/michael"></span>
 
 
 It was some Spirit, SHERIDAN! that breath’d  
@@ -508,7 +508,7 @@ come un tempo quel Demone più antico sotto la spada del gran [[characters/micha
 
 
 
-<span class="atom-split" data-atom="097_to_the_rev_w_j_hort_while_teaching_a_young_lady_some_song-tunes_on_his_flute" data-title="TO THE REV. W. J. HORT: WHILE TEACHING A YOUNG LADY SOME SONG-TUNES ON HIS FLUTE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="097_to_the_rev_w_j_hort_while_teaching_a_young_lady_some_song-tunes_on_his_flute" data-title="TO THE REV. W. J. HORT: WHILE TEACHING A YOUNG LADY SOME SONG-TUNES ON HIS FLUTE" data-chapter="" data-kind="intro" data-tags="motif/memory,concept/hope,motif/soul,concept/freedom,motif/love,concept/honour"></span>
 
 
 I  
@@ -578,7 +578,7 @@ e io ti ringrazierò con una lacrima rapita.
 
 
 
-<span class="atom-split" data-atom="101_lines_in_the_manner_of_spenser" data-title="LINES IN THE MANNER OF SPENSER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="101_lines_in_the_manner_of_spenser" data-title="LINES IN THE MANNER OF SPENSER" data-chapter="" data-kind="intro" data-tags="motif/love,motif/pain,motif/night,archetype/ghost,setting/orient,motif/silence,archetype/damsel,motif/sleep"></span>
 
 
 O Peace, that on a lilied bank dost [[motifs/love|love]]  
@@ -680,7 +680,7 @@ teneramente scordai. Troppo tardi mi destai, e sospirai —
 
 
 
-<span class="atom-split" data-atom="102_the_hour_when_we_shall_meet_again" data-title="THE HOUR WHEN WE SHALL MEET AGAIN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="102_the_hour_when_we_shall_meet_again" data-title="THE HOUR WHEN WE SHALL MEET AGAIN" data-chapter="" data-kind="intro" data-tags="motif/sleep,motif/love,motif/night,motif/rose"></span>
 
 
 (Composed during Illness, and in Absence.)  
@@ -730,7 +730,7 @@ la sua pietosa Signora piange, e piangendo risana!
 
 
 
-<span class="atom-split" data-atom="117_on_a_late_connubial_rupture_in_high_life" data-title="ON A LATE CONNUBIAL RUPTURE IN HIGH LIFE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="117_on_a_late_connubial_rupture_in_high_life" data-title="ON A LATE CONNUBIAL RUPTURE IN HIGH LIFE" data-chapter="" data-kind="intro" data-tags="motif/nakedness,concept/hope,motif/love,setting/orient,motif/home,motif/rose,concept/truth"></span>
 
 
 [PRINCE AND PRINCESS OF WALES]  
@@ -784,7 +784,7 @@ come due lucide gocce di rugiada che s’incontrano in un fiore.   20
 
 
 
-<span class="atom-split" data-atom="152_lewti_or_the_circassian_love-chaunt" data-title="LEWTI OR THE CIRCASSIAN LOVE-CHAUNT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="152_lewti_or_the_circassian_love-chaunt" data-title="LEWTI OR THE CIRCASSIAN LOVE-CHAUNT" data-chapter="" data-kind="intro" data-tags="motif/moon,archetype/shadow,concept/hope,concept/beauty,motif/love,motif/well,motif/river,motif/birds,motif/sleep,motif/night,motif/nightingale"></span>
 
 
 At midnight by the stream I roved,  
@@ -962,7 +962,7 @@ Domani Lewti potrà esser benigna.
 
 
 
-<span class="atom-split" data-atom="170_from_the_german" data-title="FROM THE GERMAN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="170_from_the_german" data-title="FROM THE GERMAN" data-chapter="" data-kind="intro" data-tags="motif/wind,motif/well"></span>
 
 
 Know’st thou the land where the pale citrons grow,  
@@ -986,7 +986,7 @@ Laggiù con te, oh, laggiù vorrei andare!
 
 
 
-<span class="atom-split" data-atom="171_water_ballad" data-title="WATER BALLAD" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="171_water_ballad" data-title="WATER BALLAD" data-chapter="" data-kind="intro" data-tags="archetype/lover,motif/home,motif/wind"></span>
 
 
 FROM THE FRENCH  
@@ -1048,7 +1048,7 @@ per sempre al mio fianco.’
 
 
 
-<span class="atom-split" data-atom="177_names" data-title="NAMES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="177_names" data-title="NAMES" data-chapter="" data-kind="intro" data-tags="character/lucrece"></span>
 
 
 [FROM LESSING]  
@@ -1086,7 +1086,7 @@ solo, solo chiamami Tua.’
 
 
 
-<span class="atom-split" data-atom="178_philadelphia" data-title="PHILADELPHIA" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="178_philadelphia" data-title="PHILADELPHIA" data-chapter="" data-kind="intro" data-tags="form/epigram"></span>
 
 
 in  
@@ -1152,7 +1152,7 @@ P. R.
 
 
 
-<span class="atom-split" data-atom="181_westphalian_song" data-title="WESTPHALIAN SONG" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="181_westphalian_song" data-title="WESTPHALIAN SONG" data-chapter="" data-kind="intro" data-tags="form/translation,motif/love"></span>
 
 
 [The following is an almost literal [[forms/translation|translation]] of a very old and very  
@@ -1188,7 +1188,7 @@ di’, vengo domani.
 
 
 
-<span class="atom-split" data-atom="185_love" data-title="LOVE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="185_love" data-title="LOVE" data-chapter="" data-kind="intro" data-tags="motif/love,motif/dreams,concept/hope,motif/well,motif/night,motif/death,motif/cave,concept/madness,motif/leaves,motif/soul,concept/fear,concept/pride"></span>
 
 
 All thoughts, all passions, all delights,  
@@ -1392,7 +1392,7 @@ la mia lucente e bellissima Sposa.
 
 
 
-<span class="atom-split" data-atom="191_the_keepsake" data-title="THE KEEPSAKE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="191_the_keepsake" data-title="THE KEEPSAKE" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/bells,motif/rose,motif/love,concept/beauty,motif/flowers,motif/spring,concept/hope,motif/snow,motif/river"></span>
 
 
 The tedded hay, the first fruits of the soil,  
@@ -1482,7 +1482,7 @@ e non avrebbe portato d’allora altro nome che il mio!
 
 
 
-<span class="atom-split" data-atom="202_to_asra" data-title="TO ASRA" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="202_to_asra" data-title="TO ASRA" data-chapter="" data-kind="intro" data-tags="motif/love,motif/snow,concept/eternity"></span>
 
 
 Are there two things, of all which men possess,  
@@ -1522,7 +1522,7 @@ la tua sorte, penso, sarebbe il Cielo, la tua età, l’[[concepts/eternity|Eter
 
 
 
-<span class="atom-split" data-atom="204_loves_sanctuary" data-title="LOVE’S SANCTUARY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="204_loves_sanctuary" data-title="LOVE’S SANCTUARY" data-chapter="" data-kind="intro" data-tags="motif/love,motif/night"></span>
 
 
 This yearning heart ([[motifs/love|Love]]! witness what I say)  
@@ -1544,7 +1544,7 @@ come santi Sacerdoti, che non osano pensare male.
 
 
 
-<span class="atom-split" data-atom="207_the_picture_or_the_lovers_resolution" data-title="THE PICTURE OR THE LOVER’S RESOLUTION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="207_the_picture_or_the_lovers_resolution" data-title="THE PICTURE OR THE LOVER’S RESOLUTION" data-chapter="" data-kind="intro" data-tags="motif/leaves,motif/summer,motif/spring,concept/melancholy,motif/love,motif/soul,motif/noon,motif/lamb,archetype/fool,motif/river,motif/bees,motif/desert"></span>
 
 
 Through weeds and thorns, and matted underwood  
@@ -1930,7 +1930,7 @@ e posso esserle guida per tutto il lungo bosco.
 
 
 
-<span class="atom-split" data-atom="217_the_happy_husband" data-title="THE HAPPY HUSBAND" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="217_the_happy_husband" data-title="THE HAPPY HUSBAND" data-chapter="" data-kind="intro" data-tags="form/fragment,motif/love,motif/sleep,motif/desert,motif/wheel,motif/soul,concept/self"></span>
 
 
 A [[forms/fragment|FRAGMENT]]  
@@ -1992,7 +1992,7 @@ che pare, e pure non può essere, maggiore!
 
 
 
-<span class="atom-split" data-atom="219_the_exchange" data-title="THE EXCHANGE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="219_the_exchange" data-title="THE EXCHANGE" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 We pledged our hearts, my [[motifs/love|love]] and I, —  
@@ -2020,7 +2020,7 @@ Avevamo scambiato i cuori davvero.
 
 
 
-<span class="atom-split" data-atom="227_separation" data-title="SEPARATION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="227_separation" data-title="SEPARATION" data-chapter="" data-kind="intro" data-tags="motif/blood,concept/fear,concept/pride,motif/storm,motif/love,character/bottom,motif/desert"></span>
 
 
 A sworded man whose trade is [[motifs/blood|blood]],  
@@ -2084,7 +2084,7 @@ non mezzo bastante per separarmi da Te!
 
 
 
-<span class="atom-split" data-atom="231_farewell_to_love" data-title="FAREWELL TO LOVE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="231_farewell_to_love" data-title="FAREWELL TO LOVE" data-chapter="" data-kind="intro" data-tags="motif/love,concept/truth,archetype/child,concept/pride,concept/self,motif/dreams"></span>
 
 
 Farewell, sweet [[motifs/love|Love]]! yet blame you not my [[concepts/truth|truth]];  
@@ -2124,7 +2124,7 @@ con pensieri che mi piacciono meno, e meno mi tradiscono.
 
 
 
-<span class="atom-split" data-atom="240_the_visionary_hope" data-title="THE VISIONARY HOPE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="240_the_visionary_hope" data-title="THE VISIONARY HOPE" data-chapter="" data-kind="intro" data-tags="concept/hope,motif/prayer,concept/body,concept/nature,motif/dreams,motif/sleep,motif/night,motif/pain,motif/love,concept/despair,archetype/ghost,motif/summer"></span>
 
 
 Sad lot, to have no [[concepts/hope|Hope]]! Though lowly kneeling  
@@ -2192,7 +2192,7 @@ tal forza ch’egli benedirebbe le sue pene e vivrebbe.
 
 
 
-<span class="atom-split" data-atom="245_reason_for_loves_blindness" data-title="REASON FOR LOVE’S BLINDNESS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="245_reason_for_loves_blindness" data-title="REASON FOR LOVE’S BLINDNESS" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 I have heard of reasons manifold  
@@ -2220,7 +2220,7 @@ lo vede col cuore.
 
 
 
-<span class="atom-split" data-atom="266_first_advent_of_love" data-title="FIRST ADVENT OF LOVE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="266_first_advent_of_love" data-title="FIRST ADVENT OF LOVE" data-chapter="" data-kind="intro" data-tags="motif/love,concept/hope,motif/wind,archetype/shadow"></span>
 
 
 O fair is [[motifs/love|Love]]’s first [[concepts/hope|hope]] to gentle mind!  
@@ -2244,7 +2244,7 @@ l’incontra con la fronte levata, e sospende la mietitura.
 
 
 
-<span class="atom-split" data-atom="272_constancy_to_an_ideal_object" data-title="CONSTANCY TO AN IDEAL OBJECT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="272_constancy_to_an_ideal_object" data-title="CONSTANCY TO AN IDEAL OBJECT" data-chapter="" data-kind="intro" data-tags="concept/nature,motif/storm,concept/hope,concept/despair,motif/death,motif/well,motif/love,motif/home,motif/moon,motif/dawn,motif/snow,archetype/shadow"></span>
 
 
 Since all that beat about in [[concepts/nature|Nature]]’s range,  
@@ -2320,7 +2320,7 @@ né sa che è lui a fare l’[[archetypes/shadow|ombra]] che insegue!
 
 
 
-<span class="atom-split" data-atom="280_to_mary_pridham" data-title="TO MARY PRIDHAM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="280_to_mary_pridham" data-title="TO MARY PRIDHAM" data-chapter="" data-kind="intro" data-tags="concept/hope,motif/crown"></span>
 
 
 AFTERWARDS MRS. DERWENT COLERIDGE  
@@ -2360,7 +2360,7 @@ S. T. COLERIDGE.
 
 
 
-<span class="atom-split" data-atom="281_alice_du_clos_or_the_forked_tongue" data-title="ALICE DU CLOS OR THE FORKED TONGUE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="281_alice_du_clos_or_the_forked_tongue" data-title="ALICE DU CLOS OR THE FORKED TONGUE" data-chapter="" data-kind="intro" data-tags="motif/dawn,concept/doubt,archetype/child,motif/moon,motif/garden,motif/snow,concept/fear,motif/well,character/speed,motif/leaves,motif/rose,motif/horse"></span>
 
 
 A BALLAD  
@@ -2764,7 +2764,7 @@ giace sanguinante sulla radura.
 
 
 
-<span class="atom-split" data-atom="282_loves_burial-place" data-title="LOVE’S BURIAL-PLACE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="282_loves_burial-place" data-title="LOVE’S BURIAL-PLACE" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 Lady. If [[motifs/love|Love]] be dead —  
@@ -2798,7 +2798,7 @@ e morì infine di Consunzione.’
 
 
 
-<span class="atom-split" data-atom="291_love_and_friendship_opposite" data-title="LOVE AND FRIENDSHIP OPPOSITE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="291_love_and_friendship_opposite" data-title="LOVE AND FRIENDSHIP OPPOSITE" data-chapter="" data-kind="intro" data-tags="concept/friendship,motif/love,concept/nature"></span>
 
 
 Her attachment may differ from yours in degree,  
@@ -2826,7 +2826,7 @@ dovrete abbassare il vostro al suo.
 
 
 
-<span class="atom-split" data-atom="292_not_at_home" data-title="NOT AT HOME" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="292_not_at_home" data-title="NOT AT HOME" data-chapter="" data-kind="intro" data-tags="concept/jealousy,motif/love,motif/sleep"></span>
 
 
 That [[concepts/jealousy|Jealousy]] may rule a mind  
@@ -2862,7 +2862,7 @@ e proprio ora non si può vedere.
 
 
 
-<span class="atom-split" data-atom="356_sentimental" data-title="SENTIMENTAL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="356_sentimental" data-title="SENTIMENTAL" data-chapter="" data-kind="intro" data-tags="motif/rose"></span>
 
 
 The [[motifs/rose|rose]] that blushes like the morn,  
@@ -2904,7 +2904,7 @@ per la prima volta in P. and D. W., 1877, ii. 373.
 
 
 
-<span class="atom-split" data-atom="358_the_alternative" data-title="THE ALTERNATIVE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="358_the_alternative" data-title="THE ALTERNATIVE" data-chapter="" data-kind="intro" data-tags="motif/love,character/monks,motif/river"></span>
 
 
 This way or that, ye Powers above me!  
@@ -2938,7 +2938,7 @@ per la prima volta nel 1893.
 
 
 
-<span class="atom-split" data-atom="423_ben_jonson_a_nymphs_passion" data-title="BEN JONSON: A NYMPH’S PASSION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="423_ben_jonson_a_nymphs_passion" data-title="BEN JONSON: A NYMPH’S PASSION" data-chapter="" data-kind="intro" data-tags="motif/love,concept/fear,motif/summer,concept/doubt,motif/leaves"></span>
 
 
 I [[motifs/love|love]], and he loves me again,  

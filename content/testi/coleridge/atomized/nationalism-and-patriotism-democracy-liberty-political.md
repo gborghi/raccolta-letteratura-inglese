@@ -16,7 +16,7 @@ TO THE HONOURABLE MR. ERSKINE · KOSKIUSKO · TO LORD STANHOPE · TO EARL STANHO
 
 
 
-<span class="atom-split" data-atom="082_to_the_honourable_mr_erskine" data-title="TO THE HONOURABLE MR. ERSKINE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="082_to_the_honourable_mr_erskine" data-title="TO THE HONOURABLE MR. ERSKINE" data-chapter="" data-kind="intro" data-tags="concept/freedom,character/erskine,concept/sublime,concept/hope,concept/nature,motif/summer"></span>
 
 
 When British [[concepts/freedom|Freedom]] for an happier land  
@@ -56,7 +56,7 @@ arde ancora l'ampio Cielo del suo diffuso incendio.
 
 
 
-<span class="atom-split" data-atom="086_koskiusko" data-title="KOSKIUSKO" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="086_koskiusko" data-title="KOSKIUSKO" data-chapter="" data-kind="intro" data-tags="motif/death,form/dirge,concept/hope,concept/freedom,motif/time,concept/despair,motif/soul"></span>
 
 
 O what a loud and fearful shriek was there,  
@@ -96,7 +96,7 @@ per pura ostinazione, e per malata [[concepts/despair|disperazione]] dell'[[moti
 
 
 
-<span class="atom-split" data-atom="093_to_lord_stanhope" data-title="TO LORD STANHOPE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="093_to_lord_stanhope" data-title="TO LORD STANHOPE" data-chapter="" data-kind="intro" data-tags="form/hymn,motif/dust,motif/grave,concept/ambition,motif/soul,concept/nature,concept/honour"></span>
 
 
 ON READING HIS LATE PROTEST IN THE HOUSE OF LORDS  
@@ -142,7 +142,7 @@ UNO DEL POPOLO.
 
 
 
-<span class="atom-split" data-atom="094_to_earl_stanhope" data-title="TO EARL STANHOPE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="094_to_earl_stanhope" data-title="TO EARL STANHOPE" data-chapter="" data-kind="intro" data-tags="concept/pride,motif/love,concept/freedom"></span>
 
 
 Not, STANHOPE! with the Patriot’s doubtful name  
@@ -182,7 +182,7 @@ Campione della [[concepts/freedom|Libertà]] e del suo Dio, rallegrati!
 
 
 
-<span class="atom-split" data-atom="112_literal_translation" data-title="LITERAL TRANSLATION." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="112_literal_translation" data-title="LITERAL TRANSLATION." data-chapter="" data-kind="intro" data-tags="motif/death,motif/time,motif/well,character/christ,archetype/tyrant,motif/leaves,character/brutus,concept/faith,motif/soul,archetype/shadow,archetype/innocent,motif/pain"></span>
 
 
 Leaving the gates of Darkness, O [[motifs/death|Death]]! hasten thou to a Race yoked to  
@@ -528,7 +528,7 @@ Per i vv. 470-74 vide ante var. dei vv. 130 sgg.
 
 
 
-<span class="atom-split" data-atom="116_verses_addressed_to_j_horne_tooke_and_the_company_who_met_on_june_28th_1796" data-title="VERSES: ADDRESSED TO J. HORNE TOOKE AND THE COMPANY WHO MET ON JUNE 28TH, 1796," data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="116_verses_addressed_to_j_horne_tooke_and_the_company_who_met_on_june_28th_1796" data-title="VERSES: ADDRESSED TO J. HORNE TOOKE AND THE COMPANY WHO MET ON JUNE 28TH, 1796," data-chapter="" data-kind="intro" data-tags="motif/dawn,motif/night,motif/leaves,concept/truth,concept/freedom,motif/lightning,motif/sleep,motif/tears,archetype/orphan,motif/blood,motif/death,motif/prison"></span>
 
 
 TO CELEBRATE HIS POLL AT THE WESTMINSTER ELECTION  
@@ -646,7 +646,7 @@ non ai Tiranni ma alla Tirannia!
 
 
 
-<span class="atom-split" data-atom="148_original_poetry" data-title="ORIGINAL POETRY." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="148_original_poetry" data-title="ORIGINAL POETRY." data-chapter="" data-kind="intro" data-tags="concept/freedom,concept/guilt,motif/home,motif/time"></span>
 
 
 The following excellent Ode will be in unison with the feelings of every  
@@ -700,7 +700,7 @@ copia corretta.
 
 
 
-<span class="atom-split" data-atom="149_argument_1" data-title="ARGUMENT." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="149_argument_1" data-title="ARGUMENT." data-chapter="" data-kind="intro" data-tags="concept/nature,motif/love,histref/french_revolution,motif/storm,concept/hope,concept/freedom,concept/sublime"></span>
 
 
 ‘First Stanza. An invocation to those objects in [[concepts/nature|Nature]] the
@@ -788,7 +788,7 @@ Vivere fra i venti e covare sulle onde
 
 
 
-<span class="atom-split" data-atom="176_the_british_striplings_war-song_imitated_from_stolberg" data-title="THE BRITISH STRIPLING’S WAR-SONG IMITATED FROM STOLBERG" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="176_the_british_striplings_war-song_imitated_from_stolberg" data-title="THE BRITISH STRIPLING’S WAR-SONG IMITATED FROM STOLBERG" data-chapter="" data-kind="intro" data-tags="motif/childhood,motif/night,motif/death,archetype/hero,motif/city"></span>
 
 
 Yes, noble old Warrior! this heart has beat high,  

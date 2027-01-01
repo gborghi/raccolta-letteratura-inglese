@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/whitman/atomized/026_song_of_myself" data-author="Whitman" data-workhref="works/song-of-myself-(whitman)" data-aliases="{&quot;026_song_of_myself&quot;:&quot;chapter_01&quot;}"></div>
 
 
-<span class="atom-split" data-atom="chapter_01" data-title="Song of Myself — Chapter 1" data-chapter="Chapter 01" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_01" data-title="Song of Myself — Chapter 1" data-chapter="Chapter 01" data-kind="chapter" data-tags="motif/soul,motif/summer,motif/blood,motif/death,concept/nature"></span>
 
 # [[works/song-(poe)|Song]] of Myself
 
@@ -34,7 +34,7 @@ Retiring back a while sufficed at what they are, but never forgotten,
 I harbor for good or bad, I permit to speak at every hazard,  
 [[concepts/nature|Nature]] without check with original energy.
 
-<span class="atom-split" data-atom="chapter_02" data-title="Song of Myself — Chapter 2" data-chapter="Chapter 02" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_02" data-title="Song of Myself — Chapter 2" data-chapter="Chapter 02" data-kind="chapter" data-tags="motif/love,motif/blood,motif/leaves,motif/wind,motif/hill,motif/noon,motif/night,concept/self"></span>
 
 
 2  
@@ -81,7 +81,7 @@ You shall listen to all sides and filter them from your [[concepts/self|self]].
 
 
 
-<span class="atom-split" data-atom="chapter_03" data-title="Song of Myself — Chapter 3" data-chapter="Chapter 03" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_03" data-title="Song of Myself — Chapter 3" data-chapter="Chapter 03" data-kind="chapter" data-tags="concept/identity,motif/well,motif/horse,motif/soul,motif/dance,motif/night,motif/road"></span>
 
 
 3  
@@ -133,7 +133,7 @@ Exactly the value of one and exactly the value of two, and which is ahead?
 
 
 
-<span class="atom-split" data-atom="chapter_04" data-title="Song of Myself — Chapter 4" data-chapter="Chapter 04" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_04" data-title="Song of Myself — Chapter 4" data-chapter="Chapter 04" data-kind="chapter" data-tags="motif/city,motif/love"></span>
 
 
 4  
@@ -163,7 +163,7 @@ I have no mockings or arguments, I witness and wait.
 
 
 
-<span class="atom-split" data-atom="chapter_05" data-title="Song of Myself — Chapter 5" data-chapter="Chapter 05" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_05" data-title="Song of Myself — Chapter 5" data-chapter="Chapter 05" data-kind="chapter" data-tags="motif/soul,motif/summer,motif/love,motif/leaves"></span>
 
 
 5  
@@ -196,7 +196,7 @@ poke-weed.
 
 
 
-<span class="atom-split" data-atom="chapter_06" data-title="Song of Myself — Chapter 6" data-chapter="Chapter 06" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_06" data-title="Song of Myself — Chapter 6" data-chapter="Chapter 06" data-kind="chapter" data-tags="archetype/child,motif/flag,motif/well,motif/death"></span>
 
 
 6  
@@ -254,7 +254,7 @@ And to die is different from what any one supposed, and luckier.
 
 
 
-<span class="atom-split" data-atom="chapter_07" data-title="Song of Myself — Chapter 7" data-chapter="Chapter 07" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_07" data-title="Song of Myself — Chapter 7" data-chapter="Chapter 07" data-kind="chapter" data-tags="motif/death,motif/stars,motif/love,motif/tears"></span>
 
 
 7  
@@ -286,7 +286,7 @@ And am around, tenacious, acquisitive, tireless, and cannot be shaken away.
 
 
 
-<span class="atom-split" data-atom="chapter_08" data-title="Song of Myself — Chapter 8" data-chapter="Chapter 08" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_08" data-title="Song of Myself — Chapter 8" data-chapter="Chapter 08" data-kind="chapter" data-tags="motif/time,motif/hill,concept/suicide,character/pistol,motif/snow,motif/home"></span>
 
 
 8  
@@ -324,7 +324,7 @@ I mind them or the show or resonance of them--I come and I depart.
 
 
 
-<span class="atom-split" data-atom="chapter_09" data-title="Song of Myself — Chapter 9" data-chapter="Chapter 09" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_09" data-title="Song of Myself — Chapter 9" data-chapter="Chapter 09" data-kind="chapter" data-tags="motif/time,motif/cross"></span>
 
 
 9  
@@ -341,7 +341,7 @@ And roll head over heels and tangle my hair full of wisps.
 
 
 
-<span class="atom-split" data-atom="chapter_10" data-title="Song of Myself — Chapter 10" data-chapter="Chapter 10" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_10" data-title="Song of Myself — Chapter 10" data-chapter="Chapter 10" data-kind="chapter" data-tags="setting/mountains,motif/night,motif/fire,motif/leaves,motif/time,motif/marriage,motif/cross,motif/water,concept/body,motif/well"></span>
 
 
 10  
@@ -383,7 +383,7 @@ I had him sit next me at table, my [[motifs/fire|fire]]-lock lean’d in the cor
 
 
 
-<span class="atom-split" data-atom="chapter_11" data-title="Song of Myself — Chapter 11" data-chapter="Chapter 11" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_11" data-title="Song of Myself — Chapter 11" data-chapter="Chapter 11" data-kind="chapter" data-tags="motif/window,motif/water"></span>
 
 
 11  
@@ -417,7 +417,7 @@ They do not think whom they souse with spray.
 
 
 
-<span class="atom-split" data-atom="chapter_12" data-title="Song of Myself — Chapter 12" data-chapter="Chapter 12" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_12" data-title="Song of Myself — Chapter 12" data-chapter="Chapter 12" data-kind="chapter" data-tags="motif/fire"></span>
 
 
 12  
@@ -437,7 +437,7 @@ They do not hasten, each man hits in his place.
 
 
 
-<span class="atom-split" data-atom="chapter_13" data-title="Song of Myself — Chapter 13" data-chapter="Chapter 13" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_13" data-title="Song of Myself — Chapter 13" data-chapter="Chapter 13" data-kind="chapter" data-tags="motif/love,motif/well,motif/crown"></span>
 
 
 13  
@@ -478,7 +478,7 @@ And the look of the bay mare shames silliness out of me.
 
 
 
-<span class="atom-split" data-atom="chapter_14" data-title="Song of Myself — Chapter 14" data-chapter="Chapter 14" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_14" data-title="Song of Myself — Chapter 14" data-chapter="Chapter 14" data-kind="chapter" data-tags="motif/night,motif/sleep"></span>
 
 
 14  
@@ -511,7 +511,7 @@ Scattering it freely forever.
 
 
 
-<span class="atom-split" data-atom="chapter_15" data-title="Song of Myself — Chapter 15" data-chapter="Chapter 15" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_15" data-title="Song of Myself — Chapter 15" data-chapter="Chapter 15" data-kind="chapter" data-tags="motif/home,archetype/king,motif/cross,motif/wheel,motif/sleep,motif/love,archetype/child,motif/machine,motif/time,motif/clock,motif/seasons,motif/winter"></span>
 
 
 15  
@@ -619,7 +619,7 @@ And of these one and all I weave the song of myself.
 
 
 
-<span class="atom-split" data-atom="chapter_16" data-title="Song of Myself — Chapter 16" data-chapter="Chapter 16" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_16" data-title="Song of Myself — Chapter 16" data-chapter="Chapter 16" data-kind="chapter" data-tags="motif/well,archetype/child,motif/home,motif/snow,motif/seasons,archetype/artist"></span>
 
 
 16  
@@ -663,7 +663,7 @@ The palpable is in its place and the impalpable is in its place.)
 
 
 
-<span class="atom-split" data-atom="chapter_17" data-title="Song of Myself — Chapter 17" data-chapter="Chapter 17" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_17" data-title="Song of Myself — Chapter 17" data-chapter="Chapter 17" data-kind="chapter" data-tags="form/riddle,motif/water"></span>
 
 
 17  
@@ -703,7 +703,7 @@ And the numberless unknown heroes equal to the greatest heroes known!
 
 
 
-<span class="atom-split" data-atom="chapter_19" data-title="Song of Myself — Chapter 19" data-chapter="Chapter 19" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_19" data-title="Song of Myself — Chapter 19" data-chapter="Chapter 19" data-kind="chapter" data-tags="motif/well"></span>
 
 
 19  
@@ -735,7 +735,7 @@ I might not tell everybody, but I will tell you.
 
 
 
-<span class="atom-split" data-atom="chapter_20" data-title="Song of Myself — Chapter 20" data-chapter="Chapter 20" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_20" data-title="Song of Myself — Chapter 20" data-chapter="Chapter 20" data-kind="chapter" data-tags="motif/time,archetype/child,motif/night"></span>
 
 
 20  
@@ -794,7 +794,7 @@ And I know the amplitude of [[motifs/time|time]].
 
 
 
-<span class="atom-split" data-atom="chapter_21" data-title="Song of Myself — Chapter 21" data-chapter="Chapter 21" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_21" data-title="Song of Myself — Chapter 21" data-chapter="Chapter 21" data-kind="chapter" data-tags="concept/body,motif/soul,concept/pride,motif/night,motif/stars,motif/summer,setting/mountains,motif/moon,motif/river,archetype/lover,motif/love"></span>
 
 
 21  
@@ -840,7 +840,7 @@ We hurt each other as the bridegroom and the bride hurt each other.
 
 
 
-<span class="atom-split" data-atom="chapter_22" data-title="Song of Myself — Chapter 22" data-chapter="Chapter 22" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_22" data-title="Song of Myself — Chapter 22" data-chapter="Chapter 22" data-kind="chapter" data-tags="motif/sleep,concept/reform,concept/fear,motif/well,concept/wonder"></span>
 
 
 22  
@@ -888,7 +888,7 @@ The [[concepts/wonder|wonder]] is always and always how there can be a mean man 
 
 
 
-<span class="atom-split" data-atom="chapter_23" data-title="Song of Myself — Chapter 23" data-chapter="Chapter 23" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_23" data-title="Song of Myself — Chapter 23" data-chapter="Chapter 23" data-kind="chapter" data-tags="concept/faith,motif/time,concept/wonder,motif/ship,concept/freedom"></span>
 
 
 23  
@@ -926,7 +926,7 @@ plot and conspire.
 
 
 
-<span class="atom-split" data-atom="chapter_24" data-title="Song of Myself — Chapter 24" data-chapter="Chapter 24" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_24" data-title="Song of Myself — Chapter 24" data-chapter="Chapter 24" data-kind="chapter" data-tags="setting/manhattan,concept/democracy,motif/stars,motif/death,motif/prayer,concept/body,motif/blood,motif/flag,concept/friendship,motif/window,archetype/innocent"></span>
 
 
 24  
@@ -1025,7 +1025,7 @@ The mocking taunt, See then whether you shall be master!
 
 
 
-<span class="atom-split" data-atom="chapter_25" data-title="Song of Myself — Chapter 25" data-chapter="Chapter 25" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_25" data-title="Song of Myself — Chapter 25" data-chapter="Chapter 25" data-kind="chapter" data-tags="motif/soul,motif/frost"></span>
 
 
 25  
@@ -1063,7 +1063,7 @@ With the hush of my lips I wholly confound the skeptic.
 
 
 
-<span class="atom-split" data-atom="chapter_26" data-title="Song of Myself — Chapter 26" data-chapter="Chapter 26" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_26" data-title="Song of Myself — Chapter 26" data-chapter="Chapter 26" data-kind="chapter" data-tags="motif/birds,motif/love,motif/city,motif/night,concept/friendship,motif/death,motif/bells,motif/fire,motif/flag,character/chorus"></span>
 
 
 26  
@@ -1128,7 +1128,7 @@ To touch my person to some one else’s is about as much as I can stand.
 
 
 
-<span class="atom-split" data-atom="chapter_28" data-title="Song of Myself — Chapter 28" data-chapter="Chapter 28" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_28" data-title="Song of Myself — Chapter 28" data-chapter="Chapter 28" data-kind="chapter" data-tags="concept/identity,motif/blood,motif/lightning,motif/desert,archetype/villain"></span>
 
 
 28  
@@ -1180,7 +1180,7 @@ Landscapes projected masculine, full-sized and golden.
 
 
 
-<span class="atom-split" data-atom="chapter_30" data-title="Song of Myself — Chapter 30" data-chapter="Chapter 30" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_30" data-title="Song of Myself — Chapter 30" data-chapter="Chapter 30" data-kind="chapter" data-tags="motif/night,motif/soul"></span>
 
 
 30  
@@ -1207,7 +1207,7 @@ And until one and all shall delight us, and we them.
 
 
 
-<span class="atom-split" data-atom="chapter_31" data-title="Song of Myself — Chapter 31" data-chapter="Chapter 31" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_31" data-title="Song of Myself — Chapter 31" data-chapter="Chapter 31" data-kind="chapter" data-tags="motif/journey,motif/stars,motif/birds,motif/desire"></span>
 
 
 31  
@@ -1240,7 +1240,7 @@ I follow quickly, I ascend to the nest in the fissure of the cliff.
 
 
 
-<span class="atom-split" data-atom="chapter_32" data-title="Song of Myself — Chapter 32" data-chapter="Chapter 32" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_32" data-title="Song of Myself — Chapter 32" data-chapter="Chapter 32" data-kind="chapter" data-tags="motif/animals,concept/self,concept/wonder,motif/love,concept/beauty,motif/well"></span>
 
 
 32  
@@ -1285,7 +1285,7 @@ Even as I stand or sit passing faster than you.
 
 
 
-<span class="atom-split" data-atom="chapter_33--part_01" data-title="Song of Myself — Chapter 33 (part 1)" data-chapter="Chapter 33" data-kind="excerpt"></span>
+<span class="atom-split" data-atom="chapter_33--part_01" data-title="Song of Myself — Chapter 33 (part 1)" data-chapter="Chapter 33" data-kind="excerpt" data-tags="motif/time,motif/stars,motif/city,motif/river,setting/mountains,motif/leaves,motif/ship,motif/water,motif/flag,setting/manhattan,motif/horse,motif/bees"></span>
 
 
 33  
@@ -1420,7 +1420,7 @@ I tread day and [[motifs/night|night]] such roads.
 
 
 
-<span class="atom-split" data-atom="chapter_33--part_02" data-title="Song of Myself — Chapter 33 (part 2)" data-chapter="Chapter 33" data-kind="excerpt"></span>
+<span class="atom-split" data-atom="chapter_33--part_02" data-title="Song of Myself — Chapter 33 (part 2)" data-chapter="Chapter 33" data-kind="excerpt" data-tags="motif/soul,motif/ship,motif/night,concept/beauty,setting/mountains,motif/city,concept/body,concept/courage,motif/death,motif/storm,motif/chalk,motif/desert"></span>
 
 
 I visit the orchards of spheres and look at the product,  
@@ -1537,7 +1537,7 @@ He gasps through the clot Mind not me--mind--the entrenchments.
 
 
 
-<span class="atom-split" data-atom="chapter_34" data-title="Song of Myself — Chapter 34" data-chapter="Chapter 34" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_34" data-title="Song of Myself — Chapter 34" data-chapter="Chapter 34" data-kind="chapter" data-tags="motif/blood,motif/horse,motif/summer,motif/clock"></span>
 
 
 34  
@@ -1583,7 +1583,7 @@ That is the tale of the murder of the four hundred and twelve young men.
 
 
 
-<span class="atom-split" data-atom="chapter_35" data-title="Song of Myself — Chapter 35" data-chapter="Chapter 35" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_35" data-title="Song of Myself — Chapter 35" data-chapter="Chapter 35" data-kind="chapter" data-tags="motif/time,motif/moon,motif/stars,motif/ship,motif/water,motif/fire,motif/clock,motif/night,motif/well,motif/silence"></span>
 
 
 35  
@@ -1643,7 +1643,7 @@ Toward twelve there in the beams of the [[motifs/moon|moon]] they surrender to u
 
 
 
-<span class="atom-split" data-atom="chapter_36" data-title="Song of Myself — Chapter 36" data-chapter="Chapter 36" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_36" data-title="Song of Myself — Chapter 36" data-chapter="Chapter 36" data-kind="chapter" data-tags="archetype/child,motif/stars,motif/death,motif/blood"></span>
 
 
 36  
@@ -1673,7 +1673,7 @@ These so, these irretrievable.
 
 
 
-<span class="atom-split" data-atom="chapter_37" data-title="Song of Myself — Chapter 37" data-chapter="Chapter 37" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_37" data-title="Song of Myself — Chapter 37" data-chapter="Chapter 37" data-kind="chapter" data-tags="concept/suffering,motif/prison,motif/pain,motif/night"></span>
 
 
 37  
@@ -1703,7 +1703,7 @@ I project my hat, sit shame-faced, and beg.
 
 
 
-<span class="atom-split" data-atom="chapter_38" data-title="Song of Myself — Chapter 38" data-chapter="Chapter 38" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_38" data-title="Song of Myself — Chapter 38" data-chapter="Chapter 38" data-kind="chapter" data-tags="motif/time,motif/dreams,motif/tears,motif/grave"></span>
 
 
 38  
@@ -1735,7 +1735,7 @@ Continue your annotations, continue your questionings.
 
 
 
-<span class="atom-split" data-atom="chapter_39" data-title="Song of Myself — Chapter 39" data-chapter="Chapter 39" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_39" data-title="Song of Myself — Chapter 39" data-chapter="Chapter 39" data-kind="chapter" data-tags="setting/mountains,motif/desire,motif/snow,concept/body"></span>
 
 
 39  
@@ -1759,7 +1759,7 @@ the glance of his eyes.
 
 
 
-<span class="atom-split" data-atom="chapter_40" data-title="Song of Myself — Chapter 40" data-chapter="Chapter 40" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_40" data-title="Song of Myself — Chapter 40" data-chapter="Chapter 40" data-kind="chapter" data-tags="concept/charity,motif/soul,character/speed,motif/home,motif/sleep,motif/night,concept/doubt"></span>
 
 
 40  
@@ -1812,7 +1812,7 @@ And when you rise in the morning you will find what I tell you is so.
 
 
 
-<span class="atom-split" data-atom="chapter_41" data-title="Song of Myself — Chapter 41" data-chapter="Chapter 41" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_41" data-title="Song of Myself — Chapter 41" data-chapter="Chapter 41" data-kind="chapter" data-tags="motif/well,motif/birds,motif/fire,motif/supernatural,motif/time"></span>
 
 
 41  
@@ -1868,7 +1868,7 @@ Putting myself here and now to the ambush’d womb of the shadows.
 
 
 
-<span class="atom-split" data-atom="chapter_42" data-title="Song of Myself — Chapter 42" data-chapter="Chapter 42" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_42" data-title="Song of Myself — Chapter 42" data-chapter="Chapter 42" data-kind="chapter" data-tags="motif/love,motif/death,concept/greed,motif/city,motif/well,motif/ship,concept/history"></span>
 
 
 42  
@@ -1940,7 +1940,7 @@ And what is reason? and what is [[motifs/love|love]]? and what is life?
 
 
 
-<span class="atom-split" data-atom="chapter_43" data-title="Song of Myself — Chapter 43" data-chapter="Chapter 43" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_43" data-title="Song of Myself — Chapter 43" data-chapter="Chapter 43" data-kind="chapter" data-tags="motif/time,concept/faith,motif/prayer,motif/journey,concept/doubt,concept/despair,motif/lightning,motif/blood,archetype/child"></span>
 
 
 43  
@@ -2008,7 +2008,7 @@ Nor the present, nor the least wisp that is known.
 
 
 
-<span class="atom-split" data-atom="chapter_44" data-title="Song of Myself — Chapter 44" data-chapter="Chapter 44" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_44" data-title="Song of Myself — Chapter 44" data-chapter="Chapter 44" data-kind="chapter" data-tags="motif/time,motif/clock,concept/eternity,motif/stars,motif/soul"></span>
 
 
 44  
@@ -2068,7 +2068,7 @@ Now on this spot I stand with my robust [[motifs/soul|soul]].
 
 
 
-<span class="atom-split" data-atom="chapter_45" data-title="Song of Myself — Chapter 45" data-chapter="Chapter 45" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_45" data-title="Song of Myself — Chapter 45" data-chapter="Chapter 45" data-kind="chapter" data-tags="motif/night,motif/river,concept/body,motif/time,archetype/lover"></span>
 
 
 45  
@@ -2123,7 +2123,7 @@ The great Camerado, the [[archetypes/lover|lover]] true for whom I pine will be 
 
 
 
-<span class="atom-split" data-atom="chapter_46" data-title="Song of Myself — Chapter 46" data-chapter="Chapter 46" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_46" data-title="Song of Myself — Chapter 46" data-chapter="Chapter 46" data-kind="chapter" data-tags="motif/time,motif/journey,motif/road,motif/water,motif/dawn,motif/hill,motif/sleep,motif/dreams"></span>
 
 
 46  
@@ -2181,7 +2181,7 @@ and laughingly dash with your hair.
 
 
 
-<span class="atom-split" data-atom="chapter_47" data-title="Song of Myself — Chapter 47" data-chapter="Chapter 47" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_47" data-title="Song of Myself — Chapter 47" data-chapter="Chapter 47" data-kind="chapter" data-tags="motif/love,concept/fear,motif/well,motif/time,motif/death,motif/water,motif/night"></span>
 
 
 47  
@@ -2239,7 +2239,7 @@ They and all would resume what I have told them.
 
 
 
-<span class="atom-split" data-atom="chapter_48" data-title="Song of Myself — Chapter 48" data-chapter="Chapter 48" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_48" data-title="Song of Myself — Chapter 48" data-chapter="Chapter 48" data-kind="chapter" data-tags="motif/soul,concept/body,concept/self,archetype/hero,motif/wheel,motif/death"></span>
 
 
 48  
@@ -2276,7 +2276,7 @@ Others will punctually come for ever and ever.
 
 
 
-<span class="atom-split" data-atom="chapter_49" data-title="Song of Myself — Chapter 49" data-chapter="Chapter 49" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_49" data-title="Song of Myself — Chapter 49" data-chapter="Chapter 49" data-kind="chapter" data-tags="motif/death,concept/mortality,concept/doubt,motif/stars,motif/autumn,motif/moon,motif/decay,motif/night"></span>
 
 
 49  
@@ -2313,7 +2313,7 @@ And debouch to the steady and central from the offspring great or small.
 
 
 
-<span class="atom-split" data-atom="chapter_50" data-title="Song of Myself — Chapter 50" data-chapter="Chapter 50" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_50" data-title="Song of Myself — Chapter 50" data-chapter="Chapter 50" data-kind="chapter" data-tags="concept/body,motif/sleep,motif/death,concept/union"></span>
 
 
 50  
@@ -2337,7 +2337,7 @@ life--it is Happiness.
 
 
 
-<span class="atom-split" data-atom="chapter_51" data-title="Song of Myself — Chapter 51" data-chapter="Chapter 51" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_51" data-title="Song of Myself — Chapter 51" data-chapter="Chapter 51" data-kind="chapter" data-tags="motif/well"></span>
 
 
 51  
@@ -2362,7 +2362,7 @@ Will you speak before I am gone? will you prove already too late?
 
 
 
-<span class="atom-split" data-atom="chapter_52" data-title="Song of Myself — Chapter 52" data-chapter="Chapter 52" data-kind="chapter"></span>
+<span class="atom-split" data-atom="chapter_52" data-title="Song of Myself — Chapter 52" data-chapter="Chapter 52" data-kind="chapter" data-tags="archetype/shadow,motif/love,motif/blood"></span>
 
 
 52  

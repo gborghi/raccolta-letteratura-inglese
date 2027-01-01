@@ -16,7 +16,7 @@ MONODY ON THE DEATH OF CHATTERTON · PAIN · ON RECEIVING AN ACCOUNT THAT HIS ON
 
 
 
-<span class="atom-split" data-atom="012_monody_on_the_death_of_chatterton" data-title="MONODY ON THE DEATH OF CHATTERTON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="012_monody_on_the_death_of_chatterton" data-title="MONODY ON THE DEATH OF CHATTERTON" data-chapter="" data-kind="intro" data-tags="character/christ,motif/soul,motif/love,concept/hope,motif/death,motif/well,concept/self,motif/dance,archetype/orphan,concept/poverty,motif/poison,concept/despair"></span>
 
 
 FIRST VERSION, IN [[characters/christ|CHRIST]]’S HOSPITAL BOOK — 1790  
@@ -214,7 +214,7 @@ E di librarmi oltre le tempeste con occhio eretto ed esultante!   90
 
 
 
-<span class="atom-split" data-atom="016_pain" data-title="PAIN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="016_pain" data-title="PAIN" data-chapter="" data-kind="intro" data-tags="concept/nature,concept/self,motif/pain,archetype/tyrant,motif/night"></span>
 
 
 Once could the Morn’s first beams, the healthful breeze,  
@@ -254,7 +254,7 @@ Prima che il polso selvaggio pulsasse angoscia per la [[motifs/night|notte]]!
 
 
 
-<span class="atom-split" data-atom="020_on_receiving_an_account_that_his_only_sisters_death_was_inevitable" data-title="ON RECEIVING AN ACCOUNT THAT HIS ONLY SISTER’S DEATH WAS INEVITABLE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="020_on_receiving_an_account_that_his_only_sisters_death_was_inevitable" data-title="ON RECEIVING AN ACCOUNT THAT HIS ONLY SISTER’S DEATH WAS INEVITABLE" data-chapter="" data-kind="intro" data-tags="motif/pain,concept/hope,motif/frost,motif/soul,motif/death"></span>
 
 
 The tear which mourn’d a brother’s fate scarce dry —  
@@ -294,7 +294,7 @@ Meglio morire, che vivere e non essere amato!
 
 
 
-<span class="atom-split" data-atom="021_on_seeing_a_youth_affectionately_welcomed_by_a_sister" data-title="ON SEEING A YOUTH AFFECTIONATELY WELCOMED BY A SISTER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="021_on_seeing_a_youth_affectionately_welcomed_by_a_sister" data-title="ON SEEING A YOUTH AFFECTIONATELY WELCOMED BY A SISTER" data-chapter="" data-kind="intro" data-tags="motif/death,motif/soul,motif/memory,motif/love,motif/grave"></span>
 
 
 I too a sister had! too cruel [[motifs/death|Death]]!  
@@ -334,7 +334,7 @@ Ché la Vita era miseria, e la [[motifs/grave|Tomba]] è Pace!
 
 
 
-<span class="atom-split" data-atom="045_the_gentle_look" data-title="THE GENTLE LOOK" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="045_the_gentle_look" data-title="THE GENTLE LOOK" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/flowers,motif/time,concept/hope,motif/tears"></span>
 
 
 Thou gentle Look, that didst my [[motifs/soul|soul]] beguile,  
@@ -374,7 +374,7 @@ Come il vivido Arcobaleno su un ruscello di salici.
 
 
 
-<span class="atom-split" data-atom="059_the_death_of_the_starling" data-title="THE DEATH OF THE STARLING" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="059_the_death_of_the_starling" data-title="THE DEATH OF THE STARLING" data-chapter="" data-kind="intro" data-tags="character/venus"></span>
 
 
 Lugete, O Veneres, Cupidinesque. — CATULLUS.  
@@ -408,7 +408,7 @@ Lievemente carezzan l’ala irrigidita.   10
 
 
 
-<span class="atom-split" data-atom="070_elegy_imitated_from_one_of_akensides_blank-verse_inscriptions" data-title="ELEGY IMITATED FROM ONE OF AKENSIDE’S BLANK-VERSE INSCRIPTIONS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="070_elegy_imitated_from_one_of_akensides_blank-verse_inscriptions" data-title="ELEGY IMITATED FROM ONE OF AKENSIDE’S BLANK-VERSE INSCRIPTIONS" data-chapter="" data-kind="intro" data-tags="motif/sleep,character/edmund,motif/love,motif/wind,concept/pride,concept/guilt,motif/rose,concept/faith,concept/truth"></span>
 
 
 Near the lone pile with ivy overspread,  
@@ -468,7 +468,7 @@ Che le Ricchezze non possono pagare [[motifs/love|Amore]] né [[concepts/truth|V
 
 
 
-<span class="atom-split" data-atom="072_the_outcast" data-title="THE OUTCAST" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="072_the_outcast" data-title="THE OUTCAST" data-chapter="" data-kind="intro" data-tags="motif/night,motif/death,concept/pride,motif/love"></span>
 
 
 Pale Roamer through the [[motifs/night|night]]! thou poor Forlorn!  
@@ -508,7 +508,7 @@ Egli, il gran Consolatore che regna lassù!
 
 
 
-<span class="atom-split" data-atom="078_lines_on_a_friend_who_died_of_a_frenzy_fever_induced_by_calumnious_reports" data-title="LINES ON A FRIEND WHO DIED OF A FRENZY FEVER INDUCED BY CALUMNIOUS REPORTS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="078_lines_on_a_friend_who_died_of_a_frenzy_fever_induced_by_calumnious_reports" data-title="LINES ON A FRIEND WHO DIED OF A FRENZY FEVER INDUCED BY CALUMNIOUS REPORTS" data-chapter="" data-kind="intro" data-tags="character/edmund,motif/grave,concept/truth,concept/fear,motif/poison,archetype/child,motif/pain,motif/lightning,concept/poverty,concept/indolence,concept/vanity,motif/well"></span>
 
 
 [[characters/edmund|Edmund]]! thy [[motifs/grave|grave]] with aching eye I scan,  
@@ -620,7 +620,7 @@ E volentieri [[motifs/sleep|dormirei]], pur con una zolla per guanciale!   50
 
 
 
-<span class="atom-split" data-atom="084_priestley" data-title="PRIESTLEY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="084_priestley" data-title="PRIESTLEY" data-chapter="" data-kind="intro" data-tags="concept/nature"></span>
 
 
 Though rous’d by that dark Vizir Riot rude  
@@ -660,7 +660,7 @@ Per sorridere con tenerezza al Figlio che la contempla!
 
 
 
-<span class="atom-split" data-atom="088_to_the_rev_w_l_bowles" data-title="TO THE REV. W. L. BOWLES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="088_to_the_rev_w_l_bowles" data-title="TO THE REV. W. L. BOWLES" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 FIRST VERSION, PRINTED IN ‘MORNING CHRONICLE’, DECEMBER 26, 1794  
@@ -702,7 +702,7 @@ VIII
 
 
 
-<span class="atom-split" data-atom="121_sonnet" data-title="SONNET" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="121_sonnet" data-title="SONNET" data-chapter="" data-kind="intro" data-tags="motif/death,concept/nature,motif/spring,concept/truth,motif/love"></span>
 
 
 [TO CHARLES LLOYD]  
@@ -744,7 +744,7 @@ Piange con non fuggevole [[motifs/love|amore]] l’Amico Attempato.
 
 
 
-<span class="atom-split" data-atom="131_to_the_rev_george_coleridge_of_ottery_st_mary_devon" data-title="TO THE REV. GEORGE COLERIDGE OF OTTERY ST. MARY, DEVON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="131_to_the_rev_george_coleridge_of_ottery_st_mary_devon" data-title="TO THE REV. GEORGE COLERIDGE OF OTTERY ST. MARY, DEVON" data-chapter="" data-kind="intro" data-tags="motif/prayer,motif/road,motif/love,motif/soul,motif/leaves,motif/storm,motif/poison,motif/childhood,motif/home,motif/silence,motif/winter,concept/hope"></span>
 
 
 With some [[works/poems-(chesterton)|Poems]]  
@@ -914,7 +914,7 @@ NETHER-STOWEY, SOMERSET, 26 maggio 1797.
 
 
 
-<span class="atom-split" data-atom="161_hexameters" data-title="HEXAMETERS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="161_hexameters" data-title="HEXAMETERS" data-chapter="" data-kind="intro" data-tags="motif/soul,motif/night,motif/fire,motif/prison,concept/truth,motif/pain,concept/solitude"></span>
 
 
 William, my teacher, my friend! dear William and dear Dorothea!
@@ -1018,7 +1018,7 @@ Avete tutto l’uno nell’altra; ma io sono solo, e vi voglio!
 
 
 
-<span class="atom-split" data-atom="174_home-sick" data-title="HOME-SICK" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="174_home-sick" data-title="HOME-SICK" data-chapter="" data-kind="intro" data-tags="setting/germany,motif/city,motif/summer,motif/marriage,motif/home"></span>
 
 
 WRITTEN IN [[settings/germany|GERMANY]]  
@@ -1064,7 +1064,7 @@ Tu brezza che giochi sulla riva d’Albione!
 
 
 
-<span class="atom-split" data-atom="235_to_two_sisters_mary_morgan_and_charlotte_brent" data-title="TO TWO SISTERS: [MARY MORGAN AND CHARLOTTE BRENT]" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="235_to_two_sisters_mary_morgan_and_charlotte_brent" data-title="TO TWO SISTERS: [MARY MORGAN AND CHARLOTTE BRENT]" data-chapter="" data-kind="intro" data-tags="motif/love,motif/blood,concept/nature,motif/soul,concept/body,motif/poison,motif/winter,motif/frost,concept/despair,concept/hope,motif/memory,motif/well"></span>
 
 
 A WANDERER’S FAREWELL  
@@ -1184,7 +1184,7 @@ E splendere nell’occhio, di tutto il resto del mondo.
 
 
 
-<span class="atom-split" data-atom="261_israels_lament" data-title="ISRAEL’S LAMENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="261_israels_lament" data-title="ISRAEL’S LAMENT" data-chapter="" data-kind="intro" data-tags="form/dirge,form/translation,motif/love,motif/death,motif/rose,archetype/lover,motif/tears,motif/blood,character/queen,archetype/king,motif/decay"></span>
 
 
 ‘A Hebrew [[forms/dirge|Dirge]], chaunted in the Great Synagogue, St. James’s Place,  
@@ -1318,7 +1318,7 @@ Sii tu il loro Consolatore, o Dio!
 
 
 
-<span class="atom-split" data-atom="275_homeless" data-title="HOMELESS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="275_homeless" data-title="HOMELESS" data-chapter="" data-kind="intro" data-tags="motif/home,motif/love,motif/memory"></span>
 
 
 ‘O! Christmas Day, Oh! happy day!  
@@ -1346,7 +1346,7 @@ Il desolato di cuore.
 
 
 
-<span class="atom-split" data-atom="300_loves_apparition_and_evanishment_an_allegoric_romance" data-title="LOVE’S APPARITION AND EVANISHMENT: AN ALLEGORIC ROMANCE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="300_loves_apparition_and_evanishment_an_allegoric_romance" data-title="LOVE’S APPARITION AND EVANISHMENT: AN ALLEGORIC ROMANCE" data-chapter="" data-kind="intro" data-tags="motif/well,motif/garden,motif/sleep,concept/hope,motif/love,motif/death"></span>
 
 
 Like a lone Arab, old and blind,  
@@ -1412,7 +1412,7 @@ Da far morire di nuovo la [[concepts/hope|Speranza]].
 
 
 
-<span class="atom-split" data-atom="385_de_profundis_clamavi" data-title="DE PROFUNDIS CLAMAVI" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="385_de_profundis_clamavi" data-title="DE PROFUNDIS CLAMAVI" data-chapter="" data-kind="intro" data-tags="motif/wind,motif/leaves,motif/love,motif/death,motif/time,concept/body,archetype/shadow,motif/soul,concept/self,motif/snow,motif/frost,motif/dawn"></span>
 
 
 Come, come thou bleak December [[motifs/wind|wind]],  
@@ -1544,7 +1544,7 @@ Con note come di chi lima l’ottone.
 
 
 
-<span class="atom-split" data-atom="426_the_poetaster" data-title="THE POETASTER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="426_the_poetaster" data-title="THE POETASTER" data-chapter="" data-kind="intro" data-tags="motif/death,form/fragment"></span>
 
 
 Act I, Scene 1.
@@ -1596,7 +1596,7 @@ Ristampata come [[forms/fragment|Fragment]] No. 59, P. W., 1893, p. 460.
 
 
 
-<span class="atom-split" data-atom="430_mark_akenside" data-title="MARK AKENSIDE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="430_mark_akenside" data-title="MARK AKENSIDE" data-chapter="" data-kind="intro" data-tags="form/blank_verse,form/elegy,motif/summer,motif/water,motif/flowers,character/edmund,motif/love,concept/pride,motif/grave,motif/tears,concept/faith,motif/home"></span>
 
 
 [[forms/blank-verse|BLANK VERSE]] INSCRIPTIONS  

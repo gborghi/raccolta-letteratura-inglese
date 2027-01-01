@@ -16,7 +16,7 @@ AN INVOCATION · FIRST DRAFT: AN EFFUSION AT EVENING · MELANCHOLY · THE EOLIAN
 
 
 
-<span class="atom-split" data-atom="013_an_invocation" data-title="AN INVOCATION" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="013_an_invocation" data-title="AN INVOCATION" data-chapter="" data-kind="intro" data-tags="motif/well"></span>
 
 
 Sweet Muse! companion of my every hour!  
@@ -44,7 +44,7 @@ Spandi sui miei Lineamenti un rossore di Gioia!
 
 
 
-<span class="atom-split" data-atom="047_first_draft_an_effusion_at_evening" data-title="FIRST DRAFT: AN EFFUSION AT EVENING" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="047_first_draft_an_effusion_at_evening" data-title="FIRST DRAFT: AN EFFUSION AT EVENING" data-chapter="" data-kind="intro" data-tags="concept/imagination,motif/love,character/speed,motif/time,motif/memory,motif/soul,motif/winter,motif/spring,concept/hope,motif/pain,motif/dawn,motif/night"></span>
 
 
 WRITTEN IN AUGUST, 1792  
@@ -196,7 +196,7 @@ Finché gelida e umida la [[motifs/night|Notte]] senza luna discenda!
 
 
 
-<span class="atom-split" data-atom="076_melancholy" data-title="MELANCHOLY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="076_melancholy" data-title="MELANCHOLY" data-chapter="" data-kind="intro" data-tags="form/fragment"></span>
 
 
 A [[forms/fragment|FRAGMENT]]  
@@ -232,7 +232,7 @@ Strano era il sogno ——
 
 
 
-<span class="atom-split" data-atom="104_the_eolian_harp" data-title="THE EOLIAN HARP" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="104_the_eolian_harp" data-title="THE EOLIAN HARP" data-chapter="" data-kind="intro" data-tags="motif/love,motif/silence,archetype/lover,motif/flowers,motif/birds,motif/soul,motif/hill,motif/noon,motif/dance,concept/nature,character/christ,motif/well"></span>
 
 
 COMPOSED AT CLEVEDON, SOMERSETSHIRE  
@@ -376,7 +376,7 @@ Pace, e questa Casetta, e te, Fanciulla [[concepts/honour|onorata]] dal cuore!
 
 
 
-<span class="atom-split" data-atom="126_argument" data-title="ARGUMENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="126_argument" data-title="ARGUMENT" data-chapter="" data-kind="intro" data-tags="concept/providence,motif/time,concept/nature,setting/russia,concept/fear,motif/wind,concept/madness,motif/prison,concept/poverty,motif/love,concept/hope,motif/dance"></span>
 
 
 The Ode commences with an address to the Divine [[concepts/providence|Providence]] that  
@@ -748,7 +748,7 @@ L’Immagine di Dio, sorella dei Serafini.
 
 
 
-<span class="atom-split" data-atom="134_this_lime-tree_bower_my_prison" data-title="THIS LIME-TREE BOWER MY PRISON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="134_this_lime-tree_bower_my_prison" data-title="THIS LIME-TREE BOWER MY PRISON" data-chapter="" data-kind="intro" data-tags="motif/lamb,setting/london,motif/time,motif/garden,motif/well,motif/prison,motif/hill,motif/wind,motif/leaves,motif/water,archetype/shadow,concept/nature"></span>
 
 
 ADDRESSED TO CHARLES [[motifs/lamb|LAMB]], OF THE INDIA HOUSE, [[settings/london|LONDON]]  
@@ -928,7 +928,7 @@ Nessun suono è dissonante che parli di Vita.
 
 
 
-<span class="atom-split" data-atom="159_kubla_khan" data-title="KUBLA KHAN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="159_kubla_khan" data-title="KUBLA KHAN" data-chapter="" data-kind="intro" data-tags="character/kubla_khan,form/fragment,motif/summer,motif/garden,motif/sleep,motif/time,motif/rose,character/phantom,motif/mirror,archetype/lover,motif/pain,motif/river"></span>
 
 
 [[characters/kubla-khan|KUBLA KHAN]]: OR, A VISION IN A DREAM. A [[forms/fragment|FRAGMENT]]  
@@ -1154,7 +1154,7 @@ E ha bevuto il latte del Paradiso.
 
 
 
-<span class="atom-split" data-atom="184_mahomet" data-title="MAHOMET" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="184_mahomet" data-title="MAHOMET" data-chapter="" data-kind="intro" data-tags="motif/soul,archetype/prophet,motif/river"></span>
 
 
 Utter the song, O my [[motifs/soul|soul]]! the flight and return of Mohammed,  
@@ -1224,7 +1224,7 @@ Fantasmi di sublimità.
 
 
 
-<span class="atom-split" data-atom="220_ad_vilmum_axiologum" data-title="AD VILMUM AXIOLOGUM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="220_ad_vilmum_axiologum" data-title="AD VILMUM AXIOLOGUM" data-chapter="" data-kind="intro" data-tags="setting/mountains,motif/love"></span>
 
 
 TO WILLIAM WORDSWORTH
@@ -1296,7 +1296,7 @@ Sorgere al gonfiarsi del mare pieno di voci.
 
 
 
-<span class="atom-split" data-atom="297_reason" data-title="REASON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="297_reason" data-title="REASON" data-chapter="" data-kind="intro" data-tags="histref/dante"></span>
 
 
 [‘Finally, what is Reason? You have often asked me: and this  
@@ -1330,7 +1330,7 @@ Ciò che vedresti, se l’avessi scosso.’
 
 
 
-<span class="atom-split" data-atom="302_to_the_young_artist_kayser_of_kaserwerth" data-title="TO THE YOUNG ARTIST: KAYSER OF KASERWERTH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="302_to_the_young_artist_kayser_of_kaserwerth" data-title="TO THE YOUNG ARTIST: KAYSER OF KASERWERTH" data-chapter="" data-kind="intro" data-tags="concept/self,concept/nature,motif/well,concept/beauty"></span>
 
 
 Kayser! to whom, as to a second [[concepts/self|self]],  
@@ -1372,7 +1372,7 @@ Sii saggio! sii felice! e non dimenticarmi.
 
 
 
-<span class="atom-split" data-atom="378_fragments_from_a_notebook" data-title="FRAGMENTS FROM A NOTEBOOK" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="378_fragments_from_a_notebook" data-title="FRAGMENTS FROM A NOTEBOOK" data-chapter="" data-kind="intro" data-tags="motif/birds,archetype/shadow,form/fragment,motif/death,character/cain"></span>
 
 
 Circa 1796-   98  
@@ -1504,7 +1504,7 @@ Pubblicati per la prima volta in Notizbuch, 1896, p. 350.
 
 
 
-<span class="atom-split" data-atom="381_fragments" data-title="FRAGMENTS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="381_fragments" data-title="FRAGMENTS" data-chapter="" data-kind="intro" data-tags="motif/grave,concept/hope,character/speed,form/fragment"></span>
 
 
 O’er the raised earth the gales of evening sigh;  
@@ -1542,7 +1542,7 @@ from a Notebook.
 
 
 
-<span class="atom-split" data-atom="383_a_beck_in_winter" data-title="A BECK IN WINTER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="383_a_beck_in_winter" data-title="A BECK IN WINTER" data-chapter="" data-kind="intro" data-tags="motif/river,motif/rose,concept/hope,motif/death,motif/silence,motif/city,archetype/ghost,motif/moon,concept/beauty,concept/body,concept/self,motif/love"></span>
 
 
 Over the broad, the shallow, rapid stream,  
@@ -1676,7 +1676,7 @@ Dic. 1797. Pubblicati per la prima volta da un MS. nel 1893.
 
 
 
-<span class="atom-split" data-atom="387_epigram_on_kepler" data-title="EPIGRAM ON KEPLER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="387_epigram_on_kepler" data-title="EPIGRAM ON KEPLER" data-chapter="" data-kind="intro" data-tags="concept/hope,motif/prayer,concept/faith,motif/love,motif/well,motif/blood,motif/moon,concept/mercy,motif/night,motif/sleep,concept/nature,character/nurse"></span>
 
 
 FROM THE GERMAN  
@@ -1846,7 +1846,7 @@ raccolto 1893.
 
 
 
-<span class="atom-split" data-atom="389_translation_of_a_fragment_of_heraclitus" data-title="TRANSLATION OF A FRAGMENT OF HERACLITUS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="389_translation_of_a_fragment_of_heraclitus" data-title="TRANSLATION OF A FRAGMENT OF HERACLITUS" data-chapter="" data-kind="intro" data-tags="concept/truth,form/sketch,form/essay"></span>
 
 
 Not hers  
@@ -1880,7 +1880,7 @@ ii. 27. Prima raccolti 1893.
 
 
 
-<span class="atom-split" data-atom="397_a_simile" data-title="A SIMILE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="397_a_simile" data-title="A SIMILE" data-chapter="" data-kind="intro" data-tags="concept/fear"></span>
 
 
 As the shy hind, the soft-eyed gentle Brute  
@@ -1908,7 +1908,7 @@ Non datata. Ora pubblicata per la prima volta da un MS.
 
 
 
-<span class="atom-split" data-atom="401_trochaics" data-title="TROCHAICS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="401_trochaics" data-title="TROCHAICS" data-chapter="" data-kind="intro" data-tags="motif/pain,motif/love"></span>
 
 
 Thus she said, and, all around,  
@@ -1956,7 +1956,7 @@ La mia Penna ti darà licenza d’esser muta d’ora in poi.
 
 
 
-<span class="atom-split" data-atom="404_nonsense" data-title="NONSENSE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="404_nonsense" data-title="NONSENSE" data-chapter="" data-kind="intro" data-tags="motif/soul,concept/wonder,motif/death"></span>
 
 
 Sing impassionate [[motifs/soul|Soul]]! of Mohammed the complicate story:  
@@ -1980,7 +1980,7 @@ Ora pubblicati per la prima volta da un MS.
 
 
 
-<span class="atom-split" data-atom="405_a_plaintive_movement" data-title="A PLAINTIVE MOVEMENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="405_a_plaintive_movement" data-title="A PLAINTIVE MOVEMENT" data-chapter="" data-kind="intro" data-tags="motif/well,motif/soul,concept/hope,motif/wind,motif/leaves,motif/grave"></span>
 
 
 Go little Pipe! for ever I must leave thee,  
@@ -2016,7 +2016,7 @@ Ora pubblicati per la prima volta da un MS.
 
 
 
-<span class="atom-split" data-atom="407_nonsense_verses" data-title="NONSENSE VERSES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="407_nonsense_verses" data-title="NONSENSE VERSES" data-chapter="" data-kind="intro" data-tags="motif/night,motif/tears"></span>
 
 
 [AN EXPERIMENT FOR A METRE]  
@@ -2062,7 +2062,7 @@ Ora pubblicati per la prima volta da un MS.
 
 
 
-<span class="atom-split" data-atom="409_experiments_in_metre" data-title="EXPERIMENTS IN METRE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="409_experiments_in_metre" data-title="EXPERIMENTS IN METRE" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 There in some darksome shade  

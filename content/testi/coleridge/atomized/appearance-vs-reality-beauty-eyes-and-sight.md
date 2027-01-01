@@ -16,7 +16,7 @@ TRANSLATION OF WRANGHAM’S ‘HENDECASYLLABI AD BRUNTONAM E GRANTA EXITURAM’ 
 
 
 
-<span class="atom-split" data-atom="065_translation_of_wranghams_hendecasyllabi_ad_bruntonam_e_granta_exituram_kal_octmd" data-title="TRANSLATION OF WRANGHAM’S ‘HENDECASYLLABI AD BRUNTONAM E GRANTA EXITURAM’ [KAL. OCT.MDCCXC]" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="065_translation_of_wranghams_hendecasyllabi_ad_bruntonam_e_granta_exituram_kal_octmd" data-title="TRANSLATION OF WRANGHAM’S ‘HENDECASYLLABI AD BRUNTONAM E GRANTA EXITURAM’ [KAL. OCT.MDCCXC]" data-chapter="" data-kind="intro" data-tags="concept/truth,character/witch,motif/soul,character/juliet,motif/silence,motif/city,motif/flowers"></span>
 
 
 Maid of unboastful charms! whom white-robed [[concepts/truth|Truth]]  
@@ -96,7 +96,7 @@ incantevole ministra di virtuoso dolore!
 
 
 
-<span class="atom-split" data-atom="083_burke" data-title="BURKE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="083_burke" data-title="BURKE" data-chapter="" data-kind="intro" data-tags="concept/freedom,motif/soul"></span>
 
 
 As late I lay in Slumber’s shadowy vale,  
@@ -136,7 +136,7 @@ così potrei stringerti con gioia di Madre!’
 
 
 
-<span class="atom-split" data-atom="129_to_an_unfortunate_woman_at_the_theatre" data-title="TO AN UNFORTUNATE WOMAN AT THE THEATRE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="129_to_an_unfortunate_woman_at_the_theatre" data-title="TO AN UNFORTUNATE WOMAN AT THE THEATRE" data-chapter="" data-kind="intro" data-tags="concept/truth,motif/love,concept/melancholy,concept/self,motif/memory,motif/spring"></span>
 
 
 Maiden, that with sullen brow  
@@ -212,7 +212,7 @@ e s'immergerà in luce celeste.
 
 
 
-<span class="atom-split" data-atom="130_to_an_unfortunate_woman_whom_the_author_had_known_in_the_days_of_her_innocence" data-title="TO AN UNFORTUNATE WOMAN WHOM THE AUTHOR HAD KNOWN IN THE DAYS OF HER INNOCENCE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="130_to_an_unfortunate_woman_whom_the_author_had_known_in_the_days_of_her_innocence" data-title="TO AN UNFORTUNATE WOMAN WHOM THE AUTHOR HAD KNOWN IN THE DAYS OF HER INNOCENCE" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 Myrtle-leaf that, ill besped,  
@@ -256,7 +256,7 @@ gettata ad appassire, a marcire e morire.
 
 
 
-<span class="atom-split" data-atom="158_the_ballad_of_the_dark_ladié" data-title="THE BALLAD OF THE DARK LADIÉ" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="158_the_ballad_of_the_dark_ladié" data-title="THE BALLAD OF THE DARK LADIÉ" data-chapter="" data-kind="intro" data-tags="form/fragment,motif/pain,motif/tears,motif/love,setting/castle,motif/stars,motif/noon,motif/flowers,motif/snow"></span>
 
 
 A [[forms/fragment|FRAGMENT]]  
@@ -394,7 +394,7 @@ e le damigelle nuziali arrossenti.   60
 
 
 
-<span class="atom-split" data-atom="196_alcaeus_to_sappho" data-title="ALCAEUS TO SAPPHO" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="196_alcaeus_to_sappho" data-title="ALCAEUS TO SAPPHO" data-chapter="" data-kind="intro" data-tags="motif/snow,motif/soul"></span>
 
 
 How sweet, when crimson colours dart  
@@ -446,7 +446,7 @@ il volto più bello della terra!   20
 
 
 
-<span class="atom-split" data-atom="271_the_two_founts" data-title="THE TWO FOUNTS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="271_the_two_founts" data-title="THE TWO FOUNTS" data-chapter="" data-kind="intro" data-tags="motif/pain,character/dwarf,concept/suffering,motif/tears,motif/flowers,motif/crown,motif/soul,concept/beauty,motif/spring,concept/wonder,motif/sleep"></span>
 
 
 STANZAS ADDRESSED TO A LADY ON HER RECOVERY WITH UNBLEMISHED LOOKS, FROM A SEVERE ATTACK OF [[motifs/pain|PAIN]]  
@@ -556,7 +556,7 @@ Ammassa per te il [[motifs/pain|dolore]] che non vuoi dare!
 
 
 
-<span class="atom-split" data-atom="290_grove_highgate_song_on_hearing_a_song_in_praise_of_a_ladys_beauty" data-title="GROVE, HIGHGATE SONG, ON HEARING A SONG IN PRAISE OF A LADY’S BEAUTY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="290_grove_highgate_song_on_hearing_a_song_in_praise_of_a_ladys_beauty" data-title="GROVE, HIGHGATE SONG, ON HEARING A SONG IN PRAISE OF A LADY’S BEAUTY" data-chapter="" data-kind="intro" data-tags="motif/love"></span>
 
 
 AUGUST 1829  
@@ -582,7 +582,7 @@ Keepsake, 1830.
 
 
 
-<span class="atom-split" data-atom="337_to_one_who_published_in_print" data-title="TO ONE WHO PUBLISHED IN PRINT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="337_to_one_who_published_in_print" data-title="TO ONE WHO PUBLISHED IN PRINT" data-chapter="" data-kind="intro" data-tags="motif/secrets,concept/truth,motif/night,motif/poison,motif/stars,character/edmund"></span>
 
 
 WHAT HAD BEEN ENTRUSTED TO HIM BY MY FIRESIDE  
@@ -656,7 +656,7 @@ Weil er vergebens hofft auf was nicht kann geschehn?’
 
 
 
-<span class="atom-split" data-atom="345_spots_in_the_sun" data-title="SPOTS IN THE SUN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="345_spots_in_the_sun" data-title="SPOTS IN THE SUN" data-chapter="" data-kind="intro" data-tags="motif/soul,concept/fear,motif/memory"></span>
 
 
 My father confessor is strict and holy,  
@@ -702,7 +702,7 @@ Pubblicato per la prima volta nel Morning Post, 11 ott. 1802.
 
 
 
-<span class="atom-split" data-atom="406_an_experiment_for_a_metre" data-title="AN EXPERIMENT FOR A METRE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="406_an_experiment_for_a_metre" data-title="AN EXPERIMENT FOR A METRE" data-chapter="" data-kind="intro" data-tags="concept/beauty"></span>
 
 
 Ø Ø ¯, Ø Ø ¯  

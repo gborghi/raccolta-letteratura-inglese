@@ -16,7 +16,7 @@ TO SOME LADIES · IMITATION OF SPENSER · TO GEORGE FELTON MATHEW · TO CHARLES 
 
 
 
-<span class="atom-split" data-atom="003_to_some_ladies" data-title="TO SOME LADIES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="003_to_some_ladies" data-title="TO SOME LADIES" data-chapter="" data-kind="intro" data-tags="concept/nature,character/cynthia,motif/nightingale,motif/moon,motif/flowers"></span>
 
 
 What though while the wonders of [[concepts/nature|nature]] exploring,  
@@ -57,7 +57,7 @@ To possess but a span of the hour of leisure,
 
 
 
-<span class="atom-split" data-atom="007_imitation_of_spenser" data-title="IMITATION OF SPENSER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="007_imitation_of_spenser" data-title="IMITATION OF SPENSER" data-chapter="" data-kind="intro" data-tags="setting/orient,motif/hill,motif/flowers,archetype/king,motif/snow,motif/tears,motif/rose,concept/pride,motif/pain,motif/soul,motif/love,motif/cross"></span>
 
 
 Now Morning from her [[settings/orient|orient]] chamber came,  
@@ -148,7 +148,7 @@ A dewy flower, oft would that hand appear,
 
 
 
-<span class="atom-split" data-atom="009_to_george_felton_mathew" data-title="TO GEORGE FELTON MATHEW" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="009_to_george_felton_mathew" data-title="TO GEORGE FELTON MATHEW" data-chapter="" data-kind="intro" data-tags="concept/doubt,motif/night,motif/moon,motif/city,motif/flowers,motif/bells,histref/milton,concept/freedom,motif/well,character/diana,character/apollo,motif/mirror"></span>
 
 
 Sweet are the pleasures that to verse belong,  
@@ -254,7 +254,7 @@ November, 1815.
 
 
 
-<span class="atom-split" data-atom="011_to_charles_cowden_clarke" data-title="TO CHARLES COWDEN CLARKE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="011_to_charles_cowden_clarke" data-title="TO CHARLES COWDEN CLARKE" data-chapter="" data-kind="intro" data-tags="archetype/shadow,motif/water,concept/eternity,motif/time,motif/desert,motif/flowers,concept/beauty,character/queen,character/titania,character/apollo,motif/city,motif/love"></span>
 
 
 Oft have you seen a swan superbly frowning,  
@@ -396,7 +396,7 @@ September, 1816.
 
 
 
-<span class="atom-split" data-atom="019_to_my_brothers" data-title="TO MY BROTHERS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="019_to_my_brothers" data-title="TO MY BROTHERS" data-chapter="" data-kind="intro" data-tags="motif/silence,motif/sleep,motif/night"></span>
 
 
 Small, busy flames play through the fresh laid coals,  
@@ -419,7 +419,7 @@ November 18, 1816.
 
 
 
-<span class="atom-split" data-atom="020_keen_fitful_gusts_are_whispring_here_and_there" data-title="KEEN, FITFUL GUSTS ARE WHISP’RING HERE AND THERE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="020_keen_fitful_gusts_are_whispring_here_and_there" data-title="KEEN, FITFUL GUSTS ARE WHISP’RING HERE AND THERE" data-chapter="" data-kind="intro" data-tags="motif/stars,motif/leaves,motif/home,histref/milton,motif/love,motif/crown"></span>
 
 
 Keen, fitful gusts are whisp’ring here and there  
@@ -440,7 +440,7 @@ Of lovely Laura in her light green dress,
 
 
 
-<span class="atom-split" data-atom="097_acrostic" data-title="Acrostic" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="097_acrostic" data-title="Acrostic" data-chapter="" data-kind="intro" data-tags="character/apollo,motif/love,character/nurse,character/othello,character/ulysses,motif/home"></span>
 
 
 Georgiana Augusta Keats  
@@ -473,7 +473,7 @@ Sons, daughters and a [[motifs/home|home]] like honied hive.
 
 
 
-<span class="atom-split" data-atom="113_spenserian_stanza" data-title="Spenserian Stanza" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="113_spenserian_stanza" data-title="Spenserian Stanza" data-chapter="" data-kind="intro" data-tags="motif/time"></span>
 
 
 Written at the close of Canto II, Book V, of’The Faerie Queene’.  
@@ -491,7 +491,7 @@ The one he struck stone-blind, the other’s eyes wox dim.
 
 
 
-<span class="atom-split" data-atom="123_spenserian_stanzas_on_charles_armitage_brown" data-title="Spenserian Stanzas on Charles Armitage Brown" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="123_spenserian_stanzas_on_charles_armitage_brown" data-title="Spenserian Stanzas on Charles Armitage Brown" data-chapter="" data-kind="intro" data-tags="concept/melancholy,motif/summer,motif/water,archetype/pilgrim,motif/soul,archetype/damsel"></span>
 
 
 I  

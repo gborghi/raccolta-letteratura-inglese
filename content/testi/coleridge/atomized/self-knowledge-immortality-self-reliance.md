@@ -16,7 +16,7 @@ A FRAGMENT FOUND IN A LECTURE-ROOM · TO THE AUTHOR OF POEMS · THE SNOW-DROP ·
 
 
 
-<span class="atom-split" data-atom="036_a_fragment_found_in_a_lecture-room" data-title="A FRAGMENT FOUND IN A LECTURE-ROOM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="036_a_fragment_found_in_a_lecture-room" data-title="A FRAGMENT FOUND IN A LECTURE-ROOM" data-chapter="" data-kind="intro" data-tags="motif/dance"></span>
 
 
 Where deep in mud Cam rolls his slumbrous stream,  
@@ -58,7 +58,7 @@ poi sbadiglia propizia un sorriso gelido. . . .
 
 
 
-<span class="atom-split" data-atom="105_to_the_author_of_poems" data-title="TO THE AUTHOR OF POEMS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="105_to_the_author_of_poems" data-title="TO THE AUTHOR OF POEMS" data-chapter="" data-kind="intro" data-tags="motif/noon,motif/love,motif/poison,motif/birds,character/bottom,concept/sublime,archetype/king,motif/hill,motif/flowers,concept/nature,motif/stars,motif/night"></span>
 
 
 JOSEPH COTTLE PUBLISHED ANONYMOUSLY AT BRISTOL IN SEPTEMBER 1795  
@@ -162,7 +162,7 @@ di frutti e [[motifs/flowers|fiori]] ella carica il suolo onorato dalla tempesta
 
 
 
-<span class="atom-split" data-atom="198_the_snow-drop" data-title="THE SNOW-DROP" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="198_the_snow-drop" data-title="THE SNOW-DROP" data-chapter="" data-kind="intro" data-tags="concept/fear,motif/winter,motif/silence,motif/night,motif/leaves,concept/body,motif/frost,motif/snow,motif/love,motif/wind,motif/sleep,motif/soul"></span>
 
 
 1  
@@ -318,7 +318,7 @@ coi barlumi tornanti della Giovinezza.
 
 
 
-<span class="atom-split" data-atom="199_snow_drop" data-title="SNOW DROP." data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="199_snow_drop" data-title="SNOW DROP." data-chapter="" data-kind="intro" data-tags="motif/snow,concept/fear,motif/storm,motif/frost,concept/body,motif/wind"></span>
 
 
 To the Editor of the Morning Post.  
@@ -432,7 +432,7 @@ MS. cancellato.
 
 
 
-<span class="atom-split" data-atom="218_the_pains_of_sleep" data-title="THE PAINS OF SLEEP" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="218_the_pains_of_sleep" data-title="THE PAINS OF SLEEP" data-chapter="" data-kind="intro" data-tags="motif/love,concept/resignation,motif/soul,motif/night,concept/revenge,motif/desire,concept/guilt,concept/fear,motif/sleep,archetype/child,motif/tears,motif/well"></span>
 
 
 Ere on my bed my limbs I lay,  
@@ -548,7 +548,7 @@ e chi [[motifs/love|amo]], lo [[motifs/love|amo]] davvero.
 
 
 
-<span class="atom-split" data-atom="236_psyche" data-title="PSYCHE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="236_psyche" data-title="PSYCHE" data-chapter="" data-kind="intro" data-tags="motif/soul,character/speed"></span>
 
 
 The butterfly the ancient Grecians made  
@@ -574,7 +574,7 @@ e deformare e uccidere le cose di cui ci nutriamo.
 
 
 
-<span class="atom-split" data-atom="247_natures_answer" data-title="NATURE’S ANSWER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="247_natures_answer" data-title="NATURE’S ANSWER" data-chapter="" data-kind="intro" data-tags="concept/hope,concept/guilt,concept/despair"></span>
 
 
 Is’t returned, as ‘twas sent? Is’t no worse for the wear?   5  
@@ -600,7 +600,7 @@ Poi muori — se osi morire!
 
 
 
-<span class="atom-split" data-atom="253_human_life" data-title="HUMAN LIFE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="253_human_life" data-title="HUMAN LIFE" data-chapter="" data-kind="intro" data-tags="concept/immortality,motif/swallow,motif/summer,motif/soul,histref/milton,motif/death,character/phantom,concept/nature,motif/dreams,motif/tears,archetype/ghost,concept/self"></span>
 
 
 -ON THE DENIAL OF [[concepts/immortality|IMMORTALITY]]  
@@ -672,7 +672,7 @@ l’essere del tuo essere è contraddizione.
 
 
 
-<span class="atom-split" data-atom="298_self-knowledge" data-title="SELF-KNOWLEDGE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="298_self-knowledge" data-title="SELF-KNOWLEDGE" data-chapter="" data-kind="intro" data-tags="motif/time,character/phantom,motif/death,motif/soul"></span>
 
 
 E coelo descendit γνῶθι σεαυτόν. — JUVENAL, xi. 27.  
@@ -706,7 +706,7 @@ ignora te stesso, e sfòrzati di conoscere il tuo Dio!   10
 
 
 
-<span class="atom-split" data-atom="369_on_donnes_poem_to_a_flea" data-title="ON DONNE’S POEM ‘TO A FLEA" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="369_on_donnes_poem_to_a_flea" data-title="ON DONNE’S POEM ‘TO A FLEA" data-chapter="" data-kind="intro" data-tags="concept/pride,concept/nature,motif/fire,motif/cross,concept/beauty,concept/self"></span>
 
 
 Be proud as Spaniards! Leap for [[concepts/pride|pride]] ye Fleas!  
@@ -856,7 +856,7 @@ raccolta in P. and D. W., 1877, ii. 370.
 
 
 
-<span class="atom-split" data-atom="419_of_humane_learning" data-title="OF HUMANE LEARNING" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="419_of_humane_learning" data-title="OF HUMANE LEARNING" data-chapter="" data-kind="intro" data-tags="motif/well,concept/faith"></span>
 
 
 STANZA CLX  
@@ -892,7 +892,7 @@ La [[concepts/faith|Fede]] vive solo dove la [[concepts/faith|fede]] genera.
 
 
 
-<span class="atom-split" data-atom="420_sir_john_davies_on_the_immortality_of_the_soul" data-title="SIR JOHN DAVIES ON THE IMMORTALITY OF THE SOUL" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="420_sir_john_davies_on_the_immortality_of_the_soul" data-title="SIR JOHN DAVIES ON THE IMMORTALITY OF THE SOUL" data-chapter="" data-kind="intro" data-tags="motif/fire,concept/nature"></span>
 
 
 (Sect. iv. Stanzas 12-14.)  
@@ -982,7 +982,7 @@ curata da H. N. Coleridge nel 1837.
 
 
 
-<span class="atom-split" data-atom="428_musophilus" data-title="MUSOPHILUS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="428_musophilus" data-title="MUSOPHILUS" data-chapter="" data-kind="intro" data-tags="motif/soul,concept/truth,form/essay,motif/spring,concept/nature"></span>
 
 
 STANZA CXLVII.  

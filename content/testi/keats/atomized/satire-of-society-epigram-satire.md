@@ -16,7 +16,7 @@ ADDRESSED TO HAYDON · Sonnet: Before he went to feed with owls and bats · On O
 
 
 
-<span class="atom-split" data-atom="024_addressed_to_haydon" data-title="ADDRESSED TO HAYDON" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="024_addressed_to_haydon" data-title="ADDRESSED TO HAYDON" data-chapter="" data-kind="intro" data-tags="concept/jealousy,concept/truth"></span>
 
 
 Highmindedness, a [[concepts/jealousy|jealousy]] for good,  
@@ -37,7 +37,7 @@ Unnumber’d souls breathe out a still applause,
 
 
 
-<span class="atom-split" data-atom="056_sonnet_before_he_went_to_feed_with_owls_and_bats" data-title="Sonnet: Before he went to feed with owls and bats" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="056_sonnet_before_he_went_to_feed_with_owls_and_bats" data-title="Sonnet: Before he went to feed with owls and bats" data-chapter="" data-kind="intro" data-tags="archetype/king"></span>
 
 
 Before he went to feed with owls and bats  
@@ -89,7 +89,7 @@ Then each on a leg or thigh fastens.
 
 
 
-<span class="atom-split" data-atom="069_modern_love" data-title="Modern Love" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="069_modern_love" data-title="Modern Love" data-chapter="" data-kind="intro" data-tags="motif/love,character/nurse,motif/summer,character/romeo,character/cleopatra,character/queen,setting/egypt"></span>
 
 
 And what is [[motifs/love|love]]? It is a doll dress’d up  
@@ -142,7 +142,7 @@ Huzza for folly O!
 
 
 
-<span class="atom-split" data-atom="105_the_gadfly" data-title="The Gadfly" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="105_the_gadfly" data-title="The Gadfly" data-chapter="" data-kind="intro" data-tags="motif/pain,motif/love,archetype/king"></span>
 
 
 From a Letter to Tom Keats  
@@ -234,7 +234,7 @@ The Gadfly’s little sting.
 
 
 
-<span class="atom-split" data-atom="106_sonnet_on_hearing_the_bagpipe_and" data-title="Sonnet on Hearing the Bagpipe and" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="106_sonnet_on_hearing_the_bagpipe_and" data-title="Sonnet on Hearing the Bagpipe and" data-chapter="" data-kind="intro" data-tags="archetype/innocent"></span>
 
 
 Seeing ‘The Stranger’ Played at Inverary  
@@ -256,7 +256,7 @@ Mum chance art thou with both oblig’d to part.
 
 
 
-<span class="atom-split" data-atom="109_ben_nevis_-_a_dialogue" data-title="Ben Nevis - a Dialogue" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="109_ben_nevis_-_a_dialogue" data-title="Ben Nevis - a Dialogue" data-chapter="" data-kind="intro" data-tags="concept/honour,motif/sleep,motif/pain,motif/love,motif/night,concept/faith,motif/cave,motif/well,motif/fire"></span>
 
 
 [Persons: MRS CAMERON and BEN NEVIS]  
@@ -355,7 +355,7 @@ That fainting fit was not delayed too late.
 
 
 
-<span class="atom-split" data-atom="119_ode_on_indolence" data-title="Ode on Indolence" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="119_ode_on_indolence" data-title="Ode on Indolence" data-chapter="" data-kind="intro" data-tags="motif/summer,concept/indolence,motif/pain,motif/time,motif/love,concept/ambition,motif/sleep,motif/dreams,motif/soul,motif/flowers,motif/tears,motif/ghosts"></span>
 
 
 I  
@@ -434,7 +434,7 @@ Into the clouds, and never more return!
 
 
 
-<span class="atom-split" data-atom="132_a_party_of_lovers" data-title="A Party of Lovers" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="132_a_party_of_lovers" data-title="A Party of Lovers" data-chapter="" data-kind="intro" data-tags="motif/night,motif/cross,motif/fire,character/romeo,motif/well"></span>
 
 
 ‘A few Nonsense Verses’ sent in a Letter to George Keats  

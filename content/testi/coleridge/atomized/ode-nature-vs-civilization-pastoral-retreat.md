@@ -16,7 +16,7 @@ EASTER HOLIDAYS · HAPPINESS · A WISH · TO DISAPPOINTMENT · SONGS OF THE PIXI
 
 
 
-<span class="atom-split" data-atom="000_easter_holidays" data-title="EASTER HOLIDAYS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="000_easter_holidays" data-title="EASTER HOLIDAYS" data-chapter="" data-kind="intro" data-tags="motif/spring,concept/nature,motif/love,motif/road,motif/dance"></span>
 
 
 VERSE 1ST  
@@ -112,7 +112,7 @@ come Pasqua tutto l’anno.
 
 
 
-<span class="atom-split" data-atom="032_happiness" data-title="HAPPINESS" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="032_happiness" data-title="HAPPINESS" data-chapter="" data-kind="intro" data-tags="concept/hope,motif/chains,character/speed,concept/pride,motif/pain,motif/well,character/lincoln,concept/fear,motif/soul,motif/night,motif/silence,motif/moon"></span>
 
 
 On wide or narrow scale shall Man  
@@ -334,7 +334,7 @@ mentre la [[concepts/faith|Fede]] proclama “Tu non morrai!”’   105
 
 
 
-<span class="atom-split" data-atom="033_a_wish" data-title="A WISH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="033_a_wish" data-title="A WISH" data-chapter="" data-kind="intro" data-tags="motif/silence,character/speed,motif/blood,motif/death"></span>
 
 
 WRITTEN IN JESUS WOOD, FEB. 10, 1792  
@@ -380,7 +380,7 @@ con gelida mano!
 
 
 
-<span class="atom-split" data-atom="035_to_disappointment" data-title="TO DISAPPOINTMENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="035_to_disappointment" data-title="TO DISAPPOINTMENT" data-chapter="" data-kind="intro" data-tags="concept/pride,concept/ambition,concept/guilt,concept/hope,motif/prayer,motif/spring,motif/summer,motif/autumn,motif/grave"></span>
 
 
 Hence! thou fiend of gloomy sway,  
@@ -456,7 +456,7 @@ osa dolerti del suo lento ritorno!
 
 
 
-<span class="atom-split" data-atom="042_songs_of_the_pixies" data-title="SONGS OF THE PIXIES" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="042_songs_of_the_pixies" data-title="SONGS OF THE PIXIES" data-chapter="" data-kind="intro" data-tags="motif/hill,motif/childhood,motif/river,motif/summer,character/queen,motif/well,motif/moon,motif/road,motif/cave,archetype/tyrant,motif/bees,concept/indolence"></span>
 
 
 The Pixies, in the superstition of Devonshire, are a race of beings  
@@ -726,7 +726,7 @@ estrarremo un Rossore per l’[[motifs/love|Amore]]!
 
 
 
-<span class="atom-split" data-atom="099_to_the_nightingale" data-title="TO THE NIGHTINGALE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="099_to_the_nightingale" data-title="TO THE NIGHTINGALE" data-chapter="" data-kind="intro" data-tags="motif/love,motif/city,motif/window,motif/time,character/queen,motif/moon,motif/soul,form/hymn,concept/melancholy,motif/snow"></span>
 
 
 Sister of [[motifs/love|love]]-lorn Poets, Philomel!  
@@ -798,7 +798,7 @@ mi fa fremere col nome promesso di Sposo!
 
 
 
-<span class="atom-split" data-atom="100_composed_while_climbing_the_left_ascent_of_brockley_coomb" data-title="COMPOSED WHILE CLIMBING THE LEFT ASCENT OF BROCKLEY COOMB," data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="100_composed_while_climbing_the_left_ascent_of_brockley_coomb" data-title="COMPOSED WHILE CLIMBING THE LEFT ASCENT OF BROCKLEY COOMB," data-chapter="" data-kind="intro" data-tags="archetype/shadow"></span>
 
 
 SOMERSETSHIRE, MAY    1795  
@@ -842,7 +842,7 @@ Luogo incantevole! Oh fosse qui la mia Sara!
 
 
 
-<span class="atom-split" data-atom="107_reflections_on_having_left_a_place_of_retirement" data-title="REFLECTIONS ON HAVING LEFT A PLACE OF RETIREMENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="107_reflections_on_having_left_a_place_of_retirement" data-title="REFLECTIONS ON HAVING LEFT A PLACE OF RETIREMENT" data-chapter="" data-kind="intro" data-tags="motif/rose,motif/window,motif/noon,motif/soul,motif/time,motif/river,motif/city,concept/sublime,concept/solitude,concept/freedom,concept/truth,character/christ"></span>
 
 
 Sermoni propriora. — HOR.  
@@ -1000,7 +1000,7 @@ Potrebbe essere così — ma il [[motifs/time|tempo]] non è ancora venuto.   70
 
 
 
-<span class="atom-split" data-atom="122_to_a_young_friend" data-title="TO A YOUNG FRIEND" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="122_to_a_young_friend" data-title="TO A YOUNG FRIEND" data-chapter="" data-kind="intro" data-tags="motif/summer,motif/dance,motif/sleep,concept/melancholy,motif/love,motif/lamb,concept/loneliness,concept/sublime,motif/silence,motif/spring,motif/tears,archetype/shadow"></span>
 
 
 ON HIS PROPOSING TO DOMESTICATE WITH THE AUTHOR  
@@ -1170,7 +1170,7 @@ Ora possa il Cielo realizzare questa visione lucente!
 
 
 
-<span class="atom-split" data-atom="128_the_raven" data-title="THE RAVEN" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="128_the_raven" data-title="THE RAVEN" data-chapter="" data-kind="intro" data-tags="motif/wind,character/witch,concept/melancholy,motif/river,motif/hill,motif/ship,motif/storm,motif/water,motif/death,motif/home,concept/revenge"></span>
 
 
 A CHRISTMAS TALE, TOLD BY A SCHOOL-BOY TO HIS LITTLE BROTHERS AND SISTERS  
@@ -1272,7 +1272,7 @@ gli avevano preso tutto, e la [[concepts/revenge|VENDETTA]] FU DOLCE!
 
 
 
-<span class="atom-split" data-atom="135_the_foster-mothers_tale" data-title="THE FOSTER-MOTHER’S TALE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="135_the_foster-mothers_tale" data-title="THE FOSTER-MOTHER’S TALE" data-chapter="" data-kind="intro" data-tags="form/fragment,character/maria,motif/moon,motif/love,motif/soul,motif/well,motif/home,motif/prayer,motif/birds,motif/autumn,motif/flowers,motif/water"></span>
 
 
 A DRAMATIC [[forms/fragment|FRAGMENT]]
@@ -1458,7 +1458,7 @@ che vivesse e morisse fra gli uomini selvaggi.
 
 
 
-<span class="atom-split" data-atom="143_lines_to_w_l_while_he_sang_a_song_to_purcells_music" data-title="LINES TO W. L.: WHILE HE SANG A SONG TO PURCELL’S MUSIC" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="143_lines_to_w_l_while_he_sang_a_song_to_purcells_music" data-title="LINES TO W. L.: WHILE HE SANG A SONG TO PURCELL’S MUSIC" data-chapter="" data-kind="intro" data-tags="motif/memory,motif/tears,motif/death"></span>
 
 
 While my young cheek retains its healthful hues,  
@@ -1498,7 +1498,7 @@ mescolarmi ai beati, e non sapere d’esser morto!
 
 
 
-<span class="atom-split" data-atom="147_france_an_ode" data-title="FRANCE: AN ODE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="147_france_an_ode" data-title="FRANCE: AN ODE" data-chapter="" data-kind="intro" data-tags="motif/night,motif/birds,motif/wind,archetype/tyrant,motif/dance,motif/soul,motif/love,concept/freedom,motif/dreams,motif/blood,concept/guilt,motif/home"></span>
 
 
 I  
@@ -1730,7 +1730,7 @@ Febbraio 1798.
 
 
 
-<span class="atom-split" data-atom="154_nether_stowey" data-title="NETHER STOWEY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="154_nether_stowey" data-title="NETHER STOWEY" data-chapter="" data-kind="intro" data-tags="motif/nightingale,form/conversation_poem,motif/night,motif/stars,concept/melancholy,concept/nature,motif/love,motif/moon,concept/immortality,motif/spring,motif/soul,setting/castle"></span>
 
 
 APRIL 20, 1798. THE [[motifs/nightingale|NIGHTINGALE]]: A [[forms/conversation-poem|CONVERSATION POEM]], APRIL, 1798  
@@ -1968,7 +1968,7 @@ dolce [[motifs/nightingale|Usignolo]]! ancora una volta, amici miei! addio.   11
 
 
 
-<span class="atom-split" data-atom="169_the_visit_of_the_gods_imitated_from_schiller" data-title="THE VISIT OF THE GODS: IMITATED FROM SCHILLER" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="169_the_visit_of_the_gods_imitated_from_schiller" data-title="THE VISIT OF THE GODS: IMITATED FROM SCHILLER" data-chapter="" data-kind="intro" data-tags="motif/soul"></span>
 
 
 Never, believe me,  
@@ -2034,7 +2034,7 @@ mi vieta di morire!
 
 
 
-<span class="atom-split" data-atom="180_lines_composed_in_a_concert-room" data-title="LINES COMPOSED IN A CONCERT-ROOM" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="180_lines_composed_in_a_concert-room" data-title="LINES COMPOSED IN A CONCERT-ROOM" data-chapter="" data-kind="intro" data-tags="motif/soul,concept/nature,concept/vanity,concept/self,character/nurse,motif/summer,motif/night,motif/dance,character/edmund,motif/tears,motif/wind,motif/ship"></span>
 
 
 Nor cold, nor stern, my [[motifs/soul|soul]]! yet I detest  
@@ -2126,7 +2126,7 @@ mormorio e musica sottile di brezza improvvisa.   40
 
 
 
-<span class="atom-split" data-atom="183_hymn_to_the_earth" data-title="HYMN TO THE EARTH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="183_hymn_to_the_earth" data-title="HYMN TO THE EARTH" data-chapter="" data-kind="intro" data-tags="character/nurse,form/hymn,motif/soul,concept/beauty,motif/love,archetype/great_mother,archetype/child,motif/noon,motif/tears,motif/stars,motif/moon,motif/wheel"></span>
 
 
 IMITATED FROM STOLBERG’S HYMNE AN DIE ERDE  
@@ -2244,7 +2244,7 @@ vagò belando nelle valli, e gorgheggiò su rami in fiore.
 
 
 
-<span class="atom-split" data-atom="201_ode_to_tranquillity" data-title="ODE TO TRANQUILLITY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="201_ode_to_tranquillity" data-title="ODE TO TRANQUILLITY" data-chapter="" data-kind="intro" data-tags="archetype/child,concept/truth,motif/rose,concept/hope,motif/summer,motif/autumn,motif/moon,motif/soul,concept/greatness,motif/blood"></span>
 
 
 Tranquillity! thou better name  
@@ -2322,7 +2322,7 @@ troppo folle per una lacrima, troppo empio per un sorriso!
 
 
 
-<span class="atom-split" data-atom="205_dejection_an_ode" data-title="DEJECTION: AN ODE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="205_dejection_an_ode" data-title="DEJECTION: AN ODE" data-chapter="" data-kind="intro" data-tags="motif/moon,concept/fear,motif/storm,motif/well,motif/night,motif/winter,character/phantom,motif/soul,motif/pain,motif/stars,concept/hope,concept/nature"></span>
 
 
 [WRITTEN APRIL 4, 1802]  
@@ -2640,7 +2640,7 @@ così possa tu sempre, sempre più gioire.
 
 
 
-<span class="atom-split" data-atom="209_hymn_before_sun-rise_in_the_vale_of_chamouni" data-title="HYMN BEFORE SUN-RISE, IN THE VALE OF CHAMOUNI" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="209_hymn_before_sun-rise_in_the_vale_of_chamouni" data-title="HYMN BEFORE SUN-RISE, IN THE VALE OF CHAMOUNI" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/home,concept/eternity,motif/prayer,motif/soul,motif/tears,form/hymn,motif/night,motif/stars,motif/dawn,motif/death,character/speed"></span>
 
 
 Besides the Rivers, Arve and Arveiron, which have their sources in the  
@@ -2858,7 +2858,7 @@ che la Terra, con le sue mille voci, loda DIO.   85
 
 
 
-<span class="atom-split" data-atom="212_inscription_for_a_fountain_on_a_heath" data-title="INSCRIPTION FOR A FOUNTAIN ON A HEATH" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="212_inscription_for_a_fountain_on_a_heath" data-title="INSCRIPTION FOR A FOUNTAIN ON A HEATH" data-chapter="" data-kind="intro" data-tags="motif/bees,motif/leaves,motif/spring,motif/dance,character/bottom,archetype/pilgrim,archetype/innocent"></span>
 
 
 This Sycamore, oft musical with [[motifs/bees|bees]], —  
@@ -2908,7 +2908,7 @@ o brezza che passa o ronzio d’[[motifs/bees|api]] mormoranti!
 
 
 
-<span class="atom-split" data-atom="257_to_nature" data-title="TO NATURE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="257_to_nature" data-title="TO NATURE" data-chapter="" data-kind="intro" data-tags="form/essay,motif/leaves,motif/flowers,motif/love,concept/fear"></span>
 
 
 It may indeed be phantasy, when I  
@@ -2948,7 +2948,7 @@ neppure me, sacerdote di questo povero sacrificio.
 
 
 
-<span class="atom-split" data-atom="265_the_reproof_and_reply" data-title="THE REPROOF AND REPLY" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="265_the_reproof_and_reply" data-title="THE REPROOF AND REPLY" data-chapter="" data-kind="intro" data-tags="motif/garden,character/sunday,motif/time,motif/flowers,concept/fear,motif/hill,motif/home,character/witch,motif/dreams,concept/self,concept/wonder,concept/nature"></span>
 
 
 Or, The Flower-Thief’s Apology, for a robbery committed in Mr. and Mrs.  
@@ -3096,7 +3096,7 @@ l’Ottavo Comandamento non fu fatto per i Bardi!’”
 
 
 
-<span class="atom-split" data-atom="268_work_without_hope" data-title="WORK WITHOUT HOPE" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="268_work_without_hope" data-title="WORK WITHOUT HOPE" data-chapter="" data-kind="intro" data-tags="concept/nature,motif/bees,motif/birds,motif/winter,motif/spring,motif/well,motif/soul,concept/hope"></span>
 
 
 LINES COMPOSED 21ST FEBRUARY 1825  
@@ -3138,7 +3138,7 @@ e la [[concepts/hope|Speranza]] senza un oggetto non può vivere.
 
 
 
-<span class="atom-split" data-atom="286_the_garden_of_boccaccio" data-title="THE GARDEN OF BOCCACCIO" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="286_the_garden_of_boccaccio" data-title="THE GARDEN OF BOCCACCIO" data-chapter="" data-kind="intro" data-tags="motif/silence,motif/garden,motif/love,motif/sleep,concept/wonder,form/hymn,motif/city,archetype/child,motif/childhood,motif/dawn,motif/well,archetype/artist"></span>
 
 
 Or late, in one of those most weary hours,  
@@ -3386,7 +3386,7 @@ Pubblicato per la prima volta in An. Anth., 1800. Incluso in Keepsake, 1829, p.
 
 
 
-<span class="atom-split" data-atom="398_baron_guelph_of_adelstan_a_fragment" data-title="BARON GUELPH OF ADELSTAN. A FRAGMENT" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="398_baron_guelph_of_adelstan_a_fragment" data-title="BARON GUELPH OF ADELSTAN. A FRAGMENT" data-chapter="" data-kind="intro" data-tags="motif/desert,setting/court,motif/crown,motif/dance"></span>
 
 
 For ever in the world of Fame  

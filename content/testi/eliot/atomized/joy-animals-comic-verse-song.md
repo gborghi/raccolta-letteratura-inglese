@@ -16,7 +16,7 @@ The Naming of Cats · The Old Gumbie Cat · Growltiger’s Last Stand · The Rum
 
 
 
-<span class="atom-split" data-atom="080_the_naming_of_cats" data-title="The Naming of Cats" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="080_the_naming_of_cats" data-title="The Naming of Cats" data-chapter="" data-kind="intro" data-tags="concept/pride"></span>
 
 
 The Naming of Cats  
@@ -98,7 +98,7 @@ profondo e imperscrutabile singolare Nome.
 
 
 
-<span class="atom-split" data-atom="081_the_old_gumbie_cat" data-title="The Old Gumbie Cat" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="081_the_old_gumbie_cat" data-title="The Old Gumbie Cat" data-chapter="" data-kind="intro" data-tags="motif/wind,motif/window,motif/well"></span>
 
 
 The Old Gumbie Cat  
@@ -196,7 +196,7 @@ da cui dipendono, a quanto pare, le case [[motifs/well|ben]] ordinate.
 
 
 
-<span class="atom-split" data-atom="082_growltigers_last_stand" data-title="Growltiger’s Last Stand" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="082_growltigers_last_stand" data-title="Growltiger’s Last Stand" data-chapter="" data-kind="intro" data-tags="topos/last_stand,setting/oxford,concept/fear,motif/summer,motif/night,concept/nature,motif/moon,motif/lion"></span>
 
 
 Growltiger’s [[topoi/last-stand|Last Stand]]  
@@ -344,7 +344,7 @@ e un giorno di festa fu ordinato a Bangkok.
 
 
 
-<span class="atom-split" data-atom="083_the_rum_turn_tugger" data-title="The Rum Turn Tugger" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="083_the_rum_turn_tugger" data-title="The Rum Turn Tugger" data-chapter="" data-kind="intro" data-tags="motif/home,concept/doubt"></span>
 
 
 The Rum Turn Tugger  
@@ -434,7 +434,7 @@ Sì, il Rum Tum Tugger è un Gatto Curioso —
 
 
 
-<span class="atom-split" data-atom="084_the_song_of_the_jellicles" data-title="The Song of the Jellicles" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="084_the_song_of_the_jellicles" data-title="The Song of the Jellicles" data-chapter="" data-kind="intro" data-tags="motif/night,motif/moon,motif/dance"></span>
 
 
 The [[works/song-(poe)|Song]] of the Jellicles  
@@ -530,7 +530,7 @@ per la [[motifs/moon|Luna]] Jellicle e il Ballo Jellicle.
 
 
 
-<span class="atom-split" data-atom="085_mungojerrie_and_rumpelteazer" data-title="Mungojerrie and Rumpelteazer" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="085_mungojerrie_and_rumpelteazer" data-title="Mungojerrie and Rumpelteazer" data-chapter="" data-kind="intro" data-tags="motif/home,motif/well,motif/window,motif/winter,motif/time,character/sunday"></span>
 
 
 Mungojerrie and Rumpelteazer  
@@ -658,7 +658,7 @@ Era Mungojerrie! E Rumpelteazer!’ — E non c’è proprio nulla
 
 
 
-<span class="atom-split" data-atom="086_old_deuteronomy" data-title="Old Deuteronomy" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="086_old_deuteronomy" data-title="Old Deuteronomy" data-chapter="" data-kind="intro" data-tags="motif/time,character/queen,motif/well,motif/road,motif/sleep"></span>
 
 
 Old Deuteronomy  
@@ -772,7 +772,7 @@ e stare attento al Vecchio Deuteronomio!’
 
 
 
-<span class="atom-split" data-atom="087_of_the_awefull_battle_of_the_pekes_and_the_pollicles" data-title="Of the Awefull Battle of the Pekes and the Pollicles" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="087_of_the_awefull_battle_of_the_pekes_and_the_pollicles" data-title="Of the Awefull Battle of the Pekes and the Pollicles" data-chapter="" data-kind="intro" data-tags="motif/time,motif/window,motif/fire"></span>
 
 
 Of the Awefull Battle of the Pekes and the Pollicles  
@@ -920,7 +920,7 @@ non ne era rimasto uno solo per la strada.
 
 
 
-<span class="atom-split" data-atom="088_mr_mistoffelees" data-title="Mr. Mistoffelees" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="088_mr_mistoffelees" data-title="Mr. Mistoffelees" data-chapter="" data-kind="intro" data-tags="concept/doubt,motif/well,motif/fire,motif/garden"></span>
 
 
 Mr. Mistoffelees  
@@ -1076,7 +1076,7 @@ tirò fuori sette gattini proprio da un cappello!
 
 
 
-<span class="atom-split" data-atom="089_macavity_the_mystery_cat" data-title="Macavity: the Mystery Cat" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="089_macavity_the_mystery_cat" data-title="Macavity: the Mystery Cat" data-chapter="" data-kind="intro" data-tags="character/macavity,concept/despair,archetype/monster,motif/jewel,concept/wonder,motif/time"></span>
 
 
 [[characters/macavity|Macavity]]: the Mystery Cat  
@@ -1204,7 +1204,7 @@ si limita a dirigere le loro operazioni: il Napoleone del Delitto!
 
 
 
-<span class="atom-split" data-atom="090_gus_the_theatre_cat" data-title="Gus: the Theatre Cat" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="090_gus_the_theatre_cat" data-title="Gus: the Theatre Cat" data-chapter="" data-kind="intro" data-tags="motif/time,character/little_nell,concept/history,motif/blood,archetype/ghost,archetype/child,motif/fire,motif/well"></span>
 
 
 Gus: the Theatre Cat  
@@ -1326,7 +1326,7 @@ come Firefrorefiddle, il Demonio della Brughiera.’
 
 
 
-<span class="atom-split" data-atom="091_bustopher_jones_the_cat_about_town" data-title="Bustopher Jones: the Cat About Town" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="091_bustopher_jones_the_cat_about_town" data-title="Bustopher Jones: the Cat About Town" data-chapter="" data-kind="intro" data-tags="character/jones,motif/well,motif/noon,motif/time,motif/spring"></span>
 
 
 Bustopher [[characters/jones|Jones]]: the Cat About Town  
@@ -1438,7 +1438,7 @@ finché Bustopher [[characters/jones|Jones]] porta le ghette bianche!
 
 
 
-<span class="atom-split" data-atom="092_skimbleshanks_the_railway_cat" data-title="Skimbleshanks: the Railway Cat" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="092_skimbleshanks_the_railway_cat" data-title="Skimbleshanks: the Railway Cat" data-chapter="" data-kind="intro" data-tags="motif/night,motif/dust,motif/window"></span>
 
 
 Skimbleshanks: the Railway Cat  
@@ -1582,7 +1582,7 @@ ché Skimbleshanks vi aiuterà a scendere!
 
 
 
-<span class="atom-split" data-atom="093_the_ad-dressing_of_cats" data-title="The Ad-dressing of Cats" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="093_the_ad-dressing_of_cats" data-title="The Ad-dressing of Cats" data-chapter="" data-kind="intro" data-tags="motif/memory,motif/soul,concept/pride,motif/time"></span>
 
 
 The Ad-dressing of Cats  
@@ -1752,7 +1752,7 @@ ed ecco come ci si RI-VOLGE A UN GATTO.
 
 
 
-<span class="atom-split" data-atom="094_cat_morgan_introduces_himself" data-title="Cat Morgan Introduces Himself" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="094_cat_morgan_introduces_himself" data-title="Cat Morgan Introduces Himself" data-chapter="" data-kind="intro" data-tags="motif/time"></span>
 
 
 Cat Morgan Introduces Himself  
@@ -1806,7 +1806,7 @@ Ve risparmiate [[motifs/time|tempo]], e ve risparmiate fatica
 
 
 
-<span class="atom-split" data-atom="102_a_fable_for_feasters" data-title="A Fable for Feasters" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="102_a_fable_for_feasters" data-title="A Fable for Feasters" data-chapter="" data-kind="intro" data-tags="form/fable,archetype/king,character/henry_viii,character/monks,character/hamlet,archetype/ghost,motif/time,motif/ghosts,motif/home,motif/water,motif/well,concept/doubt"></span>
 
 
 A [[forms/fable|Fable]] for Feasters  
@@ -2014,7 +2014,7 @@ Di spiriti da quel [[motifs/time|tempo]] in poi fecero a meno,
 
 
 
-<span class="atom-split" data-atom="110_song_the_moonflower_opens_to_the_moth" data-title="Song: ‘The moonflower opens to the moth’" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="110_song_the_moonflower_opens_to_the_moth" data-title="Song: ‘The moonflower opens to the moth’" data-chapter="" data-kind="intro" data-tags="motif/flowers,motif/love"></span>
 
 
 [[works/song-(poe)|Song]]: ‘The moonflower opens to the moth’  
