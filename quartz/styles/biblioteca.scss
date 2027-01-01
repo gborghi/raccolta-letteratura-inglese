@@ -1198,6 +1198,18 @@ html .paged-btn {
   }
 }
 
+// Quartz sets flex-wrap:nowrap on the sidebar control row. In the 210px
+// column the Search button then runs past the right border. Wrap it, and
+// keep a margin so the button does not sit on the edge.
+html .sidebar.left .flex-component {
+  flex-wrap: wrap !important;
+}
+html .sidebar.left .sd-button {
+  box-sizing: border-box;
+  max-width: calc(100% - 8px);
+  margin: 6px 4px 0 !important;
+}
+
 // The contents button is display:none above 800px in custom.scss, and the
 // close control sits inside the index. Once the index is hidden there is
 // nothing left to click. Force the button back, except on poem collections.
