@@ -428,6 +428,10 @@ html .rd-endnav small {font-size:.78rem; color:var(--bc-muted); font-weight:500;
 html .rd-endnav button:disabled {opacity:.4; cursor:default;}
 html .ar-tags {order:3; display:flex!important; flex-wrap:wrap!important; gap:7px!important; margin:12px 0 28px!important; padding:20px 0 0!important; border-top:1px solid var(--bc-line);}
 html .ar-tags:empty {display:none!important;}
+html .ar-similar {width:100%; margin-top:10px;}
+html .ar-similar-label {margin:0 0 6px; font:600 .85rem/1.3 var(--bc-ui); color:var(--bc-ink);}
+html .ar-similar-list {list-style:none; margin:0; padding:0;}
+html .ar-similar-list a {display:block; padding:4px 0; color:var(--bc-text); text-decoration:underline; text-underline-offset:2px;}
 html .ar-tags::before {content:"Themes and connections in this part"; width:100%; font:700 1rem/1.4 var(--bc-ui); color:var(--bc-ink); margin-bottom:7px;}
 html .ar-tag {padding:5px 10px!important; border:1px solid var(--bc-line)!important; border-radius:999px!important; background:var(--bc-alt)!important; color:var(--bc-text)!important; font:500 .8rem/1.4 var(--bc-ui)!important;}
 html .ar-related {order:4; padding:22px; background:var(--bc-alt); border:1px solid var(--bc-line); border-radius:var(--bc-radius);}
@@ -644,7 +648,19 @@ html body.nav-open #quartz-body > .sidebar.left > .page-title {
 html .page-title::after,html .page-title::before {display:none!important;content:none!important;}
 html .graph .graph-show-btn {white-space:nowrap!important;width:max-content!important;max-width:none!important;}
 html body .hp-mast .hp-mast-stats {text-align:left!important;margin:0!important;}
-html .rd-close-toc {display:none;}
+html .rd-close-toc {
+  display:flex !important;
+  justify-content:flex-end;
+  width:100%;
+  margin:0 0 8px;
+  padding:6px 8px;
+  border:1px solid var(--bc-line);
+  border-radius:var(--bc-radius-sm);
+  background:var(--bc-surface);
+  color:var(--bc-ink);
+  font:600 .8rem var(--bc-ui);
+  cursor:pointer;
+}
 html .ar-toc-chap {margin:1px 0!important;}
 html .ar-toc-link {padding:5px 10px!important;}
 html .ar-toc-chaplabel {padding:5px 10px 0!important;}
@@ -668,6 +684,10 @@ html body[data-slug^="testi/"] .axis-tags {justify-content:flex-start!important;
 @media(min-width:801px){
  html .ar-shell {gap:22px!important;}
  html .ar-shell:not(.no-toc) {grid-template-columns:190px minmax(0,1fr)!important;}
+ html .ar-shell.toc-closed,
+ html .ar-shell.toc-closed:not(.no-toc) {grid-template-columns:minmax(0,1fr)!important;}
+ html .ar-shell.toc-closed .ar-toc {display:none!important;}
+ html .atom-reader:has(.toc-closed) .rd-endnav {margin-left:0;}
  html .rd-endnav {margin-left:212px;}
 }
 @media(min-width:1200px){
@@ -747,7 +767,19 @@ html body.nav-open #quartz-body > .sidebar.left > .page-title {
 html .page-title::after,html .page-title::before {display:none!important;content:none!important;}
 html .graph .graph-show-btn {white-space:nowrap!important;width:max-content!important;max-width:none!important;}
 html body .hp-mast .hp-mast-stats {text-align:left!important;margin:0!important;}
-html .rd-close-toc {display:none;}
+html .rd-close-toc {
+  display:flex !important;
+  justify-content:flex-end;
+  width:100%;
+  margin:0 0 8px;
+  padding:6px 8px;
+  border:1px solid var(--bc-line);
+  border-radius:var(--bc-radius-sm);
+  background:var(--bc-surface);
+  color:var(--bc-ink);
+  font:600 .8rem var(--bc-ui);
+  cursor:pointer;
+}
 html .ar-toc-chap {margin:1px 0!important;}
 html .ar-toc-link {padding:5px 10px!important;}
 html .ar-toc-chaplabel {padding:5px 10px 0!important;}
@@ -771,6 +803,10 @@ html body[data-slug^="testi/"] .axis-tags {justify-content:flex-start!important;
 @media(min-width:801px){
  html .ar-shell {gap:22px!important;}
  html .ar-shell:not(.no-toc) {grid-template-columns:190px minmax(0,1fr)!important;}
+ html .ar-shell.toc-closed,
+ html .ar-shell.toc-closed:not(.no-toc) {grid-template-columns:minmax(0,1fr)!important;}
+ html .ar-shell.toc-closed .ar-toc {display:none!important;}
+ html .atom-reader:has(.toc-closed) .rd-endnav {margin-left:0;}
  html .rd-endnav {margin-left:212px;}
 }
 @media(min-width:1200px){

@@ -40,26 +40,23 @@ function isOpen(): boolean {
   switch (mode()) {
     case "mobile":
       return has("explorer-open")
-    case "reading":
-      return has("left-open")
     default:
-      return !has("left-collapsed") // desktop: shown unless explicitly collapsed
+      // One class for both reading pages and normal pages. biblioteca.scss hides
+      // the column on rd-left-hidden; left-open / left-collapsed do not, so the
+      // button label and the click used to disagree with what was on screen.
+      return !has("rd-left-hidden")
   }
 }
 
 function setOpen(open: boolean): void {
   const cl = body().classList
-  switch (mode()) {
-    case "mobile":
-      cl.toggle("explorer-open", open)
-      break
-    case "reading":
-      cl.toggle("left-open", open)
-      break
-    default:
-      cl.toggle("left-collapsed", !open)
+  if (mode() === "mobile") {
+    cl.toggle("explorer-open", open)
+  } else {
+    cl.toggle("rd-left-hidden", !open)
+    cl.remove("left-collapsed")
+    cl.remove("left-open")
   }
-  // glyph/aria follow via the MutationObserver below.
 }
 
 let toggleBtn: HTMLButtonElement | null = null
@@ -101,11 +98,12 @@ function wireOnce(): void {
   })
   body().appendChild(toggleBtn)
 
-  // Reuse the core hamburgers (their own handlers are dead). Delegated so it also
-  // covers buttons re-rendered on SPA navigation.
+  // The Explorer heading has its own handler that folds the tree. Do not also
+  // toggle the whole column from that click: one press then did both, and the
+  // label ended up saying the opposite of the column.
   document.addEventListener("click", (e) => {
     const t = e.target as HTMLElement
-    if (t.closest?.(".explorer-toggle")) {
+    if (t.closest?.(".mobile-explorer")) {
       e.stopPropagation()
       setOpen(!isOpen())
     }
@@ -139,8 +137,9 @@ function init(): void {
   if (toggleBtn && !document.body.contains(toggleBtn)) body().appendChild(toggleBtn)
   // Each navigation may change page type (atomRouter sets body.reading-page). Reset the
   // transient open-states to each mode's default so the toggle starts predictable.
-  body().classList.remove("explorer-open")
-  if (!readingPage()) body().classList.remove("left-collapsed")
+  body().classList.remove("explorer-open", "left-collapsed", "left-open")
+  if (readingPage()) body().classList.add("rd-left-hidden")
+  else body().classList.remove("rd-left-hidden")
   syncChrome()
 }
 

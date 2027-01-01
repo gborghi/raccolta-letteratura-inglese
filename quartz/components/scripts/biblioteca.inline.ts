@@ -55,9 +55,11 @@ function mountReader() {
     close.type = "button"
     close.className = "rd-close-toc"
     close.textContent = "Close contents ×"
-    close.addEventListener("click", () =>
-      reader.querySelector(".ar-shell")?.classList.remove("toc-open"),
-    )
+    close.addEventListener("click", () => {
+      const shell = reader.querySelector(".ar-shell")
+      shell?.classList.remove("toc-open")
+      shell?.classList.add("toc-closed")
+    })
     toc.prepend(close)
     const tools = document.createElement("div")
     tools.className = "rd-tools"

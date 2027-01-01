@@ -1,3 +1,5 @@
+import { semanticNeighbors } from "./semantic"
+
 // Reading-page SPA router.
 //
 // When preprocess runs with SPA=1 it emits ONE page per work: every atom's body is
@@ -295,7 +297,8 @@ function build(reader: HTMLElement) {
   // sidebarToggle.inline.ts (fixed ☰/✕). The reader only supplies its own chapter-TOC
   // toggle below.
   const tocBtn = el("button", "ar-tocbtn", "&#9776;")
-  tocBtn.setAttribute("aria-label", "Indice")
+  tocBtn.setAttribute("aria-label", "Contents")
+  tocBtn.title = "Contents"
   const crumb = el("div", "ar-crumb")
   const spacer = el("div", "ar-spacer")
   const langWrap = el("div", "ar-lang")
@@ -457,6 +460,28 @@ function build(reader: HTMLElement) {
         tagsEl.append(tagChip(t, BP))
       }
     }
+    const simFor = `${workSlug}#${a.id}`
+    void semanticNeighbors(simFor, 8)
+      .then((hits) => {
+        if (shownId !== a.id || !tagsEl.isConnected) return
+        const rest = hits.filter((h) => h.id !== simFor)
+        const cross = rest.filter((h) => !h.id.startsWith(workSlug + "#"))
+        const shown = (cross.length ? cross : rest).slice(0, 6)
+        if (!shown.length) return
+        const similar = el("div", "ar-similar")
+        similar.append(el("p", "ar-similar-label", "Similar passages"))
+        const ul = el("ul", "ar-similar-list")
+        for (const h of shown) {
+          const li = el("li")
+          const link = el("a", "", h.title || h.id)
+          link.href = `${BP}/${h.id}`
+          li.append(link)
+          ul.append(li)
+        }
+        similar.append(ul)
+        tagsEl.append(similar)
+      })
+      .catch(() => {})
     // toc active
     toc
       .querySelectorAll(".ar-toc-link")
@@ -536,7 +561,18 @@ function build(reader: HTMLElement) {
     const i = idx(shownId)
     if (i < order.length - 1) go(order[i + 1], true)
   }
-  tocBtn.onclick = () => shell.classList.toggle("toc-open")
+  tocBtn.onclick = () => {
+    if (window.matchMedia("(max-width: 800px)").matches) {
+      shell.classList.toggle("toc-open")
+      shell.classList.remove("toc-closed")
+    } else {
+      shell.classList.toggle("toc-closed")
+      shell.classList.remove("toc-open")
+    }
+    const closed = shell.classList.contains("toc-closed")
+    tocBtn.setAttribute("aria-expanded", String(!closed))
+    tocBtn.title = closed ? "Open contents" : "Close contents"
+  }
   reader.addEventListener("click", (e) => {
     const a = (e.target as HTMLElement).closest?.('a[href^="#"]') as HTMLAnchorElement | null
     if (!a || !reader.contains(a)) return
