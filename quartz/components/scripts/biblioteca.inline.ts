@@ -59,6 +59,12 @@ function mountReader() {
       const shell = reader.querySelector(".ar-shell")
       shell?.classList.remove("toc-open")
       shell?.classList.add("toc-closed")
+      const reopen = reader.querySelector<HTMLButtonElement>(".ar-tocbtn")
+      if (reopen) {
+        reopen.setAttribute("aria-expanded", "false")
+        reopen.title = "Open contents"
+        reopen.setAttribute("aria-label", "Open contents")
+      }
     })
     toc.prepend(close)
     const tools = document.createElement("div")

@@ -1197,3 +1197,22 @@ html .paged-btn {
     display: block;
   }
 }
+
+// The contents button is display:none above 800px in custom.scss, and the
+// close control sits inside the index. Once the index is hidden there is
+// nothing left to click. Force the button back, except on poem collections.
+@media (min-width: 801px) {
+  html .ar-tocbtn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+  html .atom-reader:has(.ar-shell.no-toc) .ar-tocbtn {
+    display: none !important;
+  }
+  // The Explorer heading only rotates its arrow. The file list stays put,
+  // so the heading is a control that does nothing. The list itself stays.
+  html .sidebar.left .desktop-explorer {
+    display: none !important;
+  }
+}

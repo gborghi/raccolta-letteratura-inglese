@@ -28,6 +28,7 @@ import {
   matchesFieldFilters,
   rankSearchHits,
   searchContentWords,
+  queryNeedsChapters,
   type BoolOp,
 } from "./searchDepth"
 import { semanticSupported, ensureSemantic, semanticSearch, semanticNeighbors, semanticDevice, type SemHit } from "./semantic"
@@ -297,6 +298,27 @@ async function ensureFull(): Promise<void> {
   await loadBuckets("search-full.json", fullText)
 }
 
+let chaptersReady = false
+let chaptersLoading: Promise<void> | null = null
+async function ensureChapters(): Promise<void> {
+  if (chaptersReady) return
+  if (chaptersLoading) return chaptersLoading
+  chaptersLoading = (async () => {
+    for (let s = fetchedStop + 1; s <= 2; s++) {
+      await mergeFile(stopFile(s))
+      fetchedStop = s
+    }
+    await ensureWords()
+    await ensureFull()
+    chaptersReady = true
+  })()
+  try {
+    await chaptersLoading
+  } finally {
+    chaptersLoading = null
+  }
+}
+
 function workKey(slug: string): string {
   const base = slug.split("#")[0]
   return aliasMap[base] || base
@@ -311,8 +333,8 @@ function authorOf(d: Doc): string {
 
 // Text used for matching a doc beyond the shard snippet: full atom text at Deep/Max,
 // otherwise the vocabulary of the whole work.
-function extraOf(d: Doc): { text: string; ordered: boolean } {
-  if (activeStop >= 2 && fullText.size) {
+function extraOf(d: Doc, chapters = false): { text: string; ordered: boolean } {
+  if ((chapters || activeStop >= 2) && fullText.size) {
     const ft = fullText.get(d.slug)
     if (ft) return { text: ft, ordered: true }
     if (!d.slug.includes("#")) {
@@ -346,12 +368,12 @@ function searchLegacy(q: string, defaultOp: BoolOp = "or"): Doc[] {
 }
 
 
-function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
+function search(q: string, defaultOp: BoolOp = "and", chapters = false): Doc[] {
   if (!workWords.size && !fullText.size) return searchLegacy(q, defaultOp)
   const split = splitFieldFilters(q)
   const parsed = parseBooleanQuery(split.text, defaultOp)
   if (!parsed.clauses.length && !split.filters.length) return []
-  const docs = docsForStop(Math.max(activeStop, 0))
+  const docs = docsForStop(chapters ? Math.max(activeStop, 2) : Math.max(activeStop, 0))
   const cands: Array<Doc & { body: string; ordered: boolean }> = []
   const rawTerms = parsed.clauses.flatMap((c) => c.terms)
   const quoted = rawTerms.filter((t) => t.exact)
@@ -359,7 +381,7 @@ function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
 
   for (const d of docs) {
     if (split.filters.length && !matchesFieldFilters(d, split.filters, authorOf(d))) continue
-    const extra = extraOf(d)
+    const extra = extraOf(d, chapters)
     if (filterOnly) {
       cands.push({ ...d, body: extra.text, ordered: extra.ordered })
       continue
@@ -381,12 +403,6 @@ function search(q: string, defaultOp: BoolOp = "or"): Doc[] {
     let ok = false
     if (parsed.explicit || quoted.length) {
       ok = parsed.clauses.some((cl) => cl.terms.every((term) => termOk(term)))
-      if (quoted.length && !extra.ordered) {
-        if (activeStop >= 2 && fullText.size) ok = quoted.every((term) => padded.includes(" " + normText(term.v) + " "))
-        else ok = quoted.every((term) => contentWords(term.v).every((w) => hasWord(hay, w)))
-      } else if (quoted.length && extra.ordered) {
-        ok = quoted.every((term) => padded.includes(" " + normText(term.v) + " "))
-      }
     } else {
       const words = contentWords(rawTerms.map((t) => t.v).join(" "))
       if (!words.length) continue
@@ -508,12 +524,8 @@ function ensureUI(): void {
   modal.dataset.persist = ""
   modal.innerHTML = `
     <div class="sd-inner" role="dialog" aria-modal="true" aria-label="Search">
-      <input class="sd-input" type="text" placeholder="Search…  &quot;phrase&quot;  author=belloc  &amp;  |" aria-label="Search" autocomplete="off" />
+      <input class="sd-input" type="text" placeholder="Search…  &quot;exact phrase&quot;  (a OR b) AND author=belloc" aria-label="Search" autocomplete="off" />
       <div class="sd-slider-wrap"></div>
-      <div class="sd-bool" role="group" aria-label="Match all or any words">
-        <button type="button" class="sd-bool-btn active" data-op="or">OR</button>
-        <button type="button" class="sd-bool-btn" data-op="and">AND</button>
-      </div>
       <div class="sd-results-container"></div>
       <div class="sd-pagination"></div>
     </div>`
@@ -566,26 +578,7 @@ function ensureUI(): void {
   const resultsContainer = modal.querySelector(".sd-results-container") as HTMLElement
   const paginationContainer = modal.querySelector(".sd-pagination") as HTMLElement
   const wrap = modal.querySelector(".sd-slider-wrap") as HTMLElement
-  let defaultOp: BoolOp = "or"
   let phraseSeq = 0
-  const boolBtns = modal.querySelectorAll(".sd-bool-btn") as NodeListOf<HTMLButtonElement>
-  const paintBool = () => {
-    const parsed = parseBooleanQuery(input.value, defaultOp)
-    const shown: BoolOp = parsed.explicit
-      ? parsed.clauses.length > 1
-        ? "or"
-        : "and"
-      : defaultOp
-    boolBtns.forEach((b) => b.classList.toggle("active", b.dataset.op === shown))
-  }
-  boolBtns.forEach((b) => {
-    b.addEventListener("click", () => {
-      defaultOp = (b.dataset.op as BoolOp) || "or"
-      paintBool()
-      currentPage = 0
-      render()
-    })
-  })
 
   // --- depth slider ---
   const SEM_STOP = 4
@@ -670,13 +663,23 @@ function ensureUI(): void {
       void renderSemantic()
       return
     }
-    currentHits = search(input.value, defaultOp)
+    currentHits = search(input.value, "and", queryNeedsChapters(input.value) && chaptersReady)
     const phraseQ = input.value
-    const phraseOp = defaultOp
     const seq = ++phraseSeq
+    if (queryNeedsChapters(phraseQ) && !chaptersReady) {
+      spin.hidden = false
+      resultsContainer.innerHTML = `<p class="sd-sem-err">Looking inside the chapters…</p>`
+      paginationContainer.innerHTML = ""
+      void ensureChapters().then(() => {
+        spin.hidden = true
+        if (seq !== phraseSeq || input.value !== phraseQ) return
+        render()
+      })
+      return
+    }
     if (phraseOf(splitFieldFilters(phraseQ).text).split(" ").length >= 2) {
       void refinePhrase(phraseQ, currentHits).then((ranked) => {
-        if (seq !== phraseSeq || input.value !== phraseQ || defaultOp !== phraseOp) return
+        if (seq !== phraseSeq || input.value !== phraseQ) return
         const field = splitFieldFilters(phraseQ).filters[0]?.field || ""
         currentHits = collapseRanked(ranked, field)
         paintHits()
@@ -757,7 +760,6 @@ function ensureUI(): void {
   input.addEventListener("input", () => {
     clearTimeout(t)
     currentPage = 0
-    paintBool()
     t = window.setTimeout(render, semMode ? 350 : 90)
   })
 

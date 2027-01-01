@@ -16,6 +16,7 @@ import {
   splitFieldFilters,
   matchesFieldFilters,
   rankSearchHits,
+  queryNeedsChapters,
 } from "./searchDepth"
 
 test("entryToDoc maps compact keys", () => {
@@ -223,4 +224,25 @@ test("rankSearchHits: a short atom outranks and hides its parent work", () => {
   )
   assert.equal(ranked[0].rank, 1)
   assert.equal(ranked[1].rank, 2)
+})
+
+test("queryNeedsChapters: a phrase or an operator looks inside chapters", () => {
+  assert.equal(queryNeedsChapters("democracy of the dead"), true)
+  assert.equal(queryNeedsChapters('"democracy of the dead" OR belloc'), true)
+  assert.equal(queryNeedsChapters("sea"), false)
+})
+
+test("rankSearchHits: a quoted phrase is not the same as the words apart, and OR stays a branch", () => {
+  const ranked = rankSearchHits(
+    [
+      hit("split", "A novel", "democracy and the dead", "democracy and the dead", true),
+      hit("phrase", "Ethics of Elfland", "democracy of\nthe dead", "It is the democracy of\nthe dead.", true),
+      hit("name", "Belloc", "belloc", "belloc wrote a book", true),
+    ],
+    '"democracy of the dead" OR belloc',
+  )
+  assert.equal(ranked[0].item.slug, "phrase")
+  assert.equal(ranked[0].label, "phrase")
+  assert.equal(ranked.some((r) => r.item.slug === "name"), true)
+  assert.equal(ranked.some((r) => r.item.slug === "split"), false)
 })

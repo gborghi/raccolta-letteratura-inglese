@@ -299,6 +299,9 @@ function build(reader: HTMLElement) {
   const tocBtn = el("button", "ar-tocbtn", "&#9776;")
   tocBtn.setAttribute("aria-label", "Contents")
   tocBtn.title = "Contents"
+  // custom.scss hides this button above 800px. The close control lives inside
+  // the index, so without this button a closed index cannot be opened again.
+  tocBtn.style.display = "inline-flex"
   const crumb = el("div", "ar-crumb")
   const spacer = el("div", "ar-spacer")
   const langWrap = el("div", "ar-lang")

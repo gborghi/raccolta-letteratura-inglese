@@ -530,6 +530,24 @@ export type Ranked<T> = {
   score: number
 }
 
+function clauseTermHits(ordered: string, all: string, t: BoolTerm): boolean {
+  const phrase = normSearchText(t.v)
+  if (!phrase) return true
+  if (t.exact) return ordered.includes(" " + phrase + " ")
+  const words = searchContentWords(phrase)
+  const need = words.length ? words : phrase.split(" ").filter(Boolean)
+  return need.every((w) => all.includes(" " + w + " "))
+}
+
+export function queryNeedsChapters(raw: string): boolean {
+  const text = splitFieldFilters(String(raw || "")).text
+  if (!text.trim()) return false
+  const parsed = parseBooleanQuery(text, "and")
+  if (parsed.explicit) return true
+  if (/["“”«»]/.test(text)) return true
+  return searchContentWords(text).length >= 2
+}
+
 // Exact phrase, then every exact word, then a partial. A short atom comes before the
 // work it belongs to; if the atom already matched at least as well, the work shell drops.
 export function rankSearchHits<T extends RankItem>(
@@ -537,7 +555,9 @@ export function rankSearchHits<T extends RankItem>(
   queryText: string,
   opts?: { requireAll?: boolean; dropBelowPhrase?: boolean },
 ): Ranked<T>[] {
-  const phrase = normSearchText(String(queryText || "").replace(/[«»"“”]/g, " "))
+  const parsed = parseBooleanQuery(queryText, "and")
+  const booleanQuery = parsed.explicit || parsed.clauses.some((c) => c.terms.some((t) => t.exact))
+  const phrase = booleanQuery ? "" : normSearchText(String(queryText || "").replace(/[«»"“”]/g, " "))
   const phraseWords = phrase ? phrase.split(" ").filter(Boolean) : []
   const words = searchContentWords(queryText)
   const requireAll = opts?.requireAll ?? words.length >= 2
@@ -553,24 +573,42 @@ export function rankSearchHits<T extends RankItem>(
     const bodyRaw = item.body || ""
     const body = item.ordered && bodyRaw ? paddedText(bodyRaw) : ""
     const all = title + content + tags + (bodyRaw ? paddedText(bodyRaw) : "")
-    const phraseHit =
-      !!phrasePad &&
-      (title.includes(phrasePad) || content.includes(phrasePad) || (!!body && body.includes(phrasePad)))
-    const hits = words.filter((w) => all.includes(" " + w + " ")).length
-    const allWords = words.length > 0 && hits === words.length
+    const ordered = title + content + (body || "")
     let tier = 0
-    if (!words.length && !hasPhrase) tier = 0
-    else if (phraseHit) tier = 3
-    else if (allWords) tier = 2
-    else if (hits > 0 && !requireAll) tier = 1
-    else continue
-    const titleHits = words.filter((w) => title.includes(" " + w + " ")).length
+    let titleHits = 0
+    if (booleanQuery) {
+      let best = 0
+      for (const cl of parsed.clauses) {
+        if (!cl.terms.length) continue
+        if (!cl.terms.every((t) => clauseTermHits(ordered, all, t))) continue
+        const exactPhrase = cl.terms.some((t) => t.exact && normSearchText(t.v).split(" ").filter(Boolean).length >= 2 && ordered.includes(" " + normSearchText(t.v) + " "))
+        const clTier = exactPhrase ? 3 : 2
+        if (clTier > best) {
+          best = clTier
+          titleHits = searchContentWords(cl.terms.map((t) => t.v).join(" ")).filter((w) => title.includes(" " + w + " ")).length
+        }
+      }
+      if (!best) continue
+      tier = best
+    } else {
+      const phraseHit =
+        !!phrasePad &&
+        (title.includes(phrasePad) || content.includes(phrasePad) || (!!body && body.includes(phrasePad)))
+      const hits = words.filter((w) => all.includes(" " + w + " ")).length
+      const allWords = words.length > 0 && hits === words.length
+      if (!words.length && !hasPhrase) tier = 0
+      else if (phraseHit) tier = 3
+      else if (allWords) tier = 2
+      else if (hits > 0 && !requireAll) tier = 1
+      else continue
+      titleHits = words.filter((w) => title.includes(" " + w + " ")).length
+    }
     const length = Math.max(1, (item.ordered && bodyRaw ? bodyRaw.length : item.content.length) || 1)
     scored.push({ item, tier, titleHits, length, known: !!(item.ordered && bodyRaw) })
   }
 
   let pool = scored
-  if (opts?.dropBelowPhrase && pool.some((x) => x.tier >= 3)) {
+  if (opts?.dropBelowPhrase && parsed.clauses.length <= 1 && pool.some((x) => x.tier >= 3)) {
     pool = pool.filter((x) => x.tier >= 3 || !x.known)
   }
 
