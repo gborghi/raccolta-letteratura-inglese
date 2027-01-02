@@ -9,7 +9,7 @@ socialDescription: A connected reading of the English canon. Works, themes, moti
   <div class="hp-rule-thin"></div>
   <div class="hp-nameplate">
     <span class="hp-wordmark"><span class="hp-wm-title">English Literature</span><span class="hp-wm-bar"></span><span class="hp-wm-sub">a knowledge graph</span></span>
-    <span class="hp-mast-stats">3,663 works · 15 authors · 15,942 excerpts</span>
+    <span class="hp-mast-stats">3,663 works · 15 authors · 15,720 excerpts</span>
   </div>
   <div class="hp-rule-double"><span></span><span></span></div>
   <nav class="hp-nav" aria-label="Sections">
@@ -40,7 +40,7 @@ socialDescription: A connected reading of the English canon. Works, themes, moti
     <div class="hp-stats">
       <div class="hp-stat"><span class="hp-stat-k">Works</span><span class="hp-stat-v">3,663</span></div>
       <div class="hp-stat"><span class="hp-stat-k">Authors</span><span class="hp-stat-v">15</span></div>
-      <div class="hp-stat"><span class="hp-stat-k">Reading units</span><span class="hp-stat-v">15,942</span></div>
+      <div class="hp-stat"><span class="hp-stat-k">Reading units</span><span class="hp-stat-v">15,720</span></div>
       <div class="hp-stat"><span class="hp-stat-k">Concept notes</span><span class="hp-stat-v">2,032</span></div>
       <div class="hp-stat"><span class="hp-stat-k">Bilingual pages</span><span class="hp-stat-v">13,270</span></div>
     </div>

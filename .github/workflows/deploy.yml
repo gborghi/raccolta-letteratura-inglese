@@ -52,6 +52,12 @@ jobs:
           MOJIBAKE_STRICT: "1"
       - name: Shakespeare cast check (one PERSONS OF THE PLAY per play)
         run: node --test scripts/check-mojibake.test.mjs scripts/check-shakespeare-cast.test.mjs && node scripts/check-shakespeare-cast.mjs content/testi/shakespeare
+      - name: Regenerate statistics from data
+        # Counts in index/opere/cerca/brani/naviga are derived from the
+        # committed quartz/static shards + excerpts.json + wheel.json, so
+        # they can never drift from what the tables actually load.
+        # (preprocess.mjs cannot run here: it needs ../VaultEnglish.)
+        run: node scripts/gen-stats.mjs
       - name: Build Quartz
         # ~19k pages (full texts + atomized excerpts): raise Node heap so the
         # parse/emit phases don't OOM on the runner.
@@ -139,6 +145,8 @@ jobs:
           MOJIBAKE_STRICT: "1"
       - name: Shakespeare cast check (one PERSONS OF THE PLAY per play)
         run: node --test scripts/check-mojibake.test.mjs scripts/check-shakespeare-cast.test.mjs && node scripts/check-shakespeare-cast.mjs content/testi/shakespeare
+      - name: Regenerate statistics from data
+        run: node scripts/gen-stats.mjs
       - name: Build Quartz (Cloudflare baseUrl from git)
         run: npx quartz build
         env:
