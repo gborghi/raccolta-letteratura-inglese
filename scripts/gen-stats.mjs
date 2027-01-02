@@ -5,8 +5,8 @@
 // which is not in this repo, so CI cannot run it. This script only reads
 // files that are already committed and that the deployed tables actually
 // fetch — quartz/static/index_{a_m,n_z}.json (works), excerpts.json
-// (reading units), wheel.json (axes / clusters) and
-// data/translations_pages.jsonl (bilingual pages) — and patches the five
+// (reading units), wheel.json (axes / clusters) and the qlang-split
+// marker in content/ (bilingual pages) — and patches the five
 // generated pages in place. It changes numbers only; all editorial text,
 // the timeline years and the wheel markup stay as authored.
 //
@@ -24,7 +24,7 @@ const CONTENT = path.join(ROOT, "content")
 export const num = (n) => n.toLocaleString("en")
 export const authorSlug = (a) => String(a).toLowerCase().replace(/\s+/g, "-")
 
-export function computeStats({ shards, excerpts, wheel, translationsText }) {
+export function computeStats({ shards, excerpts, wheel, bilingual }) {
   const works = shards.length
   const authors = [...new Set(shards.map((w) => w.author).filter(Boolean))].sort()
   const authorCounts = {}
@@ -40,7 +40,7 @@ export function computeStats({ shards, excerpts, wheel, translationsText }) {
     conceptNotes: axes.reduce((s, a) => s + a.n, 0),
     axes,
     excerpts: excerpts.length,
-    bilingual: translationsText.split("\n").filter((l) => l.trim()).length,
+    bilingual,
   }
 }
 
@@ -109,15 +109,25 @@ export function patchNaviga(md, s) {
   return mustReplace(md, /data-center-sub="(\d+) axes"/, `data-center-sub="${s.axes.length} axes"`, "naviga.md axes count")
 }
 
+async function countBilingual(dir) {
+  let n = 0
+  for (const ent of await fs.readdir(dir, { withFileTypes: true })) {
+    const p = path.join(dir, ent.name)
+    if (ent.isDirectory()) n += await countBilingual(p)
+    else if (ent.isFile() && ent.name.endsWith(".md") && (await fs.readFile(p, "utf8")).includes('class="qlang-split"')) n++
+  }
+  return n
+}
+
 async function main() {
-  const [shardAM, shardNZ, excerpts, wheel, translationsText] = await Promise.all([
+  const [shardAM, shardNZ, excerpts, wheel, bilingual] = await Promise.all([
     fs.readFile(path.join(STATIC, "index_a_m.json"), "utf8").then(JSON.parse),
     fs.readFile(path.join(STATIC, "index_n_z.json"), "utf8").then(JSON.parse),
     fs.readFile(path.join(STATIC, "excerpts.json"), "utf8").then(JSON.parse),
     fs.readFile(path.join(STATIC, "wheel.json"), "utf8").then(JSON.parse),
-    fs.readFile(path.join(ROOT, "data", "translations_pages.jsonl"), "utf8"),
+    countBilingual(CONTENT),
   ])
-  const stats = computeStats({ shards: [...shardAM, ...shardNZ], excerpts, wheel, translationsText })
+  const stats = computeStats({ shards: [...shardAM, ...shardNZ], excerpts, wheel, bilingual })
   console.log(
     `stats: ${num(stats.works)} works · ${stats.authors} authors · ${num(stats.excerpts)} reading units · ` +
       `${num(stats.conceptNotes)} concept notes · ${num(stats.bilingual)} bilingual pages · ${stats.clusters} clusters`,

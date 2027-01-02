@@ -16,7 +16,7 @@ const stats = computeStats({
     ],
     clusters: [{}, {}],
   },
-  translationsText: '{"a":1}\n\n{"b":2}\n',
+  bilingual: 2,
 })
 
 test("computeStats counts from data", () => {
